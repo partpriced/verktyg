@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'imageeditor.panel.step_cut': '剪下',
   'imageeditor.panel.step_via_cut': '透過剪下建立圖層',
   'imageeditor.panel.step_via_copy': '透過複製建立圖層',
+  'imageeditor.panel.solid_fill': '新增純色圖層',
+  'imageeditor.panel.solid_title': '純色',
+  'imageeditor.panel.step_fill_color': '填色色彩',
+  'imageeditor.panel.outline': '外框…',
 });

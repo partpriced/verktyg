@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'imageeditor.menu.undo_lock_layer': 'Zablokuj warstwę',
   'imageeditor.menu.undo_unlock_layer': 'Odblokuj warstwę',
   'imageeditor.menu.undo_load_selection': 'Wczytaj zaznaczenie',
+  'imageeditor.menu.solid_color_dots': 'Jednolity kolor…',
+  'imageeditor.menu.outline_dots': 'Obrys…',
 });

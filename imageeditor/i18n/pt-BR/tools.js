@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'imageeditor.tool.sample_composite': 'Amostrar composição',
   'imageeditor.tool.sample_layer': 'Amostrar camada',
   'imageeditor.tool.transparent_here': 'Transparente aqui: cor inalterada',
+  'imageeditor.tool.step_edit_shape': 'Editar forma',
+  'imageeditor.tool.rasterized_fill': 'Camada de preenchimento rasterizada',
 });

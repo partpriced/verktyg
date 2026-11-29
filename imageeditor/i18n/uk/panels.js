@@ -99,4 +99,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'imageeditor.panel.step_cut': 'Вирізати',
   'imageeditor.panel.step_via_cut': 'Шар через вирізання',
   'imageeditor.panel.step_via_copy': 'Шар через копіювання',
+  'imageeditor.panel.solid_fill': 'Новий шар суцільного кольору',
+  'imageeditor.panel.solid_title': 'Суцільний колір',
+  'imageeditor.panel.step_fill_color': 'Колір заливки',
+  'imageeditor.panel.outline': 'Обведення…',
 });

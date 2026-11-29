@@ -176,4 +176,6 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'imageeditor.menu.undo_lock_layer': 'Заблокувати шар',
   'imageeditor.menu.undo_unlock_layer': 'Розблокувати шар',
   'imageeditor.menu.undo_load_selection': 'Завантажити виділення',
+  'imageeditor.menu.solid_color_dots': 'Суцільний колір…',
+  'imageeditor.menu.outline_dots': 'Обведення…',
 });

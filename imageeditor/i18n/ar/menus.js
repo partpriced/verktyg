@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'imageeditor.menu.undo_lock_layer': "قفل الطبقة",
   'imageeditor.menu.undo_unlock_layer': "فتح الطبقة",
   'imageeditor.menu.undo_load_selection': "تحميل التحديد",
+  'imageeditor.menu.solid_color_dots': 'لون صلب…',
+  'imageeditor.menu.outline_dots': 'حد خارجي…',
 });

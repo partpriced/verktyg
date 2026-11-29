@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'imageeditor.tool.sample_composite': 'Alle Ebenen',
   'imageeditor.tool.sample_layer': 'Aktive Ebene',
   'imageeditor.tool.transparent_here': 'Hier transparent: Farbe unverändert',
+  'imageeditor.tool.step_edit_shape': 'Form bearbeiten',
+  'imageeditor.tool.rasterized_fill': 'Füllungsebene gerastert',
 });

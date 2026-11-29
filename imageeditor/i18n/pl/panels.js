@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'imageeditor.panel.step_cut': 'Wytnij',
   'imageeditor.panel.step_via_cut': 'Warstwa przez wycinanie',
   'imageeditor.panel.step_via_copy': 'Warstwa przez kopiowanie',
+  'imageeditor.panel.solid_fill': 'Nowa warstwa jednolitego koloru',
+  'imageeditor.panel.solid_title': 'Jednolity kolor',
+  'imageeditor.panel.step_fill_color': 'Kolor wypełnienia',
+  'imageeditor.panel.outline': 'Obrys…',
 });

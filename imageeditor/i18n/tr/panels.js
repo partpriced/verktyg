@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'imageeditor.panel.step_cut': "Kes",
   'imageeditor.panel.step_via_cut': "Kesmeyle katman",
   'imageeditor.panel.step_via_copy': "Kopyalamayla katman",
+  'imageeditor.panel.solid_fill': 'Yeni düz renk katmanı',
+  'imageeditor.panel.solid_title': 'Düz renk',
+  'imageeditor.panel.step_fill_color': 'Dolgu rengi',
+  'imageeditor.panel.outline': 'Kontur…',
 });

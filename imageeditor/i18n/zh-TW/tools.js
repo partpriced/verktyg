@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'imageeditor.tool.sample_composite': '取樣合成結果',
   'imageeditor.tool.sample_layer': '取樣圖層',
   'imageeditor.tool.transparent_here': '此處透明：顏色不變',
+  'imageeditor.tool.step_edit_shape': '編輯形狀',
+  'imageeditor.tool.rasterized_fill': '填滿圖層已點陣化',
 });

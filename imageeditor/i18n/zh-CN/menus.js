@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'imageeditor.menu.undo_lock_layer': '锁定图层',
   'imageeditor.menu.undo_unlock_layer': '解锁图层',
   'imageeditor.menu.undo_load_selection': '载入选区',
+  'imageeditor.menu.solid_color_dots': '纯色…',
+  'imageeditor.menu.outline_dots': '轮廓…',
 });

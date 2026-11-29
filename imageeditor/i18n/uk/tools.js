@@ -108,4 +108,6 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'imageeditor.tool.sample_composite': 'Зразок зі зведеного',
   'imageeditor.tool.sample_layer': 'Зразок із шару',
   'imageeditor.tool.transparent_here': 'Тут прозоро: колір не змінено',
+  'imageeditor.tool.step_edit_shape': 'Редагування фігури',
+  'imageeditor.tool.rasterized_fill': 'Шар заливки растеризовано',
 });

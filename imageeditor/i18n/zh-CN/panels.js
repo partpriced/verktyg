@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'imageeditor.panel.step_cut': '剪切',
   'imageeditor.panel.step_via_cut': '通过剪切的图层',
   'imageeditor.panel.step_via_copy': '通过拷贝的图层',
+  'imageeditor.panel.solid_fill': '新建纯色图层',
+  'imageeditor.panel.solid_title': '纯色',
+  'imageeditor.panel.step_fill_color': '填充颜色',
+  'imageeditor.panel.outline': '轮廓…',
 });

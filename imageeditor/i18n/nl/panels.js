@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'imageeditor.panel.step_cut': 'Knippen',
   'imageeditor.panel.step_via_cut': 'Laag via knippen',
   'imageeditor.panel.step_via_copy': 'Laag via kopiëren',
+  'imageeditor.panel.solid_fill': 'Nieuwe effen kleurlaag',
+  'imageeditor.panel.solid_title': 'Effen kleur',
+  'imageeditor.panel.step_fill_color': 'Vulkleur',
+  'imageeditor.panel.outline': 'Omlijning…',
 });

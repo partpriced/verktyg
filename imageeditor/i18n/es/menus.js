@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'imageeditor.menu.undo_lock_layer': 'Bloquear capa',
   'imageeditor.menu.undo_unlock_layer': 'Desbloquear capa',
   'imageeditor.menu.undo_load_selection': 'Cargar selección',
+  'imageeditor.menu.solid_color_dots': 'Color sólido…',
+  'imageeditor.menu.outline_dots': 'Contorno…',
 });

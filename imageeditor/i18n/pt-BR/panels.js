@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'imageeditor.panel.step_cut': 'Recortar',
   'imageeditor.panel.step_via_cut': 'Camada por recorte',
   'imageeditor.panel.step_via_copy': 'Camada por cópia',
+  'imageeditor.panel.solid_fill': 'Nova camada de cor sólida',
+  'imageeditor.panel.solid_title': 'Cor sólida',
+  'imageeditor.panel.step_fill_color': 'Cor de preenchimento',
+  'imageeditor.panel.outline': 'Traçado…',
 });

@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'imageeditor.chrome.avg5': 'Среднее 5 × 5',
   'imageeditor.chrome.avg11': 'Среднее 11 × 11',
   'imageeditor.chrome.fit_screen': 'По размеру экрана',
+  'imageeditor.chrome.shape_kind': 'Фигура',
+  'imageeditor.chrome.fill': 'Заливка',
+  'imageeditor.chrome.fill_color': 'Цвет заливки',
+  'imageeditor.chrome.stroke_color': 'Цвет обводки',
+  'imageeditor.chrome.stroke_width': 'Толщина обводки',
+  'imageeditor.chrome.stroke_pos': 'Расположение обводки',
+  'imageeditor.chrome.pos_inside': 'Внутри',
+  'imageeditor.chrome.pos_center': 'По центру',
+  'imageeditor.chrome.pos_outside': 'Снаружи',
 });

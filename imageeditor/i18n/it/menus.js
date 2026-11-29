@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'imageeditor.menu.undo_lock_layer': 'Blocca livello',
   'imageeditor.menu.undo_unlock_layer': 'Sblocca livello',
   'imageeditor.menu.undo_load_selection': 'Carica selezione',
+  'imageeditor.menu.solid_color_dots': 'Colore unito…',
+  'imageeditor.menu.outline_dots': 'Contorno…',
 });

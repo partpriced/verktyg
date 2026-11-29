@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'imageeditor.panel.step_cut': 'Taglia',
   'imageeditor.panel.step_via_cut': 'Livello tramite taglio',
   'imageeditor.panel.step_via_copy': 'Livello tramite copia',
+  'imageeditor.panel.solid_fill': 'Nuovo livello colore unito',
+  'imageeditor.panel.solid_title': 'Colore unito',
+  'imageeditor.panel.step_fill_color': 'Colore di riempimento',
+  'imageeditor.panel.outline': 'Contorno…',
 });

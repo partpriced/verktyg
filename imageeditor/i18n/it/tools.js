@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'imageeditor.tool.sample_composite': 'Campiona composito',
   'imageeditor.tool.sample_layer': 'Campiona livello',
   'imageeditor.tool.transparent_here': 'Trasparente qui: colore invariato',
+  'imageeditor.tool.step_edit_shape': 'Modifica forma',
+  'imageeditor.tool.rasterized_fill': 'Livello di riempimento rasterizzato',
 });

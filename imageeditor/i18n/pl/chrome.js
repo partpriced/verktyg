@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'imageeditor.chrome.avg5': 'Średnia 5 × 5',
   'imageeditor.chrome.avg11': 'Średnia 11 × 11',
   'imageeditor.chrome.fit_screen': 'Dopasuj do ekranu',
+  'imageeditor.chrome.shape_kind': 'Kształt',
+  'imageeditor.chrome.fill': 'Wypełnienie',
+  'imageeditor.chrome.fill_color': 'Kolor wypełnienia',
+  'imageeditor.chrome.stroke_color': 'Kolor obrysu',
+  'imageeditor.chrome.stroke_width': 'Grubość obrysu',
+  'imageeditor.chrome.stroke_pos': 'Położenie obrysu',
+  'imageeditor.chrome.pos_inside': 'Wewnątrz',
+  'imageeditor.chrome.pos_center': 'Na środku',
+  'imageeditor.chrome.pos_outside': 'Na zewnątrz',
 });

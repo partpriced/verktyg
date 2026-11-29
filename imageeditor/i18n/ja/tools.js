@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'imageeditor.tool.sample_composite': '合成したサンプル',
   'imageeditor.tool.sample_layer': 'レイヤーのサンプル',
   'imageeditor.tool.transparent_here': 'ここは透明：色は変わりません',
+  'imageeditor.tool.step_edit_shape': '図形を編集',
+  'imageeditor.tool.rasterized_fill': '塗りつぶしレイヤーをラスタライズしました',
 });

@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'imageeditor.tool.sample_composite': 'Образец из всех слоёв',
   'imageeditor.tool.sample_layer': 'Образец из слоя',
   'imageeditor.tool.transparent_here': 'Здесь прозрачно: цвет не изменён',
+  'imageeditor.tool.step_edit_shape': 'Изменение фигуры',
+  'imageeditor.tool.rasterized_fill': 'Слой заливки растрирован',
 });

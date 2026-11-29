@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'imageeditor.tool.sample_composite': 'Samengestelde afbeelding bemonsteren',
   'imageeditor.tool.sample_layer': 'Laag bemonsteren',
   'imageeditor.tool.transparent_here': 'Hier transparant: kleur ongewijzigd',
+  'imageeditor.tool.step_edit_shape': 'Vorm bewerken',
+  'imageeditor.tool.rasterized_fill': 'Vullaag gerasterd',
 });

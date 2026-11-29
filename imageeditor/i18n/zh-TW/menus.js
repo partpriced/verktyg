@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'imageeditor.menu.undo_lock_layer': '鎖定圖層',
   'imageeditor.menu.undo_unlock_layer': '解除鎖定圖層',
   'imageeditor.menu.undo_load_selection': '載入選取範圍',
+  'imageeditor.menu.solid_color_dots': '純色…',
+  'imageeditor.menu.outline_dots': '外框…',
 });

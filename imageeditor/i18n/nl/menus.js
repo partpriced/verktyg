@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'imageeditor.menu.undo_lock_layer': 'Laag vergrendelen',
   'imageeditor.menu.undo_unlock_layer': 'Laag ontgrendelen',
   'imageeditor.menu.undo_load_selection': 'Selectie laden',
+  'imageeditor.menu.solid_color_dots': 'Effen kleur…',
+  'imageeditor.menu.outline_dots': 'Omlijning…',
 });

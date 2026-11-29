@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'imageeditor.tool.sample_composite': "Birleşik örnek",
   'imageeditor.tool.sample_layer': "Katman örneği",
   'imageeditor.tool.transparent_here': "Burada saydam: renk değişmedi",
+  'imageeditor.tool.step_edit_shape': 'Şekli düzenle',
+  'imageeditor.tool.rasterized_fill': 'Dolgu katmanı piksel tabanlı yapıldı',
 });

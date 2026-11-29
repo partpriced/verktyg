@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'imageeditor.tool.sample_composite': 'Pobierz z całości',
   'imageeditor.tool.sample_layer': 'Pobierz z warstwy',
   'imageeditor.tool.transparent_here': 'Tutaj przezroczyste: kolor bez zmian',
+  'imageeditor.tool.step_edit_shape': 'Edycja kształtu',
+  'imageeditor.tool.rasterized_fill': 'Warstwa wypełnienia zrastrowana',
 });

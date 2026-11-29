@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'imageeditor.menu.undo_lock_layer': 'Bloquear camada',
   'imageeditor.menu.undo_unlock_layer': 'Desbloquear camada',
   'imageeditor.menu.undo_load_selection': 'Carregar seleção',
+  'imageeditor.menu.solid_color_dots': 'Cor sólida…',
+  'imageeditor.menu.outline_dots': 'Traçado…',
 });

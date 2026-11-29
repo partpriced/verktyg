@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'imageeditor.chrome.avg5': '5 × 5 平均',
   'imageeditor.chrome.avg11': '11 × 11 平均',
   'imageeditor.chrome.fit_screen': '符合螢幕',
+  'imageeditor.chrome.shape_kind': '形狀類型',
+  'imageeditor.chrome.fill': '填色',
+  'imageeditor.chrome.fill_color': '填色色彩',
+  'imageeditor.chrome.stroke_color': '筆畫色彩',
+  'imageeditor.chrome.stroke_width': '筆畫寬度',
+  'imageeditor.chrome.stroke_pos': '筆畫位置',
+  'imageeditor.chrome.pos_inside': '內側',
+  'imageeditor.chrome.pos_center': '置中',
+  'imageeditor.chrome.pos_outside': '外側',
 });

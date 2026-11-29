@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'imageeditor.tool.sample_composite': 'Échantillonner la composition',
   'imageeditor.tool.sample_layer': 'Échantillonner le calque',
   'imageeditor.tool.transparent_here': 'Transparent à cet endroit : couleur inchangée',
+  'imageeditor.tool.step_edit_shape': 'Modifier la forme',
+  'imageeditor.tool.rasterized_fill': 'Calque de remplissage rastérisé',
 });

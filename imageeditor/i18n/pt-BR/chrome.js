@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'imageeditor.chrome.avg5': 'Média 5 × 5',
   'imageeditor.chrome.avg11': 'Média 11 × 11',
   'imageeditor.chrome.fit_screen': 'Ajustar à tela',
+  'imageeditor.chrome.shape_kind': 'Forma',
+  'imageeditor.chrome.fill': 'Preenchimento',
+  'imageeditor.chrome.fill_color': 'Cor de preenchimento',
+  'imageeditor.chrome.stroke_color': 'Cor do traçado',
+  'imageeditor.chrome.stroke_width': 'Espessura do traçado',
+  'imageeditor.chrome.stroke_pos': 'Posição do traçado',
+  'imageeditor.chrome.pos_inside': 'Interno',
+  'imageeditor.chrome.pos_center': 'Centralizado',
+  'imageeditor.chrome.pos_outside': 'Externo',
 });

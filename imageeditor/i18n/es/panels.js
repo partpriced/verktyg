@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'imageeditor.panel.step_cut': 'Cortar',
   'imageeditor.panel.step_via_cut': 'Capa por corte',
   'imageeditor.panel.step_via_copy': 'Capa por copia',
+  'imageeditor.panel.solid_fill': 'Nueva capa de color sólido',
+  'imageeditor.panel.solid_title': 'Color sólido',
+  'imageeditor.panel.step_fill_color': 'Color de relleno',
+  'imageeditor.panel.outline': 'Contorno…',
 });

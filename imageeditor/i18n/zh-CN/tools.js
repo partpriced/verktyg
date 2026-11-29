@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'imageeditor.tool.sample_composite': '取样所有图层',
   'imageeditor.tool.sample_layer': '取样当前图层',
   'imageeditor.tool.transparent_here': '此处透明：颜色未改变',
+  'imageeditor.tool.step_edit_shape': '编辑形状',
+  'imageeditor.tool.rasterized_fill': '填充图层已栅格化',
 });

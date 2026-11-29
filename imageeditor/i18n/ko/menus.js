@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'imageeditor.menu.undo_lock_layer': '레이어 잠그기',
   'imageeditor.menu.undo_unlock_layer': '레이어 잠금 해제',
   'imageeditor.menu.undo_load_selection': '선택 영역 불러오기',
+  'imageeditor.menu.solid_color_dots': '단색…',
+  'imageeditor.menu.outline_dots': '외곽선…',
 });

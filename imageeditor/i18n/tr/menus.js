@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'imageeditor.menu.undo_lock_layer': "Katmanı kilitle",
   'imageeditor.menu.undo_unlock_layer': "Katmanın kilidini aç",
   'imageeditor.menu.undo_load_selection': "Seçimi yükle",
+  'imageeditor.menu.solid_color_dots': 'Düz renk…',
+  'imageeditor.menu.outline_dots': 'Kontur…',
 });

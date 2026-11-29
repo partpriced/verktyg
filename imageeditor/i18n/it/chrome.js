@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'imageeditor.chrome.avg5': 'Media 5 × 5',
   'imageeditor.chrome.avg11': 'Media 11 × 11',
   'imageeditor.chrome.fit_screen': 'Adatta allo schermo',
+  'imageeditor.chrome.shape_kind': 'Forma',
+  'imageeditor.chrome.fill': 'Riempimento',
+  'imageeditor.chrome.fill_color': 'Colore di riempimento',
+  'imageeditor.chrome.stroke_color': 'Colore del tratto',
+  'imageeditor.chrome.stroke_width': 'Spessore del tratto',
+  'imageeditor.chrome.stroke_pos': 'Posizione del tratto',
+  'imageeditor.chrome.pos_inside': 'Interno',
+  'imageeditor.chrome.pos_center': 'Centrato',
+  'imageeditor.chrome.pos_outside': 'Esterno',
 });

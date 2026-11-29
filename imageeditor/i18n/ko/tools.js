@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'imageeditor.tool.sample_composite': '합성 샘플링',
   'imageeditor.tool.sample_layer': '레이어 샘플링',
   'imageeditor.tool.transparent_here': '여기는 투명합니다: 색은 바뀌지 않습니다',
+  'imageeditor.tool.step_edit_shape': '도형 편집',
+  'imageeditor.tool.rasterized_fill': '채우기 레이어를 래스터화했습니다',
 });

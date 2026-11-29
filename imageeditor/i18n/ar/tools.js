@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'imageeditor.tool.sample_composite': "أخذ عينات من المركّب",
   'imageeditor.tool.sample_layer': "أخذ عينات من الطبقة",
   'imageeditor.tool.transparent_here': "شفاف هنا: اللون لم يتغير",
+  'imageeditor.tool.step_edit_shape': 'تحرير الشكل',
+  'imageeditor.tool.rasterized_fill': 'طبقة التعبئة حُوّلت إلى صورة',
 });

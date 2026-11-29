@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'imageeditor.chrome.avg5': '5 × 5 平均',
   'imageeditor.chrome.avg11': '11 × 11 平均',
   'imageeditor.chrome.fit_screen': '适合屏幕',
+  'imageeditor.chrome.shape_kind': '形状类型',
+  'imageeditor.chrome.fill': '填充',
+  'imageeditor.chrome.fill_color': '填充颜色',
+  'imageeditor.chrome.stroke_color': '描边颜色',
+  'imageeditor.chrome.stroke_width': '描边宽度',
+  'imageeditor.chrome.stroke_pos': '描边位置',
+  'imageeditor.chrome.pos_inside': '内部',
+  'imageeditor.chrome.pos_center': '居中',
+  'imageeditor.chrome.pos_outside': '外部',
 });

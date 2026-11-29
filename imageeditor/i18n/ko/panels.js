@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'imageeditor.panel.step_cut': '잘라내기',
   'imageeditor.panel.step_via_cut': '잘라내기로 레이어 만들기',
   'imageeditor.panel.step_via_copy': '복사로 레이어 만들기',
+  'imageeditor.panel.solid_fill': '새 단색 레이어',
+  'imageeditor.panel.solid_title': '단색',
+  'imageeditor.panel.step_fill_color': '채우기 색',
+  'imageeditor.panel.outline': '외곽선…',
 });

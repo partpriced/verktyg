@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'imageeditor.chrome.avg5': 'Moyenne 5 × 5',
   'imageeditor.chrome.avg11': 'Moyenne 11 × 11',
   'imageeditor.chrome.fit_screen': 'Ajuster à l’écran',
+  'imageeditor.chrome.shape_kind': 'Forme',
+  'imageeditor.chrome.fill': 'Remplissage',
+  'imageeditor.chrome.fill_color': 'Couleur de remplissage',
+  'imageeditor.chrome.stroke_color': 'Couleur du contour',
+  'imageeditor.chrome.stroke_width': 'Épaisseur du contour',
+  'imageeditor.chrome.stroke_pos': 'Position du contour',
+  'imageeditor.chrome.pos_inside': 'Intérieur',
+  'imageeditor.chrome.pos_center': 'Centré',
+  'imageeditor.chrome.pos_outside': 'Extérieur',
 });

@@ -78,4 +78,13 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'imageeditor.chrome.avg5': 'Середнє 5 × 5',
   'imageeditor.chrome.avg11': 'Середнє 11 × 11',
   'imageeditor.chrome.fit_screen': 'Умістити на екран',
+  'imageeditor.chrome.shape_kind': 'Фігура',
+  'imageeditor.chrome.fill': 'Заливка',
+  'imageeditor.chrome.fill_color': 'Колір заливки',
+  'imageeditor.chrome.stroke_color': 'Колір обведення',
+  'imageeditor.chrome.stroke_width': 'Товщина обведення',
+  'imageeditor.chrome.stroke_pos': 'Розташування обведення',
+  'imageeditor.chrome.pos_inside': 'Всередині',
+  'imageeditor.chrome.pos_center': 'По центру',
+  'imageeditor.chrome.pos_outside': 'Зовні',
 });

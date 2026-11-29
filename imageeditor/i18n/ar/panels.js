@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'imageeditor.panel.step_cut': "قص",
   'imageeditor.panel.step_via_cut': "طبقة عبر القص",
   'imageeditor.panel.step_via_copy': "طبقة عبر النسخ",
+  'imageeditor.panel.solid_fill': 'طبقة لون صلب جديدة',
+  'imageeditor.panel.solid_title': 'لون صلب',
+  'imageeditor.panel.step_fill_color': 'لون التعبئة',
+  'imageeditor.panel.outline': 'حد خارجي…',
 });

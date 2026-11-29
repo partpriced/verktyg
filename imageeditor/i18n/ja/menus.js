@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'imageeditor.menu.undo_lock_layer': 'レイヤーをロック',
   'imageeditor.menu.undo_unlock_layer': 'レイヤーのロックを解除',
   'imageeditor.menu.undo_load_selection': '選択範囲を読み込み',
+  'imageeditor.menu.solid_color_dots': '単色…',
+  'imageeditor.menu.outline_dots': 'アウトライン…',
 });

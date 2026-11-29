@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'imageeditor.chrome.avg5': "5 × 5 ortalama",
   'imageeditor.chrome.avg11': "11 × 11 ortalama",
   'imageeditor.chrome.fit_screen': "Ekrana sığdır",
+  'imageeditor.chrome.shape_kind': 'Şekil',
+  'imageeditor.chrome.fill': 'Dolgu',
+  'imageeditor.chrome.fill_color': 'Dolgu rengi',
+  'imageeditor.chrome.stroke_color': 'Kontur rengi',
+  'imageeditor.chrome.stroke_width': 'Kontur kalınlığı',
+  'imageeditor.chrome.stroke_pos': 'Kontur konumu',
+  'imageeditor.chrome.pos_inside': 'İçeride',
+  'imageeditor.chrome.pos_center': 'Ortada',
+  'imageeditor.chrome.pos_outside': 'Dışarıda',
 });

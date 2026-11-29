@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'imageeditor.chrome.avg5': 'Gemiddelde 5 × 5',
   'imageeditor.chrome.avg11': 'Gemiddelde 11 × 11',
   'imageeditor.chrome.fit_screen': 'Passend in het scherm',
+  'imageeditor.chrome.shape_kind': 'Vorm',
+  'imageeditor.chrome.fill': 'Vulling',
+  'imageeditor.chrome.fill_color': 'Vulkleur',
+  'imageeditor.chrome.stroke_color': 'Lijnkleur',
+  'imageeditor.chrome.stroke_width': 'Lijndikte',
+  'imageeditor.chrome.stroke_pos': 'Lijnpositie',
+  'imageeditor.chrome.pos_inside': 'Binnen',
+  'imageeditor.chrome.pos_center': 'Gecentreerd',
+  'imageeditor.chrome.pos_outside': 'Buiten',
 });

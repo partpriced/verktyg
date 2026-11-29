@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'imageeditor.panel.step_cut': 'Couper',
   'imageeditor.panel.step_via_cut': 'Calque par couper',
   'imageeditor.panel.step_via_copy': 'Calque par copier',
+  'imageeditor.panel.solid_fill': 'Nouveau calque de couleur unie',
+  'imageeditor.panel.solid_title': 'Couleur unie',
+  'imageeditor.panel.step_fill_color': 'Couleur de remplissage',
+  'imageeditor.panel.outline': 'Contour…',
 });

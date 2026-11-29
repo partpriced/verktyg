@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'imageeditor.panel.step_cut': 'Ausschneiden',
   'imageeditor.panel.step_via_cut': 'Ebene durch Ausschneiden',
   'imageeditor.panel.step_via_copy': 'Ebene durch Kopieren',
+  'imageeditor.panel.solid_fill': 'Neue Volltonfarbe-Ebene',
+  'imageeditor.panel.solid_title': 'Volltonfarbe',
+  'imageeditor.panel.step_fill_color': 'Füllfarbe',
+  'imageeditor.panel.outline': 'Kontur…',
 });

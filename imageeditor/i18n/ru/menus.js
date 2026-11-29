@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'imageeditor.menu.undo_lock_layer': 'Заблокировать слой',
   'imageeditor.menu.undo_unlock_layer': 'Разблокировать слой',
   'imageeditor.menu.undo_load_selection': 'Загрузить выделение',
+  'imageeditor.menu.solid_color_dots': 'Сплошной цвет…',
+  'imageeditor.menu.outline_dots': 'Обводка…',
 });

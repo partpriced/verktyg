@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'imageeditor.tool.sample_composite': 'Muestra compuesta',
   'imageeditor.tool.sample_layer': 'Muestra de la capa',
   'imageeditor.tool.transparent_here': 'Transparente aquí: color sin cambios',
+  'imageeditor.tool.step_edit_shape': 'Editar forma',
+  'imageeditor.tool.rasterized_fill': 'Capa de relleno rasterizada',
 });

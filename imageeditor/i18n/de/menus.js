@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'imageeditor.menu.undo_lock_layer': 'Ebene sperren',
   'imageeditor.menu.undo_unlock_layer': 'Ebene entsperren',
   'imageeditor.menu.undo_load_selection': 'Auswahl laden',
+  'imageeditor.menu.solid_color_dots': 'Volltonfarbe…',
+  'imageeditor.menu.outline_dots': 'Kontur…',
 });

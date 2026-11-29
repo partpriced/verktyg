@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'imageeditor.panel.step_cut': '切り取り',
   'imageeditor.panel.step_via_cut': '切り取りによるレイヤー',
   'imageeditor.panel.step_via_copy': 'コピーによるレイヤー',
+  'imageeditor.panel.solid_fill': '新規単色レイヤー',
+  'imageeditor.panel.solid_title': '単色',
+  'imageeditor.panel.step_fill_color': '塗りの色',
+  'imageeditor.panel.outline': 'アウトライン…',
 });

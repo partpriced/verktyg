@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'imageeditor.chrome.avg5': "متوسط 5 × 5",
   'imageeditor.chrome.avg11': "متوسط 11 × 11",
   'imageeditor.chrome.fit_screen': "ملاءمة للشاشة",
+  'imageeditor.chrome.shape_kind': 'نوع الشكل',
+  'imageeditor.chrome.fill': 'التعبئة',
+  'imageeditor.chrome.fill_color': 'لون التعبئة',
+  'imageeditor.chrome.stroke_color': 'لون الحد',
+  'imageeditor.chrome.stroke_width': 'عرض الحد',
+  'imageeditor.chrome.stroke_pos': 'موضع الحد',
+  'imageeditor.chrome.pos_inside': 'داخل',
+  'imageeditor.chrome.pos_center': 'وسط',
+  'imageeditor.chrome.pos_outside': 'خارج',
 });

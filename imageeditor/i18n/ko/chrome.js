@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'imageeditor.chrome.avg5': '5 × 5 평균',
   'imageeditor.chrome.avg11': '11 × 11 평균',
   'imageeditor.chrome.fit_screen': '화면에 맞추기',
+  'imageeditor.chrome.shape_kind': '도형 종류',
+  'imageeditor.chrome.fill': '채우기',
+  'imageeditor.chrome.fill_color': '채우기 색',
+  'imageeditor.chrome.stroke_color': '획 색',
+  'imageeditor.chrome.stroke_width': '획 두께',
+  'imageeditor.chrome.stroke_pos': '획 위치',
+  'imageeditor.chrome.pos_inside': '안쪽',
+  'imageeditor.chrome.pos_center': '가운데',
+  'imageeditor.chrome.pos_outside': '바깥쪽',
 });

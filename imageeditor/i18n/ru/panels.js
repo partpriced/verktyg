@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'imageeditor.panel.step_cut': 'Вырезать',
   'imageeditor.panel.step_via_cut': 'Слой через вырезание',
   'imageeditor.panel.step_via_copy': 'Слой через копирование',
+  'imageeditor.panel.solid_fill': 'Новый слой сплошного цвета',
+  'imageeditor.panel.solid_title': 'Сплошной цвет',
+  'imageeditor.panel.step_fill_color': 'Цвет заливки',
+  'imageeditor.panel.outline': 'Обводка…',
 });

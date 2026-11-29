@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'imageeditor.menu.undo_lock_layer': 'Verrouiller le calque',
   'imageeditor.menu.undo_unlock_layer': 'Déverrouiller le calque',
   'imageeditor.menu.undo_load_selection': 'Charger la sélection',
+  'imageeditor.menu.solid_color_dots': 'Couleur unie…',
+  'imageeditor.menu.outline_dots': 'Contour…',
 });

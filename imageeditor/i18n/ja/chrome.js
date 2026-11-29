@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'imageeditor.chrome.avg5': '5 × 5 の平均',
   'imageeditor.chrome.avg11': '11 × 11 の平均',
   'imageeditor.chrome.fit_screen': '画面に合わせる',
+  'imageeditor.chrome.shape_kind': '図形の種類',
+  'imageeditor.chrome.fill': '塗り',
+  'imageeditor.chrome.fill_color': '塗りの色',
+  'imageeditor.chrome.stroke_color': '線の色',
+  'imageeditor.chrome.stroke_width': '線の幅',
+  'imageeditor.chrome.stroke_pos': '線の位置',
+  'imageeditor.chrome.pos_inside': '内側',
+  'imageeditor.chrome.pos_center': '中央',
+  'imageeditor.chrome.pos_outside': '外側',
 });
