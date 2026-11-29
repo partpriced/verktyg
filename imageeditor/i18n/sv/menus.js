@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.menu.undo_lock_layer': 'Lås lager',
   'imageeditor.menu.undo_unlock_layer': 'Lås upp lager',
   'imageeditor.menu.undo_load_selection': 'Läs in markering',
+  'imageeditor.menu.solid_color_dots': 'Enfärgad…',
+  'imageeditor.menu.outline_dots': 'Kontur…',
 });

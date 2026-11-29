@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'imageeditor.panel.step_cut': 'Cut',
   'imageeditor.panel.step_via_cut': 'Layer via Cut',
   'imageeditor.panel.step_via_copy': 'Layer via Copy',
+  'imageeditor.panel.solid_fill': 'New solid colour layer',
+  'imageeditor.panel.solid_title': 'Solid colour',
+  'imageeditor.panel.step_fill_color': 'Fill Colour',
+  'imageeditor.panel.outline': 'Outline…',
 });

@@ -18,7 +18,7 @@ function cutSel() {
   if (L.locked) { toast(tr('imageeditor.io.layer_locked')); return; }
   copySel(false);
   if (D.sel) clearSelectionPixels(tr('imageeditor.io.step_cut'));
-  else { patchLayer(L.id, { canvas: mkCanvas(1, 1), x: 0, y: 0, text: null }); commit(tr('imageeditor.io.step_cut')); }
+  else { patchLayer(L.id, { canvas: mkCanvas(1, 1), x: 0, y: 0, text: null, shape: null, fill: null }); commit(tr('imageeditor.io.step_cut')); }
 }
 /** name: a file's name, or a key of imageeditor.layer.* (the default name in the chosen language, see nextName). */
 function pasteCanvas(c, x, y, name = 'imageeditor.layer.pasted') {

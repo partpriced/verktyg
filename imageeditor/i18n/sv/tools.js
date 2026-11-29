@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.tool.sample_composite': 'Sampla sammansatt bild',
   'imageeditor.tool.sample_layer': 'Sampla lager',
   'imageeditor.tool.transparent_here': 'Genomskinligt här: färgen ändrades inte',
+  'imageeditor.tool.step_edit_shape': 'Redigera form',
+  'imageeditor.tool.rasterized_fill': 'Fyllningslagret rastrerades',
 });

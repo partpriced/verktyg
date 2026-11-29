@@ -175,4 +175,6 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'imageeditor.menu.undo_lock_layer': 'Lock Layer',
   'imageeditor.menu.undo_unlock_layer': 'Unlock Layer',
   'imageeditor.menu.undo_load_selection': 'Load Selection',
+  'imageeditor.menu.solid_color_dots': 'Solid Color…',
+  'imageeditor.menu.outline_dots': 'Outline…',
 });

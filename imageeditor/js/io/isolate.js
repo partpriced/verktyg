@@ -14,7 +14,7 @@ async function isolateSubject(id = D.activeId) {
   if (!H) return toast(tr('imageeditor.io.no_drive'));
   const L = D.layers.find((l) => l.id === id) || activeLayer();
   if (!L) return;
-  if (L.text || L.shape) { toast(tr('imageeditor.io.rasterize_first')); return; }
+  if (isLiveLayer(L)) { toast(tr('imageeditor.io.rasterize_first')); return; }
   if (L.mask && !(await confirmDlg(tr('imageeditor.io.replace_mask'), tr('imageeditor.io.replace_mask_body', { name: L.name }), tr('imageeditor.io.continue')))) return;
   const requestId = isoId(), name = (L.name || 'Layer') // i18n-ignore: a file name.replace(/[\\/:*?"<>|]+/g, '-') + '.png';
   const blob = await canvasToBlob(copyCanvas(L.canvas), 'image/png');

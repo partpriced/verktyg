@@ -98,4 +98,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.panel.step_cut': 'Klipp ut',
   'imageeditor.panel.step_via_cut': 'Lager genom urklipp',
   'imageeditor.panel.step_via_copy': 'Lager genom kopiering',
+  'imageeditor.panel.solid_fill': 'Nytt enfärgat lager',
+  'imageeditor.panel.solid_title': 'Enfärgad',
+  'imageeditor.panel.step_fill_color': 'Fyllningsfärg',
+  'imageeditor.panel.outline': 'Kontur…',
 });

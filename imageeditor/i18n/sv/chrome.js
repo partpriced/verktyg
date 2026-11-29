@@ -77,4 +77,13 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.chrome.avg5': 'Medelvärde 5 × 5',
   'imageeditor.chrome.avg11': 'Medelvärde 11 × 11',
   'imageeditor.chrome.fit_screen': 'Anpassa',
+  'imageeditor.chrome.shape_kind': 'Form',
+  'imageeditor.chrome.fill': 'Fyllning',
+  'imageeditor.chrome.fill_color': 'Fyllningsfärg',
+  'imageeditor.chrome.stroke_color': 'Linjefärg',
+  'imageeditor.chrome.stroke_width': 'Linjebredd',
+  'imageeditor.chrome.stroke_pos': 'Linjens läge',
+  'imageeditor.chrome.pos_inside': 'Innanför',
+  'imageeditor.chrome.pos_center': 'Centrerad',
+  'imageeditor.chrome.pos_outside': 'Utanför',
 });

@@ -107,4 +107,6 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'imageeditor.tool.sample_composite': 'Sample Composite',
   'imageeditor.tool.sample_layer': 'Sample Layer',
   'imageeditor.tool.transparent_here': 'Transparent here: colour unchanged',
+  'imageeditor.tool.step_edit_shape': 'Edit Shape',
+  'imageeditor.tool.rasterized_fill': 'Fill layer rasterized',
 });
