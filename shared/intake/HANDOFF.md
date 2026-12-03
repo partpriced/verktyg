@@ -73,7 +73,7 @@ may not load shared/intake keeps its old picker as the fallback, marked `intake-
 | a drop on a plain area (no zone UI) | `TlbxIntake.dropTarget(el, { to, mode?(e), data?(e) })` | drop |
 | a paste | automatic: the first spec (paste ≠ false) that takes the file | paste |
 | Open from Files | `TlbxIntake.fromDrive({ to, mode, title, accept })` | drive |
-| ?drive=<id> (another app's Send to… / Open in…), PWA `launchQueue` (manifest `file_handlers`) | `TlbxIntake.launch({ to, mode })` once the app is ready | launch |
+| ?drive=<id> (another app's Send to… / Open in…; several: ?drive=<id>,<id>, `TlbxOuttake.sendAll`), PWA `launchQueue` (manifest `file_handlers`) | `TlbxIntake.launch({ to, mode })` once the app is ready | launch |
 | the Convert dialog's results handed back | `TlbxIntake.fromConvert(outputs, { to, mode })` | convert |
 | Try it with a sample | `TlbxIntake.sample(files or fn, { to, mode })`, or the zone's `sample` option | sample |
 | code (tests, an app API) | `TlbxIntake.take(files, { to })` | api |
@@ -125,7 +125,13 @@ TlbxOuttake.send('code', { id: rec.id, name: rec.name, type: rec.type }) // a fi
 TlbxOuttake.menu(buttonOrPoint, o); TlbxOuttake.button(o, { label: 'Open in…' }); TlbxOuttake.send('upscale', o)
 TlbxOuttake.handover({ from: 'cutout', to: 'imageeditor', types: ['image/*'], replaces: true, label: 'Send to Image Editor as a layer', run: async (ctx) => { … } })
 TlbxOuttake.extend((ctx) => [{ label: 'Add to a workflow…', act }])
+TlbxOuttake.sendAll('scan', files, { from: 'convert' })   // several files to one app in one go
 ```
+
+`sendAll` puts each file in Files and opens the app once on all of them, `?drive=<id>,<id>`: `TlbxHub.consumeLaunch(true)`
+reads every id (no argument: the first record, as before) and `TlbxIntake.launch` takes them as one batch. File Converter's
+"Adjust the crop in Document Scanner" (convert/js/ui/scan-fix.js) uses it. Tests: `tests/scan/receipts.test.html`,
+`tests/convert/receipts.test.html`.
 
 Items, in order: the app's registered handovers (richer, and `replaces` the plain item of that target), every registry app
 that takes the type (`TlbxHub.appsAccepting`; the file goes to Files and the target opens on ?drive=<id>, where its
