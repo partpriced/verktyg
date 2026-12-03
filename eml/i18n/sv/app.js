@@ -83,4 +83,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'eml.err.start': 'Email Viewer kunde inte starta: {error}',
   'eml.err.no_atts_one': 'Meddelandet har inga bilagor.',
   'eml.err.no_atts': 'Meddelandena har inga bilagor.',
+
+  'eml.cmd.attconvert': 'Konvertera bilagor…',
+  'eml.cmd.attpdf': 'Spara bilagor som PDF',
 });

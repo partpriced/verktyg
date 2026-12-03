@@ -74,4 +74,6 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'eml.err.start': 'Email Viewer 无法启动：{error}',
   'eml.err.no_atts_one': '此邮件没有附件。',
   'eml.err.no_atts': '这些邮件没有附件。',
+  'eml.cmd.attconvert': '转换附件…',
+  'eml.cmd.attpdf': '将附件保存为 PDF',
 });
