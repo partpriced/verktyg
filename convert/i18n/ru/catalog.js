@@ -111,4 +111,7 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'convert.cat.other': 'Прочее',
   'convert.cat.text_code': 'Текст и код',
   'convert.cat.maps_and_gps': 'Карты и GPS',
+  'convert.opt.output': 'Результат',
+  'convert.opt.output_one': 'Один файл',
+  'convert.opt.output_each': 'Отдельно для каждого файла',
 });

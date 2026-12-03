@@ -82,4 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'convert.tool.zip_all': 'Baixar tudo em zip',
   'convert.tool.zip_ready': 'Zip pronto.',
   'convert.tool.zipping': 'Compactando o zip…',
+  'convert.bulk.run_sel': 'Converter selecionados ({n})',
+  'convert.row.convert_now': 'Converter {name} agora',
+  'convert.tool.dl_sel_one': 'Baixar selecionado (1)',
+  'convert.tool.zip_sel': 'Baixar selecionados ({n}) em zip',
 });

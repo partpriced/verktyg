@@ -27,4 +27,5 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'convert.run.i_of_n': '{i} / {n} dönüştürülüyor…',
   'convert.run.step': 'Adım {step} / {steps}: {from} → {to}…',
   'convert.run.step_of_n': 'Adım {step} / {steps}: {from} → {to} ({i} / {n})…',
+  'convert.frame.convert_all_n': 'Tümünü dönüştür ({n})',
 });

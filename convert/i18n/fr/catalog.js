@@ -111,4 +111,7 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'convert.cat.other': 'Autres',
   'convert.cat.text_code': 'Texte et code',
   'convert.cat.maps_and_gps': 'Cartes et GPS',
+  'convert.opt.output': 'Sortie',
+  'convert.opt.output_one': 'Un fichier',
+  'convert.opt.output_each': 'Un par fichier',
 });

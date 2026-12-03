@@ -112,4 +112,7 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'convert.cat.other': 'أخرى',
   'convert.cat.text_code': 'النص والشيفرة',
   'convert.cat.maps_and_gps': 'الخرائط وGPS',
+  'convert.opt.output': 'الناتج',
+  'convert.opt.output_one': 'ملف واحد',
+  'convert.opt.output_each': 'ملف منفصل لكل ملف',
 });

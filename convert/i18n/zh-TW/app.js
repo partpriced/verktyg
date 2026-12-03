@@ -25,4 +25,5 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'convert.run.i_of_n': '正在轉換第 {i} 個，共 {n} 個…',
   'convert.run.step': '步驟 {step}／{steps}：{from} → {to}…',
   'convert.run.step_of_n': '步驟 {step}／{steps}：{from} → {to}（第 {i} 個，共 {n} 個）…',
+  'convert.frame.convert_all_n': '全部轉換（{n}）',
 });
