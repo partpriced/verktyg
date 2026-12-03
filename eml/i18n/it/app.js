@@ -78,6 +78,4 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'eml.err.start': 'Impossibile avviare Email Viewer: {error}',
   'eml.err.no_atts_one': 'Questo messaggio non ha allegati.',
   'eml.err.no_atts': 'Questi messaggi non hanno allegati.',
-  'eml.cmd.attconvert': 'Converti allegati…',
-  'eml.cmd.attpdf': 'Salva allegati come PDF',
 });

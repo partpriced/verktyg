@@ -6,7 +6,7 @@
   const S = g.TlbxData, B = g.TlbxBiz, UI = g.TlbxUI, h = g.TlbxBiz.h;
   const NS = (g.TlbxTimesheets = g.TlbxTimesheets || {});
   const $ = (id) => document.getElementById(id);
-  let open = [], settings = null, shows = 0, latest = Promise.resolve();
+  let open = [], settings = null;
   const t = (k, v) => (g.TlbxI18n ? g.TlbxI18n.t(k, v) : k);
 
   const ticked = () => [...document.querySelectorAll('#bRows input[type=checkbox]:checked')].map((b) => open.find((x) => x.id === b.value));
@@ -39,24 +39,9 @@
     paintTotal();
   }
 
-  /** Reads the open time and paints the form. Calls overlap (a store change redraws while Bill repaints), and the reads of
-   *  an older call can finish last: only the newest call paints, so time that was just billed never comes back. */
-  function show(customerId) {
-    const mine = ++shows;
-    latest = paint(customerId, mine);
-    return latest;
-  }
-  /** Resolves when the newest show() has painted. */
-  async function painted() {
-    let p;
-    do { p = latest; await p; } while (p !== latest);
-  }
-
-  async function paint(customerId, mine) {
-    const s = await B.settings();
+  async function show(customerId) {
+    settings = await B.settings();
     const r = await NS.entries.rows();
-    if (mine !== shows) return;
-    settings = s;
     open = r.ok ? r.value.filter((x) => x.state === 'open') : [];
     const cs = customersWithTime(open);
     $('bCustomer').replaceChildren(...cs.map(([id, c]) => h('option', { value: id, text: t('timesheets.bi.to_bill', { name: c.name, time: NS.core.hm(c.minutes) }) })));
@@ -74,13 +59,11 @@
     const due = g.TlbxDocs ? g.TlbxDocs.model.addDays(S.ledger.today(), settings.paymentTermsDays) : undefined;
     const r = await S.timesheets.toInvoice(list.map((x) => x.id), { dueDate: due, taxRate: bp() });
     if (!r.ok) { UI.alert(t('timesheets.bi.not_made'), B.refusal(r)); return; }
-    // The billed time leaves the form first, then the note says it is done: never "made" beside time that looks unbilled
-    show($('bCustomer').value);
-    await painted();
     UI.toast(t('timesheets.bi.made'));
     $('bDone').replaceChildren(t('timesheets.bi.done', { n: r.value.lines.length }) + ' ',
       h('a', { href: `../invoices/#i/${r.value.id}`, text: t('timesheets.bi.open') }), ' ' + t('timesheets.bi.check'));
     $('bDone').hidden = false;
+    await show($('bCustomer').value);
   }
 
   function mount() {

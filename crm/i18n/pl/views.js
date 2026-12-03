@@ -111,7 +111,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'crm.dt.scheduled_meeting': 'Zaplanowano spotkanie. Zobacz je w Calendar lub w Kontaktach zwrotnych.',
   'crm.dt.schedule': 'Zaplanuj',
   'crm.dt.sched_note': 'Dodaje wydarzenie do Calendar, powiązane z tym klientem. Godzina jest w strefie czasowej tego urządzenia.',
-  'crm.dt.pick': 'Wybierz klienta, aby zobaczyć szczegóły',
+  'crm.dt.pick': 'Wybierz klienta, aby zobaczyÄ szczegóły',
   'crm.dt.gone': 'Tego klienta tu już nie ma.',
   'crm.dt.orders': 'Zamówienia',
   'crm.dt.no_orders': 'Nie ma jeszcze zamówień tego klienta.',

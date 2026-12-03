@@ -82,6 +82,4 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'eml.err.start': 'Email Viewer kon niet starten: {error}',
   'eml.err.no_atts_one': 'Dit bericht heeft geen bijlagen.',
   'eml.err.no_atts': 'Deze berichten hebben geen bijlagen.',
-  'eml.cmd.attconvert': 'Bijlagen omzetten…',
-  'eml.cmd.attpdf': 'Bijlagen opslaan als PDF',
 });

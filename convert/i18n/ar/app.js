@@ -31,5 +31,4 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'convert.run.i_of_n': 'جارٍ تحويل {i} من {n}…',
   'convert.run.step': 'الخطوة {step} من {steps}: {from} ← {to}…',
   'convert.run.step_of_n': 'الخطوة {step} من {steps}: {from} ← {to} ({i} من {n})…',
-  'convert.frame.convert_all_n': 'تحويل الكل ({n})',
 });

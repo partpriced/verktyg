@@ -83,8 +83,4 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'convert.tool.zip_all': 'Tümünü zip olarak indir',
   'convert.tool.zip_ready': 'Zip hazır.',
   'convert.tool.zipping': 'Zip paketleniyor…',
-  'convert.bulk.run_sel': 'Seçilenleri dönüştür ({n})',
-  'convert.row.convert_now': '{name} dosyasını şimdi dönüştür',
-  'convert.tool.dl_sel_one': 'Seçileni indir (1)',
-  'convert.tool.zip_sel': 'Seçilenleri ({n}) zip olarak indir',
 });

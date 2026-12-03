@@ -1,10 +1,8 @@
 /* One row of the file list (li.cv-file): a checkbox to select it, the name and kind, its own "Convert to" menu (a
  * format tile and the conversion's name, shared/ui/menubutton.js, searchable by the conversions' keywords), Remove, and
  * the Options of its target (file-opts.js, drawn by the list). Also the menu control the bulk bar uses.
- *   fileRow(it, { reason, run, choices, target, selected, onPick, onSelect, options, route, then, note })
- *     run: the row has its own Convert (data-run, that file only; the tool's list listens)
+ *   fileRow(it, { reason, choices, target, selected, onPick, onSelect, options, route, then })
  *     route: the route's row of tiles (chain-row.js) under the row; then: "+ Then…" beside Convert to
- *     note: a line under the row (a photo Images to PDF kept whole, scan-fix.js)
  *   targetButton({ label, choices, target, onPick, empty, cls })  -> button (a TlbxMenuButton) */
 import { h } from './dom.js';
 import { tr } from '../core/i18n.js';
@@ -39,7 +37,7 @@ export function targetButton({ label, choices, target, onPick, empty, cls = '' }
   return b;
 }
 
-export function fileRow(it, { reason, run = false, choices, target, selected, onPick, onSelect, options = null, route = null, then = null, note = null }) {
+export function fileRow(it, { reason, choices, target, selected, onPick, onSelect, options = null, route = null, then = null }) {
   const meta = `${KIND_LABEL[it.kind] || tr('convert.row.file')} · ${fmtSize(it.size)}`;
   const box = h('input', { type: 'checkbox', class: 'cv-file-check', 'data-select': it.id, 'aria-label': tr('convert.row.select', { name: it.name }), checked: !!selected });
   box.addEventListener('click', (e) => onSelect(it, box.checked, e.shiftKey));
@@ -52,12 +50,9 @@ export function fileRow(it, { reason, run = false, choices, target, selected, on
       h('span', { class: 'cv-file-name', text: it.name }),
       h('span', { class: 'cv-file-meta', text: meta })),
     control,
-    h('div', { class: 'cv-file-acts' },
-      run ? h('button', { type: 'button', class: 'cv-btn cv-small cv-file-run', 'data-run': it.id, 'aria-label': tr('convert.row.convert_now', { name: it.name }) }, tr('convert.tool.convert')) : null,
-      h('button', { type: 'button', class: 'cv-btn cv-small cv-file-rm', 'data-remove': it.id, 'aria-label': tr('convert.row.remove', { name: it.name }) }, tr('ui.remove'))),
+    h('button', { type: 'button', class: 'cv-btn cv-small cv-file-rm', 'data-remove': it.id, 'aria-label': tr('convert.row.remove', { name: it.name }) }, tr('ui.remove')),
     reason ? null : route,
     options,
     reason ? h('p', { class: 'cv-file-msg' }, reason) : null,
-    it.error ? h('p', { class: 'cv-file-msg cv-error', role: 'alert' }, it.error) : null,
-    reason ? null : note);
+    it.error ? h('p', { class: 'cv-file-msg cv-error', role: 'alert' }, it.error) : null);
 }

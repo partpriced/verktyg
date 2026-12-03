@@ -6,14 +6,11 @@
  *   valuesOf(item, conv, defaults)        the values a file converts with: the option defaults, the page's, the file's own
  *   setValues(items, conv, values)        stores values on these files (for that conversion)
  *   forgetSecrets(items, convs)           drops the values of 'password' options (after Convert)
- *   optionsBox({ conv, values, prefix, label, open, onToggle, onChange(values, final), cls, count, extra })   a <details> with
- *     the controls, or null when the conversion has no options; control ids are cv-o-<prefix><key>; final on a change event;
- *     count: the files on that conversion (an option marked multi, "One file / One per file", needs two, core/each.js);
- *     extra: an element after the controls (Images to PDF's "Adjust the crop in Document Scanner", scan-fix.js) */
+ *   optionsBox({ conv, values, prefix, label, open, onToggle, onChange(values, final), cls })   a <details> with the
+ *     controls, or null when the conversion has no options; control ids are cv-o-<prefix><key>; final on a change event */
 import { h } from './dom.js';
 import { tr } from '../core/i18n.js';
 import { renderOptions, readOptions } from './options.js';
-import { shownSpecs } from '../core/each.js';
 
 export function valuesOf(item, conv, defaults = {}) {
   if (!conv) return {};
@@ -49,18 +46,17 @@ export function changed(conv, values) {
   return parts.join(', ');
 }
 
-export function optionsBox({ conv, values, prefix, label = tr('convert.opts.options'), open = false, onToggle, onChange, cls = '', count = 2, extra = null }) {
-  const specs = conv ? shownSpecs(conv.options, count) : [], shown = { options: specs };
-  if (!specs.length) return null;
+export function optionsBox({ conv, values, prefix, label = tr('convert.opts.options'), open = false, onToggle, onChange, cls = '' }) {
+  if (!conv || !conv.options.length) return null;
   const body = h('div', { class: 'cv-opts-body' });
-  renderOptions(body, specs, values, prefix);
-  const sum = h('span', { class: 'cv-file-opts-sum' }, changed(shown, values));
+  renderOptions(body, conv.options, values, prefix);
+  const sum = h('span', { class: 'cv-file-opts-sum' }, changed(conv, values));
   const box = h('details', { class: 'cv-file-opts ' + cls, open: !!open },
-    h('summary', { class: 'cv-file-opts-h' }, h('span', null, label), sum), body, extra);
+    h('summary', { class: 'cv-file-opts-h' }, h('span', null, label), sum), body);
   box.addEventListener('toggle', () => { if (onToggle) onToggle(box.open); });
   const read = (e) => {
-    const v = readOptions(body, specs, prefix);
-    sum.textContent = changed(shown, { ...values, ...v });
+    const v = readOptions(body, conv.options, prefix);
+    sum.textContent = changed(conv, { ...values, ...v });
     if (onChange) onChange(v, e.type === 'change');   // final: the value is set (not a slider still moving)
   };
   body.addEventListener('input', read);

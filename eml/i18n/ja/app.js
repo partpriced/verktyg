@@ -74,6 +74,4 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'eml.err.start': 'Email Viewer を起動できませんでした：{error}',
   'eml.err.no_atts_one': 'このメッセージには添付ファイルがありません。',
   'eml.err.no_atts': 'これらのメッセージには添付ファイルがありません。',
-  'eml.cmd.attconvert': '添付ファイルを変換…',
-  'eml.cmd.attpdf': '添付ファイルを PDF として保存',
 });

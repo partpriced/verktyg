@@ -76,6 +76,4 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'eml.err.start': 'Email Viewer konnte nicht gestartet werden: {error}',
   'eml.err.no_atts_one': 'Diese Nachricht hat keine Anhänge.',
   'eml.err.no_atts': 'Diese Nachrichten haben keine Anhänge.',
-  'eml.cmd.attconvert': 'Anhänge konvertieren…',
-  'eml.cmd.attpdf': 'Anhänge als PDF speichern',
 });

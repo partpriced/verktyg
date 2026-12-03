@@ -15,7 +15,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 |---|---|---|---|---|---|---|---|---|---|---|
 | Image Editor (`imageeditor`) | ✓ 1 | ✓ 7 | ✓ 34 | ✓ 1 | 2 | ✓ own | ✓ page | ✓ | yes | yes |
 | Vector Editor (`vector`) | ✓ 1 | ✓ 3 | ✓ 10 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
-| PDF Editor (`pdf`) | ✓ 1 | ✓ 7 | ✓ 20 | ✓ 2 | 2 | ✓ own | ✓ page | ✓ | yes | yes |
+| PDF Editor (`pdf`) | ✓ 1 | ✓ 7 | ✓ 23 | ✓ 2 | 2 | ✓ own | ✓ page | ✓ | yes | yes |
 | Label Designer (`label`) | ✓ 1 | ✓ 5 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Background Remover (`cutout`) | ✓ 1 | ✓ 1 | ✓ 1 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | AI Tools (`aitools`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
@@ -48,7 +48,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 | Image to 3D (`img3d`) | ✓ 1 | ✓ 1 | ✓ 1 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Spreadsheet Viewer (`sheetview`) | ✓ 1 | ✓ 2 | ✓ 5 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Hex Editor (`hex`) | ✓ 1 | ✓ 2 | ✓ 4 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
-| Email Viewer (`eml`) | ✓ 1 | ✓ 2 | ✓ 6 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
+| Email Viewer (`eml`) | ✓ 1 | ✓ 2 | ✓ 4 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Checksum (`checksum`) | ✓ 1 | ✓ 2 | ✓ 1 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Compare (`diff`) | ✓ 1 | ✓ 2 | ✓ 2 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
 | Node Calculator (`nodes`) | ✓ 2 | ✓ 1 | ✓ 4 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
@@ -60,7 +60,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 | Colours (`colors`) | ✓ 1 | ✓ 2 | ✓ 10 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
 | Font Creator (`fontcreator`) | ✓ 1 | ✓ 6 | ✓ 17 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Workflows (`workflows`) | ✓ 1 | ✓ 1 | ✓ 7 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
-| File Converter (`convert`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
+| File Converter (`convert`) | ✓ 1 | ✓ 1 | ✓ 2 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Calculator (`calculator`) | ✓ 1 | ✓ 1 | ✓ 1 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | World Clock (`time`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | CRM (`crm`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ records | ✓ page | ✓ | yes | yes |
@@ -98,7 +98,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 
 - create: `new_document`
 - add: `add_image`, `add_pages`, `add_shape`, `add_text`, `insert_pdf`, `paste_in_place`, `paste_on_pages`
-- edit: `arrange_page_object`, `copy_selection`, `delete_page_object`, `delete_pages`, `duplicate_page_object`, `edit_text_block`, `fill_form_field`, `move_annotation_to_page`, `move_page`, `move_page_object`, `move_text_block`, `replace_page_image`, `resize_page_object`, `resize_text_block`, `rotate_page_object`, `rotate_pages`, `rotate_text_block`, `select_text_block`, `set_metadata`, `transform_annotation`
+- edit: `arrange_page_object`, `auto_crop`, `copy_selection`, `crop_pages`, `delete_page_object`, `delete_pages`, `duplicate_page_object`, `edit_text_block`, `fill_form_field`, `move_annotation_to_page`, `move_page`, `move_page_object`, `move_text_block`, `replace_page_image`, `reset_crop`, `resize_page_object`, `resize_text_block`, `rotate_page_object`, `rotate_pages`, `rotate_text_block`, `select_text_block`, `set_metadata`, `transform_annotation`
 - export: `export_pdf`, `export_pdf_contents`
 - operations: `pdf.compress`, `pdf.extract`
 
@@ -339,7 +339,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 
 - create: `new_message`
 - add: `add_attachment`, `add_recipient`
-- edit: `attachments_to_pdf`, `close_message`, `convert_attachments`, `open_file`, `search_messages`, `select_message`
+- edit: `close_message`, `open_file`, `search_messages`, `select_message`
 - export: `export_messages`
 
 ### Checksum
@@ -426,7 +426,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 
 - create: `new_conversion`
 - add: `add_files`
-- edit: `adjust_crop`, `run_conversion`, `set_target`
+- edit: `run_conversion`, `set_target`
 - export: `export_results`
 
 ### Calculator

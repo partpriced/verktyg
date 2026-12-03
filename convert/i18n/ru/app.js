@@ -28,5 +28,4 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'convert.run.i_of_n': 'Преобразуем {i} из {n}…',
   'convert.run.step': 'Шаг {step} из {steps}: {from} → {to}…',
   'convert.run.step_of_n': 'Шаг {step} из {steps}: {from} → {to} ({i} из {n})…',
-  'convert.frame.convert_all_n': 'Преобразовать все ({n})',
 });

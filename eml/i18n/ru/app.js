@@ -86,6 +86,4 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'eml.err.start': 'Email Viewer не удалось запустить: {error}',
   'eml.err.no_atts_one': 'В этом письме нет вложений.',
   'eml.err.no_atts': 'В этих письмах нет вложений.',
-  'eml.cmd.attconvert': 'Преобразовать вложения…',
-  'eml.cmd.attpdf': 'Сохранить вложения как PDF',
 });

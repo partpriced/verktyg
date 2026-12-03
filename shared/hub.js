@@ -187,15 +187,12 @@
    * ("Send to Image Editor", …, and "Save to Files…" with folder). */
   const openIn = (o) => (window.TlbxOuttake ? window.TlbxOuttake.items(o) : []);
   const sendMenuItems = (getBlob, name, type, opts = {}) => openIn({ get: getBlob, name, type, verb: 'ui.outtake.send_to', folder: !!opts.folder });
-  /** If this page was opened with ?drive=<id>, return that Drive record (once) and tidy the URL. Several files sent at once
-   *  (?drive=<id>,<id>, TlbxOuttake.sendAll): all true gives every record, as a list ([] for none). */
-  async function consumeLaunch(all) {
-    const u = new URL(location.href), ids = (u.searchParams.get('drive') || '').split(',').filter(Boolean);
-    if (!ids.length) return all ? [] : null;
+  /** If this page was opened with ?drive=<id>, return that Drive record (once) and tidy the URL. */
+  async function consumeLaunch() {
+    const u = new URL(location.href), id = u.searchParams.get('drive');
+    if (!id) return null;
     u.searchParams.delete('drive'); history.replaceState(null, '', u.pathname + u.search + u.hash);
-    const recs = [];
-    for (const id of all ? ids : ids.slice(0, 1)) { try { const r = await get(id); if (r) { touch(id); recs.push(r); } } catch (e) { /* gone */ } }
-    return all ? recs : recs[0] || null;
+    try { const r = await get(id); if (r) touch(id); return r; } catch (e) { return null; }
   }
   /** A word from the shared tables (shared/i18n: ui/<code>.js and ui/<code>/shell.js), the key without TlbxI18n. */
   const word = (key, vars) => (window.TlbxI18n ? window.TlbxI18n.t(key, vars) : key);
