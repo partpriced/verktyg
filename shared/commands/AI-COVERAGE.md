@@ -48,7 +48,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 | Image to 3D (`img3d`) | ✓ 1 | ✓ 1 | ✓ 1 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Spreadsheet Viewer (`sheetview`) | ✓ 1 | ✓ 2 | ✓ 5 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Hex Editor (`hex`) | ✓ 1 | ✓ 2 | ✓ 4 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
-| Email Viewer (`eml`) | ✓ 1 | ✓ 2 | ✓ 4 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
+| Email Viewer (`eml`) | ✓ 1 | ✓ 2 | ✓ 6 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Checksum (`checksum`) | ✓ 1 | ✓ 2 | ✓ 1 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Compare (`diff`) | ✓ 1 | ✓ 2 | ✓ 2 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
 | Node Calculator (`nodes`) | ✓ 2 | ✓ 1 | ✓ 4 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
@@ -60,7 +60,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 | Colours (`colors`) | ✓ 1 | ✓ 2 | ✓ 10 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
 | Font Creator (`fontcreator`) | ✓ 1 | ✓ 6 | ✓ 17 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Workflows (`workflows`) | ✓ 1 | ✓ 1 | ✓ 7 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
-| File Converter (`convert`) | ✓ 1 | ✓ 1 | ✓ 2 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
+| File Converter (`convert`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Calculator (`calculator`) | ✓ 1 | ✓ 1 | ✓ 1 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | World Clock (`time`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | CRM (`crm`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ records | ✓ page | ✓ | yes | yes |
@@ -339,7 +339,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 
 - create: `new_message`
 - add: `add_attachment`, `add_recipient`
-- edit: `close_message`, `open_file`, `search_messages`, `select_message`
+- edit: `attachments_to_pdf`, `close_message`, `convert_attachments`, `open_file`, `search_messages`, `select_message`
 - export: `export_messages`
 
 ### Checksum
@@ -426,7 +426,7 @@ Covered: 63 of 63 apps. Full suite: 63 of 63 apps.
 
 - create: `new_conversion`
 - add: `add_files`
-- edit: `run_conversion`, `set_target`
+- edit: `adjust_crop`, `run_conversion`, `set_target`
 - export: `export_results`
 
 ### Calculator

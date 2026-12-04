@@ -76,4 +76,6 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'eml.err.start': 'Email Viewer n’a pas pu démarrer : {error}',
   'eml.err.no_atts_one': 'Ce message n’a pas de pièce jointe.',
   'eml.err.no_atts': 'Ces messages n’ont pas de pièce jointe.',
+  'eml.cmd.attconvert': 'Convertir les pièces jointes…',
+  'eml.cmd.attpdf': 'Enregistrer les pièces jointes en PDF',
 });

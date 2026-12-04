@@ -91,4 +91,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'convert.tool.zip_all': 'Завантажити всі як ZIP',
   'convert.tool.zip_ready': 'ZIP готовий.',
   'convert.tool.zipping': 'Пакуємо ZIP…',
+  'convert.bulk.run_sel': 'Перетворити вибрані ({n})',
+  'convert.row.convert_now': 'Перетворити {name} зараз',
+  'convert.tool.dl_sel_one': 'Завантажити вибраний (1)',
+  'convert.tool.zip_sel': 'Завантажити вибрані ({n}) як ZIP',
 });

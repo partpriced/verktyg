@@ -84,4 +84,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'eml.err.start': 'Email Viewer could not start: {error}',
   'eml.err.no_atts_one': 'This message has no attachments.',
   'eml.err.no_atts': 'These messages have no attachments.',
+
+  'eml.cmd.attconvert': 'Convert attachments…',
+  'eml.cmd.attpdf': 'Save attachments as PDF',
 });

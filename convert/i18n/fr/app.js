@@ -26,4 +26,5 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'convert.run.i_of_n': 'Conversion {i} sur {n}…',
   'convert.run.step': 'Étape {step} sur {steps} : {from} → {to}…',
   'convert.run.step_of_n': 'Étape {step} sur {steps} : {from} → {to} ({i} sur {n})…',
+  'convert.frame.convert_all_n': 'Tout convertir ({n})',
 });

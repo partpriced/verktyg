@@ -25,4 +25,5 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'convert.run.i_of_n': '{i} / {n} を変換中…',
   'convert.run.step': 'ステップ {step} / {steps}：{from} → {to}…',
   'convert.run.step_of_n': 'ステップ {step} / {steps}：{from} → {to}（{i} / {n}）…',
+  'convert.frame.convert_all_n': 'すべて変換（{n}）',
 });

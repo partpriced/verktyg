@@ -87,4 +87,6 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'eml.err.start': 'Email Viewer не вдалося запустити: {error}',
   'eml.err.no_atts_one': 'У цьому повідомленні немає вкладень.',
   'eml.err.no_atts': 'У цих повідомленнях немає вкладень.',
+  'eml.cmd.attconvert': 'Перетворити вкладення…',
+  'eml.cmd.attpdf': 'Зберегти вкладення як PDF',
 });

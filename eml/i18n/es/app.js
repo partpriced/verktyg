@@ -82,4 +82,6 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'eml.err.start': 'Email Viewer no pudo iniciarse: {error}',
   'eml.err.no_atts_one': 'Este mensaje no tiene adjuntos.',
   'eml.err.no_atts': 'Estos mensajes no tienen adjuntos.',
+  'eml.cmd.attconvert': 'Convertir adjuntos…',
+  'eml.cmd.attpdf': 'Guardar adjuntos como PDF',
 });
