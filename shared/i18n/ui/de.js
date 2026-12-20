@@ -220,6 +220,10 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'ui.tabs.close_body': '„{name}“ hat ungespeicherte Änderungen. Trotzdem schließen?',
   'ui.tabs.save_title': '„{name}“ in Files speichern',
   'ui.tabs.saved': '{name} in Files gespeichert',
+  'ui.tabs.m_rename': 'Umbenennen',
+  'ui.tabs.m_save': 'In Files speichern',
+  'ui.tabs.m_close_others': 'Andere Tabs schließen',
+  'ui.tabs.m_close_right': 'Tabs rechts schließen',
   'ui.tabs.blank': '{n} Tabs hatten auf diesem Gerät keinen gespeicherten Inhalt und wurden leer geöffnet.',
   'ui.tabs.blank#one': '{n} Tab hatte auf diesem Gerät keinen gespeicherten Inhalt und wurde leer geöffnet.',
   // view modes (shared/viewmode/viewmode.js)

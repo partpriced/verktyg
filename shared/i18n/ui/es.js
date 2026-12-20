@@ -218,6 +218,10 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'ui.tabs.close_body': '“{name}” tiene cambios sin guardar. ¿Cerrarlo de todos modos?',
   'ui.tabs.save_title': 'Guardar “{name}” en Files',
   'ui.tabs.saved': '{name} se ha guardado en Files',
+  'ui.tabs.m_rename': 'Cambiar nombre',
+  'ui.tabs.m_save': 'Guardar en Files',
+  'ui.tabs.m_close_others': 'Cerrar otras pestañas',
+  'ui.tabs.m_close_right': 'Cerrar pestañas a la derecha',
   'ui.tabs.blank': '{n} pestañas no tenían contenido guardado en este dispositivo, así que se abrieron en blanco.',
   'ui.tabs.blank#one': '{n} pestaña no tenía contenido guardado en este dispositivo, así que se abrió en blanco.',
   // view modes (shared/viewmode/viewmode.js)

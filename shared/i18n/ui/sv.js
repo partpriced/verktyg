@@ -219,6 +219,10 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'ui.tabs.close_body': '”{name}” har ändringar som inte har sparats. Vill du stänga det ändå?',
   'ui.tabs.save_title': 'Spara ”{name}” i Filer',
   'ui.tabs.saved': 'Sparade {name} i Filer',
+  'ui.tabs.m_rename': 'Byt namn',
+  'ui.tabs.m_save': 'Spara i Filer',
+  'ui.tabs.m_close_others': 'Stäng andra flikar',
+  'ui.tabs.m_close_right': 'Stäng flikar till höger',
   'ui.tabs.blank': '{n} flikar hade inget sparat innehåll på den här enheten, så de öppnades tomma.',
   'ui.tabs.blank#one': 'En flik hade inget sparat innehåll på den här enheten, så den öppnades tom.',
   // view modes (shared/viewmode/viewmode.js)
