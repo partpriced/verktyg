@@ -214,6 +214,10 @@ window.TlbxI18n && window.TlbxI18n.add('id', {
   'ui.tabs.close_body': '“{name}” punya perubahan yang belum Anda simpan. Tetap tutup?',
   'ui.tabs.save_title': 'Simpan “{name}” ke Files',
   'ui.tabs.saved': '{name} disimpan ke Files',
+  'ui.tabs.m_rename': 'Ganti nama',
+  'ui.tabs.m_save': 'Simpan ke Files',
+  'ui.tabs.m_close_others': 'Tutup tab lain',
+  'ui.tabs.m_close_right': 'Tutup tab di sebelah kanan',
   'ui.tabs.blank': '{n} tab tidak punya konten tersimpan di perangkat ini, jadi dibuka kosong.',
   // view modes (shared/viewmode/viewmode.js)
   'ui.viewmode.full': 'Penuh',

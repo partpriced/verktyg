@@ -215,6 +215,10 @@ window.TlbxI18n && window.TlbxI18n.add('ig', {
   'ui.tabs.close_body': '“{name}” nwere mgbanwe ị na-echekwabeghị. Mechie ya n’agbanyeghị?',
   'ui.tabs.save_title': 'Chekwaa “{name}” na Files',
   'ui.tabs.saved': 'Echekwala {name} na Files',
+  'ui.tabs.m_rename': 'Gbanwee aha',
+  'ui.tabs.m_save': 'Chekwaa na Files',
+  'ui.tabs.m_close_others': 'Mechie taabụ ndị ọzọ',
+  'ui.tabs.m_close_right': 'Mechie taabụ n\'aka nri',
   'ui.tabs.blank': 'Taabụ {n} enweghị ọdịnaya echekwara na ngwaọrụ a, ya mere ha mepere n’efu.',
   // view modes (shared/viewmode/viewmode.js)
   'ui.viewmode.full': 'Zuru ezu',

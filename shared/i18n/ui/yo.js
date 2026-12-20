@@ -215,6 +215,10 @@ window.TlbxI18n && window.TlbxI18n.add('yo', {
   'ui.tabs.close_body': '“{name}” ní àwọn àyípadà tí o kò tíì fi pamọ́. Pa á dé bákan náà?',
   'ui.tabs.save_title': 'Fi “{name}” pamọ́ sí Files',
   'ui.tabs.saved': 'A ti fi {name} pamọ́ sí Files',
+  'ui.tabs.m_rename': 'Tun lórúkọ',
+  'ui.tabs.m_save': 'Fi pamọ́ sí Files',
+  'ui.tabs.m_close_others': 'Pa àwọn taabu míràn',
+  'ui.tabs.m_close_right': 'Pa àwọn taabu ní apa ọ̀tún',
   'ui.tabs.blank': 'Táàbù {n} kò ní àkóónú tí a fi pamọ́ lórí ẹ̀rọ yìí, nítorí náà wọ́n ṣí ní òfìfo.',
   // view modes (shared/viewmode/viewmode.js)
   'ui.viewmode.full': 'Kíkún',

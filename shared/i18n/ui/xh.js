@@ -220,6 +220,10 @@ window.TlbxI18n && window.TlbxI18n.add('xh', {
   'ui.tabs.close_body': '“{name}” inotshintsho ongalugcinanga. Uyivale nangona kunjalo?',
   'ui.tabs.save_title': 'Gcina “{name}” kwi-Tlbx Drive',
   'ui.tabs.saved': '{name} igcinwe kwi-Tlbx Drive',
+  'ui.tabs.m_rename': 'Tshintsha igama',
+  'ui.tabs.m_save': 'Gcina kwi-Tlbx Drive',
+  'ui.tabs.m_close_others': 'Vala ezinye iithebhu',
+  'ui.tabs.m_close_right': 'Vala iithebhu ezikwicala lasekunene',
   'ui.tabs.blank': 'Iithebhu ezi-{n} bezingenanto igciniweyo kwesi sixhobo, ngoko zivuleke zingenanto.',
   'ui.tabs.blank#one': 'Ithebhu e-{n} ibingenanto igciniweyo kwesi sixhobo, ngoko ivuleke ingenanto.',
   // view modes (shared/viewmode/viewmode.js)

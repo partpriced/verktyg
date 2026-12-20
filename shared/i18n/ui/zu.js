@@ -220,6 +220,10 @@ window.TlbxI18n && window.TlbxI18n.add('zu', {
   'ui.tabs.close_body': '“{name}” inezinguquko ongazilondolozanga. Uyivale noma kunjalo?',
   'ui.tabs.save_title': 'Londoloza “{name}” ku-Tlbx Drive',
   'ui.tabs.saved': '{name} kulondolozwe ku-Tlbx Drive',
+  'ui.tabs.m_rename': 'Qamba kabusha',
+  'ui.tabs.m_save': 'Londoloza ku-Tlbx Drive',
+  'ui.tabs.m_close_others': 'Vala amanye amathebhu',
+  'ui.tabs.m_close_right': 'Vala amathebhu angakwesokudla',
   'ui.tabs.blank': 'Amathebhu angu-{n} ayengenakho okulondoloziwe kule divayisi, ngakho avuleke engenalutho.',
   'ui.tabs.blank#one': 'Ithebhu engu-{n} yayingenakho okulondoloziwe kule divayisi, ngakho ivuleke ingenalutho.',
   // view modes (shared/viewmode/viewmode.js)
