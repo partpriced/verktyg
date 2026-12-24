@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'seo.app.eml.description': 'Ouvrez .eml et .mbox dans le navigateur : lisez, cherchez, imprimez, fusionnez en un PDF ou exportez en texte et CSV. Rien n’est envoyé.',
   'seo.app.checksum.title': 'Checksum : vérificateur SHA-256 en ligne, gratuit | ITpris',
   'seo.app.checksum.description': 'Calculez SHA-256, SHA-384, SHA-512 ou SHA-1 de n’importe quel fichier dans le navigateur, et comparez-le à une empreinte publiée. Rien n’est envoyé.',
+  'seo.app.unzip.title': 'Archive Extractor : ouvrir ZIP, RAR et 7z dans le navigateur | ITpris',
+  'seo.app.unzip.description': 'Ouvrez des archives ZIP, RAR, 7z, TAR et GZ dans le navigateur, prévisualisez et extrayez un fichier ou tous. Créez aussi des ZIP. Rien n\'est envoyé.',
   'seo.app.diff.title': 'Compare : comparer deux textes, fichiers, PDF ou images | ITpris',
   'seo.app.diff.description': 'Comparez deux textes, fichiers de code, JSON, CSV, PDF ou images dans le navigateur : chaque modification mot à mot, un rapport et un .patch. Rien n’est envoyé.',
   'seo.app.text.title': 'Word Counter : compteur de mots et outils de texte gratuits | ITpris',

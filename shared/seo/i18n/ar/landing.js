@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.landing.eml.description': 'يعرض Email Viewer رسائل البريد (.eml) وصناديقه (.mbox) ويطبعها: الترويسات وHTML والنص والمرفقات، مع قائمة قابلة للبحث، وتصدير إلى PDF والنص وCSV.',
   'seo.landing.checksum.title': 'أداة مجانية لفحص بصمة الملفات: بصمات SHA-256 والتحقق | ITpris',
   'seo.landing.checksum.description': 'يحسب Checksum بصمات SHA-256 وSHA-384 وSHA-512 وSHA-1 لأي ملف في متصفحك، ويتحقق من الملف مقارنةً ببصمة منشورة. ولا يُرفع أي شيء.',
+  'seo.landing.unzip.title': 'فك ضغط مجاني على الإنترنت: استخرج ملفات ZIP وRAR و7z | ITpris',
+  'seo.landing.unzip.description': 'يفتح Archive Extractor ملفات ZIP وRAR و7z وTAR وGZ وXZ وISO على جهازك، ويعرضها، ويستخرج الملفات إلى مجلد أو إلى Files. لا يُرفع أي شيء.',
   'seo.landing.diff.title': 'أداة مقارنة مجانية: قارن النصوص والملفات وPDF والصور | ITpris',
   'seo.landing.diff.description': 'يُظهر Compare ما تغيّر بين نصين أو ملفي شيفرة أو JSON أو CSV أو PDF أو صورتين، جنباً إلى جنب وكلمةً بكلمة، مجاناً. ولا يُرفع أي شيء.',
   'seo.landing.text.title': 'عداد كلمات وعداد أحرف مجاني عبر الإنترنت | Word Counter',

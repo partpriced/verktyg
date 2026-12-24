@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.landing.eml.description': 'Email Viewer toont en drukt e-mailbestanden (.eml) en mailboxen (.mbox) af: kopregels, HTML, tekst en bijlagen, en export naar pdf, tekst en CSV.',
   'seo.landing.checksum.title': 'Gratis checksumtool: SHA-256-hashes en controle | ITpris',
   'seo.landing.checksum.description': 'Checksum berekent SHA-256-, SHA-384-, SHA-512- en SHA-1-hashes van elk bestand in je browser en controleert een bestand tegen een gepubliceerde hash.',
+  'seo.landing.unzip.title': 'Gratis online unzippen: ZIP-, RAR- en 7z-bestanden uitpakken | ITpris',
+  'seo.landing.unzip.description': 'Archive Extractor opent ZIP, RAR, 7z, TAR, GZ, XZ en ISO op je apparaat, toont een voorbeeld en pakt bestanden uit in een map of Files. Er wordt niets geüpload.',
   'seo.landing.diff.title': 'Gratis vergelijkingstool: teksten, pdf’s en afbeeldingen | ITpris',
   'seo.landing.diff.description': 'Compare toont wat er tussen twee teksten, bestanden, JSON- of CSV-bestanden, pdf’s of afbeeldingen is veranderd, naast elkaar en woord voor woord. Gratis.',
   'seo.landing.text.title': 'Gratis woordenteller en tekenteller online | Word Counter',

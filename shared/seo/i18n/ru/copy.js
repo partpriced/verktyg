@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'seo.app.eml.description': 'Открывайте файлы .eml и почтовые ящики .mbox в браузере. Читайте, ищите и печатайте письма, объединяйте много писем в один PDF или экспортируйте текст и CSV.',
   'seo.app.checksum.title': 'Checksum: онлайн-проверка хеша SHA-256 файла, бесплатно | ITpris',
   'seo.app.checksum.description': 'Считайте SHA-256, SHA-384, SHA-512 или SHA-1 для любого файла в браузере и сверяйте его с опубликованным хешем. Ничего не отправляется.',
+  'seo.app.unzip.title': 'Archive Extractor: открывайте ZIP-, RAR- и 7z-файлы в браузере | ITpris',
+  'seo.app.unzip.description': 'Открывайте архивы ZIP, RAR, 7z, TAR и GZ в браузере, просматривайте файлы и извлекайте один или все. Также создавайте ZIP-файлы. Ничего не загружается.',
   'seo.app.diff.title': 'Compare: сравнение текстов, файлов, PDF и изображений | ITpris',
   'seo.app.diff.description': 'Сравнивайте два текста, файлы кода, JSON, CSV, PDF или изображения в браузере: каждое изменение по словам, отчёт и .patch. Ничего не отправляется.',
   'seo.app.text.title': 'Word Counter: бесплатный счётчик слов и инструменты для текста | ITpris',

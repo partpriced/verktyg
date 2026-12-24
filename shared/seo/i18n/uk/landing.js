@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'seo.landing.eml.description': 'Email Viewer переглядає й друкує файли .eml і .mbox: заголовки, HTML, текст і вкладення, а також експорт у PDF, текст і CSV. Нічого не вивантажується.',
   'seo.landing.checksum.title': 'Checksum: онлайн-перевірка хешу SHA-256, безкоштовно | ITpris',
   'seo.landing.checksum.description': 'Checksum обчислює хеші SHA-256, SHA-384, SHA-512 і SHA-1 для будь-якого файлу у браузері й звіряє файл з опублікованим хешем. Нічого не вивантажується.',
+  'seo.landing.unzip.title': 'Безкоштовне розпакування онлайн: витягуйте ZIP, RAR і 7z | ITpris',
+  'seo.landing.unzip.description': 'Archive Extractor відкриває на пристрої файли ZIP, RAR, 7z, TAR, GZ, XZ і ISO, показує вміст і розпаковує файли в теку або на Files. Нічого не вивантажується.',
   'seo.landing.diff.title': 'Безкоштовне порівняння текстів, файлів, PDF і зображень | ITpris',
   'seo.landing.diff.description': 'Compare показує зміни між двома текстами, файлами коду, JSON, CSV, PDF чи зображеннями, поруч і слово за словом. Безкоштовно, без вивантаження.',
   'seo.landing.text.title': 'Безкоштовний лічильник слів і символів онлайн | Word Counter',

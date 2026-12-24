@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.landing.eml.description': 'Email Viewer zeigt und druckt E-Mail-Dateien (.eml) und Postfächer (.mbox): Kopfzeilen, HTML, Text und Anhänge, Export als PDF, Text und CSV.',
   'seo.landing.checksum.title': 'Prüfsummen-Werkzeug: SHA-256-Hashes berechnen und prüfen | ITpris',
   'seo.landing.checksum.description': 'Checksum berechnet SHA-256-, SHA-384-, SHA-512- und SHA-1-Hashes jeder Datei im Browser und prüft sie gegen einen veröffentlichten Hash. Kein Upload.',
+  'seo.landing.unzip.title': 'Kostenlos online entpacken: ZIP-, RAR- und 7z-Dateien | ITpris',
+  'seo.landing.unzip.description': 'Archive Extractor öffnet ZIP, RAR, 7z, TAR, GZ, XZ und ISO lokal, zeigt eine Vorschau und entpackt sie in einen Ordner oder nach Files. Nichts wird hochgeladen.',
   'seo.landing.diff.title': 'Kostenloses Vergleichswerkzeug für Texte, Dateien, PDFs | ITpris',
   'seo.landing.diff.description': 'Compare zeigt Änderungen zwischen zwei Texten, Code-, JSON- oder CSV-Dateien, PDFs oder Bildern, nebeneinander und Wort für Wort. Kostenlos.',
   'seo.landing.text.title': 'Kostenloser Wortzähler und Zeichenzähler online | Word Counter',

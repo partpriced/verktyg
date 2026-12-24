@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.landing.eml.description': 'Email Viewer e-posta dosyalarını (.eml) ve posta kutularını (.mbox) önizler, yazdırır: başlıklar, HTML, metin, ekler; PDF, metin ve CSV dışa aktarma.',
   'seo.landing.checksum.title': 'Ücretsiz dosya sağlama toplamı aracı: SHA-256 özetleri | ITpris',
   'seo.landing.checksum.description': 'Checksum, herhangi bir dosya için SHA-256, SHA-384, SHA-512 ve SHA-1 özetlerini tarayıcınızda hesaplar ve yayımlanmış bir özetle denetler. Yükleme yok.',
+  'seo.landing.unzip.title': 'Ücretsiz online açma: ZIP, RAR ve 7z dosyalarını çıkarın | ITpris',
+  'seo.landing.unzip.description': 'Archive Extractor, ZIP, RAR, 7z, TAR, GZ, XZ ve ISO dosyalarını cihazınızda açar, önizler ve dosyaları bir klasöre ya da Files\'a çıkarır. Hiçbir şey yüklenmez.',
   'seo.landing.diff.title': 'Ücretsiz fark aracı: metin, dosya, PDF ve resim | ITpris',
   'seo.landing.diff.description': 'Compare iki metin, kod dosyası, JSON ya da CSV, PDF ya da resim arasındaki değişiklikleri yan yana ve kelime kelime gösterir. Ücretsiz; yükleme yok.',
   'seo.landing.text.title': 'Ücretsiz kelime sayacı ve karakter sayacı çevrimiçi | Word Counter',

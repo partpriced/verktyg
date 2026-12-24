@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.landing.eml.description': 'Email Viewer mostra in anteprima e stampa file email (.eml) e caselle (.mbox): intestazioni, testo, allegati, ricerca ed esportazione in PDF, testo e CSV.',
   'seo.landing.checksum.title': 'Checksum: hash e verifica SHA-256 dei file, gratis | ITpris',
   'seo.landing.checksum.description': 'Checksum calcola gli hash SHA-256, SHA-384, SHA-512 e SHA-1 di ogni file nel browser e verifica un file rispetto a un hash pubblicato. Nulla viene caricato.',
+  'seo.landing.unzip.title': 'Estrazione online gratuita: estrai file ZIP, RAR e 7z | ITpris',
+  'seo.landing.unzip.description': 'Archive Extractor apre sul tuo dispositivo file ZIP, RAR, 7z, TAR, GZ, XZ e ISO, li visualizza ed estrae i file in una cartella o su Files. Nulla viene caricato.',
   'seo.landing.diff.title': 'Strumento di confronto gratuito: testi, file, PDF e immagini | ITpris',
   'seo.landing.diff.description': 'Compare mostra cosa è cambiato tra due testi, file di codice, JSON o CSV, PDF o immagini, affiancati e parola per parola, gratis. Nulla viene caricato.',
   'seo.landing.text.title': 'Contatore di parole e di caratteri gratis online | Word Counter',

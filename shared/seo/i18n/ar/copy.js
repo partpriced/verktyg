@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.app.eml.description': 'افتح ملفات .eml وصناديق بريد .mbox في متصفحك. اقرأها وابحث فيها واطبعها، أو ادمج عدة رسائل في PDF واحد، أو صدّر النص وCSV. ولا يُرفع شيء.',
   'seo.app.checksum.title': 'Checksum: فاحص بصمة ملفات SHA-256 على الإنترنت مجاناً | ITpris',
   'seo.app.checksum.description': 'احسب SHA-256 أو SHA-384 أو SHA-512 أو SHA-1 لأي ملف في متصفحك، وقارنها بالبصمة التي نشرها الناشر لتعرف هل الملف سليم. ولا يُرفع أي شيء.',
+  'seo.app.unzip.title': 'Archive Extractor: افتح ملفات ZIP وRAR و7z في متصفحك | ITpris',
+  'seo.app.unzip.description': 'افتح أرشيفات ZIP وRAR و7z وTAR وGZ في متصفحك، وانظر داخلها، وعاين الملفات، واستخرج واحدًا أو الكل. وأنشئ ملفات ZIP أيضًا. لا يُرفع أي شيء.',
   'seo.app.diff.title': 'Compare: قارن نصين أو ملفين أو PDF أو صورتين | ITpris',
   'seo.app.diff.description': 'قارن نصين أو ملفات شيفرة أو JSON أو CSV أو PDF أو صوراً في متصفحك: كل تغيير كلمةً بكلمة، وتقرير وملف .patch. ولا يُرفع أي شيء.',
   'seo.app.text.title': 'Word Counter: عداد كلمات مجاني وأدوات نصية | ITpris',

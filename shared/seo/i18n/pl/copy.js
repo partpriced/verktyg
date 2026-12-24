@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'seo.app.eml.description': 'Otwieraj pliki .eml i skrzynki .mbox w przeglądarce. Czytaj, przeszukuj i drukuj je, łącz wiele w jeden PDF albo eksportuj tekst i CSV. Nic nie jest przesyłane.',
   'seo.app.checksum.title': 'Checksum: darmowy sprawdzacz skrótu SHA-256 online | ITpris',
   'seo.app.checksum.description': 'Oblicz SHA-256, SHA-384, SHA-512 lub SHA-1 dla dowolnego pliku w przeglądarce i porównaj go z opublikowanym skrótem. Nic nie jest przesyłane.',
+  'seo.app.unzip.title': 'Archive Extractor: otwórz pliki ZIP, RAR i 7z w przeglądarce | ITpris',
+  'seo.app.unzip.description': 'Otwieraj archiwa ZIP, RAR, 7z, TAR i GZ w przeglądarce, podglądaj pliki i wypakuj jeden lub wszystkie. Twórz też pliki ZIP. Nic nie jest wysyłane.',
   'seo.app.diff.title': 'Compare: porównaj dwa teksty, pliki, PDF-y lub obrazy | ITpris',
   'seo.app.diff.description': 'Porównuj dwa teksty, pliki kodu, JSON, CSV, PDF-y lub obrazy w przeglądarce: każda zmiana słowo po słowie, raport i plik .patch. Nic nie jest przesyłane.',
   'seo.app.text.title': 'Word Counter: darmowy licznik słów i narzędzia tekstowe | ITpris',
