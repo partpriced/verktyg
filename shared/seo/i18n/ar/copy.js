@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.app.transcribe.description': 'سجّل صوتك أو أضف ملفات MP3 أو WAV أو فيديو، واحصل على النص على جهازك بواسطة Whisper. صحّحه، ثم احفظه نصاً أو Word أو ترجمة مصاحبة.',
   'seo.app.recorder.title': 'Screen Recorder: مسجّل شاشة مجاني في متصفحك | ITpris',
   'seo.app.recorder.description': 'سجّل شاشتك أو تبويباً أو كاميرتك أو ميكروفونك، أو الشاشة مع كاميرتك في إحدى الزوايا. اقصّه واحفظه بصيغة WebM أو MP4 أو GIF. ولا يُرفع شيء.',
+  'seo.app.shrink.title': 'Video Compressor: ضغط الفيديو إلى 10 MB، مجانًا | ITpris',
+  'seo.app.shrink.description': 'اضغط الفيديو إلى حد حجم: 10 MB لـ Discord، أو 25 MB للبريد، أو حجم خاص بك. يُحسب معدل البت من مدة الفيديو. مجانًا، دون رفع، على جهازك.',
   'seo.app.serials.title': 'عدّاد الأرقام التسلسلية: عدّ الأرقام الفريدة من الصور | ITpris',
   'seo.app.serials.description': 'اقرأ الأرقام التسلسلية من دفعة صور، وعدّ كل رقم فريد مرة واحدة، مع جدول بالإجماليات وقائمة بالصور التي تحتاج مراجعة يدوية. يعمل في متصفحك، ولا يُرفع أي شيء.',
   'seo.app.qr.title': 'QR Code Generator: رموز QR للروابط وWi-Fi وجهات الاتصال | ITpris',

@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.landing.transcribe.description': 'Record your voice or add audio and video files, and Whisper turns the speech into text in your browser. Edit it, then save TXT, Word, SRT or VTT.',
   'seo.landing.recorder.title': 'Free online screen recorder with webcam, no install | ITpris',
   'seo.landing.recorder.description': 'Screen Recorder records your screen, a window or tab, your webcam and microphone in the browser, with a countdown, pause and trim. No sign-up, no watermark.',
+  'seo.landing.shrink.title': 'Free video compressor to a target size, no upload | ITpris',
+  'seo.landing.shrink.description': 'Video Compressor compresses a video to fit 8, 10, 25 or 50 MB, or your own size, in the browser, with two passes to hit it. No sign-up, no watermark.',
   'seo.landing.serials.title': 'Free serial number counter from photos | ITpris',
   'seo.landing.serials.description': 'Serial Counter reads serial numbers from a batch of photos on this device, lists each unique serial once and totals the quantity. Nothing is uploaded.',
   'seo.landing.qr.title': 'Free QR code generator with logo, Wi-Fi and vCard | QR Code Generator',

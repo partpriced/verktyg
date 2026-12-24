@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.app.transcribe.description': 'Registra la voce o aggiungi file MP3, WAV o video e ottieni il testo sul tuo dispositivo con Whisper. Correggilo, poi salva come testo, Word o sottotitoli.',
   'seo.app.recorder.title': 'Screen Recorder: registratore dello schermo gratuito | ITpris',
   'seo.app.recorder.description': 'Registra lo schermo, una scheda, la webcam o il microfono, o lo schermo con la webcam in un angolo. Salva in WebM, MP4 o GIF. Nulla viene caricato.',
+  'seo.app.shrink.title': 'Video Compressor: comprimi un video a 10 MB, gratis | ITpris',
+  'seo.app.shrink.description': 'Comprimi un video sotto un limite di dimensione: 10 MB per Discord, 25 MB per l’e-mail o la tua. Gratis, senza caricamento, sul tuo dispositivo.',
   'seo.app.serials.title': 'Contatore di seriali: conta i numeri di serie dalle foto | ITpris',
   'seo.app.serials.description': 'Leggi i numeri di serie da un lotto di foto e conta ogni seriale unico una sola volta, con una tabella dei totali. Gira nel browser; nulla viene caricato.',
   'seo.app.qr.title': 'QR Code Generator: codici QR per link, Wi-Fi e contatti | ITpris',

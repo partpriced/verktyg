@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'seo.landing.transcribe.description': '声を録音するか、音声や動画のファイルを追加すると、Whisperがブラウザーの中で音声をテキストに変換します。修正してから、TXT、Word、SRT、VTTで保存できます。',
   'seo.landing.recorder.title': 'ウェブカメラ付きの無料オンライン画面録画、インストール不要 | ITpris',
   'seo.landing.recorder.description': 'Screen Recorderは、画面、ウィンドウやタブ、ウェブカメラ、マイクをブラウザーで録画します。カウントダウン、一時停止、トリミングに対応しています。サインアップも透かしもありません。',
+  'seo.landing.shrink.title': '目標サイズに圧縮できる無料の動画圧縮ツール、アップロードなし | ITpris',
+  'seo.landing.shrink.description': 'Video Compressor は、ブラウザ内で動画を 8、10、25、50 MB、または任意のサイズに収まるよう圧縮します。2 回の処理で目標に合わせます。登録不要、透かしなし。',
   'seo.landing.serials.title': '写真から数える無料のシリアル番号カウンター | ITpris',
   'seo.landing.serials.description': 'シリアル番号カウンターは、この端末で一連の写真からシリアル番号を読み取り、一意のシリアルを1回ずつ数えて数量を合計します。アップロードはありません。',
   'seo.landing.qr.title': 'ロゴ、Wi-Fi、vCard付きの無料QRコード作成 | QR Code Generator',

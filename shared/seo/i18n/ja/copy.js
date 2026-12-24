@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'seo.app.transcribe.description': '声を録音するか、MP3、WAV、動画ファイルを追加すると、Whisperで端末上でテキストに変換されます。修正してから、テキスト、Word、字幕として保存できます。',
   'seo.app.recorder.title': 'Screen Recorder：ブラウザーで使える無料の画面録画 | ITpris',
   'seo.app.recorder.description': '画面、タブ、ウェブカメラ、マイク、または画面の隅にウェブカメラを表示した状態を録画できます。トリミングして、WebM、MP4、GIFで保存できます。アップロードはありません。',
+  'seo.app.shrink.title': 'Video Compressor: 動画を 10 MB に圧縮、無料 | ITpris',
+  'seo.app.shrink.description': '動画をサイズ上限まで圧縮: Discord 向け 10 MB、メール向け 25 MB、または任意のサイズ。無料、アップロードなし、端末内で処理。',
   'seo.app.serials.title': 'シリアル番号カウンター：写真から一意のシリアルを数える | ITpris',
   'seo.app.serials.description': '一連の写真からシリアル番号を読み取り、一意のシリアルを1回ずつ数えて合計表にします。ブラウザーで動き、アップロードはありません。',
   'seo.app.qr.title': 'QR Code Generator：リンク、Wi-Fi、連絡先のQRコード | ITpris',

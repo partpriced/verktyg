@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'seo.landing.transcribe.description': 'Запишіть голос або додайте аудіо- та відеофайли, а Whisper перетворить мовлення на текст у вашому браузері. Виправте його й збережіть як TXT, Word, SRT або VTT.',
   'seo.landing.recorder.title': 'Безкоштовний запис екрана з веб-камерою онлайн | ITpris',
   'seo.landing.recorder.description': 'Screen Recorder записує екран, вікно чи вкладку, веб-камеру й мікрофон у браузері з відліком, паузою й обрізанням. Без реєстрації та знаків.',
+  'seo.landing.shrink.title': 'Безкоштовне стиснення відео до розміру, без завантаження | ITpris',
+  'seo.landing.shrink.description': 'Video Compressor стискає відео до 8, 10, 25 або 50 МБ чи до вашого розміру прямо в браузері, у два проходи. Без реєстрації та водяних знаків.',
   'seo.landing.serials.title': 'Безкоштовний підрахунок серійних номерів із фото | ITpris',
   'seo.landing.serials.description': 'Serial Counter читає серійні номери з пакета фото на цьому пристрої, перелічує кожен унікальний номер один раз і підсумовує кількість. Нічого не вивантажується.',
   'seo.landing.qr.title': 'Безкоштовний генератор QR-кодів з логотипом, Wi-Fi і vCard | QR Code Generator',

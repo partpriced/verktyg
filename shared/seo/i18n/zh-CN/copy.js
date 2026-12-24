@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'seo.app.transcribe.description': '录制你的声音，或添加 MP3、WAV 或视频文件，借助 Whisper 在设备上获取文字。校正后可保存为文本、Word 或字幕。',
   'seo.app.recorder.title': 'Screen Recorder：免费的浏览器屏幕录制工具 | ITpris',
   'seo.app.recorder.description': '录制屏幕、标签页、摄像头或麦克风，也可录制屏幕并在角落显示摄像头画面。可剪辑，并保存为 WebM、MP4 或 GIF。不上传任何内容。',
+  'seo.app.shrink.title': 'Video Compressor：将视频压缩到 10 MB，免费 | ITpris',
+  'seo.app.shrink.description': '将视频压缩到大小限制：Discord 用 10 MB，邮件用 25 MB，或自定义。免费，无需上传，在您的设备上完成。',
   'seo.app.serials.title': 'Serial Counter：从照片中统计唯一序列号 | ITpris',
   'seo.app.serials.description': '从一批照片中读取序列号，并将每个唯一序列号只计一次，附带汇总表。在浏览器中运行，不上传任何内容。',
   'seo.app.qr.title': 'QR Code Generator：链接、Wi-Fi 和联系人的二维码 | ITpris',

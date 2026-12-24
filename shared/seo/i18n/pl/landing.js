@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'seo.landing.transcribe.description': 'Nagraj głos albo dodaj pliki audio i wideo, a Whisper zamieni mowę na tekst w przeglądarce. Popraw go i zapisz jako TXT, Word, SRT lub VTT.',
   'seo.landing.recorder.title': 'Darmowy rejestrator ekranu online z kamerą, bez instalacji | ITpris',
   'seo.landing.recorder.description': 'Screen Recorder nagrywa ekran, okno lub kartę, kamerę i mikrofon w przeglądarce, z odliczaniem, pauzą i przycinaniem. Bez rejestracji i znaku wodnego.',
+  'seo.landing.shrink.title': 'Darmowy kompresor wideo do zadanego rozmiaru, bez wysyłania | ITpris',
+  'seo.landing.shrink.description': 'Video Compressor kompresuje wideo do 8, 10, 25 lub 50 MB albo do Twojego rozmiaru, w przeglądarce, w dwóch przebiegach. Bez rejestracji i znaku wodnego.',
   'seo.landing.serials.title': 'Darmowy licznik numerów seryjnych ze zdjęć | ITpris',
   'seo.landing.serials.description': 'Licznik numerów seryjnych odczytuje numery z partii zdjęć na tym urządzeniu, wypisuje każdy unikalny numer raz i sumuje ilość. Nic nie jest przesyłane.',
   'seo.landing.qr.title': 'Darmowy generator kodów QR z logo, Wi-Fi i vCard | QR Code Generator',

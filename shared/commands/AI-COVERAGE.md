@@ -56,6 +56,7 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 | Serial Counter (`serials`) | ✓ 1 | ✓ 3 | ✓ 4 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Transcription (`transcribe`) | ✓ 1 | ✓ 1 | ✓ 6 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
 | Screen Recorder (`recorder`) | ✓ 1 | ✓ 1 | ✓ 6 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
+| Video Compressor (`shrink`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Email Signature (`signature`) | ✓ 1 | ✓ 2 | ✓ 5 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | QR Code Generator (`qr`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Colours (`colors`) | ✓ 1 | ✓ 2 | ✓ 10 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
@@ -393,6 +394,13 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 - add: `add_recording`
 - edit: `pause_recording`, `resume_recording`, `set_format`, `start_recording`, `stop_recording`, `trim_recording`
 - export: `export_recording`
+
+### Video Compressor
+
+- create: `new_shrink`
+- add: `add_video`
+- edit: `remove_video`, `set_goal`, `shrink_video`
+- export: `export_video`
 
 ### Email Signature
 
