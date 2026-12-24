@@ -104,6 +104,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.landing.serials.description': 'Serienummerteller leest serienummers uit een reeks foto’s op dit apparaat, telt elk uniek serienummer één keer en totaliseert. Er wordt niets geüpload.',
   'seo.landing.qr.title': 'Gratis QR-codegenerator met logo, wifi en vCard | QR Code Generator',
   'seo.landing.qr.description': 'Gratis QR-codegenerator: links, wifi, vCard, sms en afspraken, met je logo, kleuren, batchmodus en download als SVG of PNG. Geen account, niets geüpload.',
+  'seo.landing.wheel.title': 'Draai het rad gratis en willekeurige naamkiezer | Random Picker',
+  'seo.landing.wheel.description': 'Gratis radspinner en kiezer: namen met gewicht, winnaar verwijderen, teamgenerator, munt gooien, dobbelstenen en willekeurige getallen. Niets geüpload.',
   'seo.landing.colors.title': 'Gratis kleurkiezer, palettengenerator en contrastcontrole | Colours',
   'seo.landing.colors.description': 'Gratis kleurkiezer en palettengenerator: een kleurenwiel met harmonieën, een pipet op je foto’s, een verloop van 50 tot 950 en een contrastcontrole.',
   'seo.landing.fontcreator.title': 'Gratis lettertypemaker: maak een lettertype van je handschrift | Font Creator',

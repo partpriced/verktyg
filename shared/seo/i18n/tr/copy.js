@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.app.serials.description': 'Bir grup fotoğraftan seri numaralarını okuyun, her benzersiz seriyi bir kez sayın ve toplamların tablosunu alın. Tarayıcınızda çalışır; hiçbir şey yüklenmez.',
   'seo.app.qr.title': 'QR Code Generator: bağlantılar, Wi-Fi ve kişiler için QR kodları | ITpris',
   'seo.app.qr.description': 'Metin, bağlantılar, e-posta, Wi-Fi, kişiler, konumlar ve etkinlikler için QR kodları. SVG ya da PNG indirin; gerekirse şeffaf. Hiçbir şey yüklenmez.',
+  'seo.app.wheel.title': 'Random Picker: çarkı çevir, rastgele isim seçici | ITpris',
+  'seo.app.wheel.description': 'Bir isim çarkını çevirin, çekiliş için kazananı çıkarın, rastgele takımlar kurun, para atın, zar atın ya da sayı seçin. Ücretsiz, hiçbir şey yüklenmez.',
   'seo.app.colors.title': 'Colours: renk seçici, paletler ve kontrast | ITpris',
   'seo.app.colors.description': 'Herhangi bir resimden renk seçin, renk çemberinde paletler oluşturun (RGB, RYB, OKLCH), WCAG kontrastını denetleyin; CSS, Tailwind, ASE, GPL dışa aktarın.',
   'seo.app.fontcreator.title': 'Font Creator: tarayıcınızda kendi yazı tipinizi yapın | ITpris',

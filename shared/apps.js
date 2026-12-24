@@ -137,8 +137,7 @@
       features: ['Text, code and image pastes', 'Highlighting for six languages', 'Random link IDs and expiry labels', 'Copy, download and a local share link'],
       icon: 'doc', status: 'building' }),
     A('effects', 'app', 'Motion Graphics', 'effects/', 'Motion design in the browser. Nothing uploaded.', { title: 'Motion graphics editor', group: 'creative', accepts: ['application/json', 'image/*', 'video/*'], features: ['Layers, keyframes and easing', 'Graph editor and seeded random motion', 'Blur, glow, shadow, colour, grain, vignette, glitch', 'WebM, MP4 and PNG sequence'], icon: 'film', status: 'beta' }),
-    A('img3d', 'app', 'Image to 3D', 'img3d/', 'Turn a picture into a 3D model. Runs on your device.', { title: 'Image to 3D', group: 'creative',
-    accepts: ['image/*'], creates: [],
+    A('img3d', 'app', 'Image to 3D', 'img3d/', 'Turn a picture into a 3D model. Runs on your device.', { title: 'Image to 3D', group: 'creative', accepts: ['image/*'], creates: [],
     features: ['Height-field mesh from depth', 'Point cloud and splat view', 'Optional subject-only cut-out', 'OBJ and GLB export, open in 3D Modeller'],
     icon: 'spark', status: 'building' }),
     A('sheetview', 'app', 'Spreadsheet Viewer', 'sheetview/', 'Open and browse spreadsheets on this device. Nothing uploaded.', { title: 'Spreadsheet viewer', group: 'business', tool: true,
@@ -184,6 +183,7 @@
     A('qr', 'app', 'QR Code Generator', 'qr/', 'QR codes for links, Wi-Fi, contacts and more. Nothing uploaded.', { title: 'QR code generator', group: 'business', tool: true,
       features: ['Text, links, email, phone, SMS, Wi-Fi, vCard, location and events', 'Colours, error correction and a transparent background', 'Download as SVG or PNG, or copy the text', 'Batch: one code per line'],
       icon: 'grid', status: 'building' }),
+    A('wheel', 'app', 'Random Picker', 'wheel/', 'Spin a wheel of names, make teams, flip a coin or roll dice. Nothing uploaded.', { title: 'Spin the wheel: random name picker', group: 'business', tool: true, accepts: ['text/plain', 'text/csv', 'application/json'], features: ['Names or options typed or pasted, with weights for more chance', 'A fair spin with a winner pop; remove the winner for a raffle', 'Teams, coin flips, dice and random numbers', 'A history of results, and a link that shares the list'], icon: 'spark', status: 'beta' }),
     A('colors', 'app', 'Colours', 'colors/', 'Pick colours from pictures, make palettes and check contrast. Nothing uploaded.', { title: 'Colour picker, palette generator and contrast checker', group: 'creative', tool: true,
       accepts: ['image/*'],
       features: ['Eyedropper with a magnifier, and the main colours of a picture', 'Harmonies, tints, shades and a 50 to 950 ramp', 'WCAG contrast check with a fix for failing text', 'HEX, RGB, HSL, OKLCH and CMYK', 'Export CSS, Tailwind, JSON, ASE and GPL; save to Files'],
@@ -272,7 +272,7 @@
     workflows: ['Workflows'], convert: ['File Converter'], calculator: ['Calculator'], time: ['World Clock'], crm: ['CRM'],
     calendar: ['Calendar'], todo: ['To-do'], projects: ['Projects'], reminders: ['Reminders'], ledger: ['Ledger'],
     admin: ['Admin'], drive: ['Files', 'Every file from every app, in one place on this device.'], code: ['Code Editor'],
-    sorter: ['Photo Sorter'], gallery: ['Gallery'], '3d': ['3D Modeller'], music: ['Music Player'],
+    sorter: ['Photo Sorter'], gallery: ['Gallery'], '3d': ['3D Modeller'], music: ['Music Player'], wheel: ['Wheel Spinner'],
     authenticator: ['AI Text Detector', 'Check whether a text reads as machine-written.'], 'paint-classic': ['Paint Classic', 'A simple paint program in the classic style.'],
   };
   window.TLBX_ALL_APPS = window.TLBX_APPS;   // with the apps a profile hides (registry checks read this one)

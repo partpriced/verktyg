@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.app.serials.description': 'Lees serienummers uit een reeks foto’s en tel elk uniek serienummer één keer, met een tabel met totalen. Draait in je browser; er wordt niets geüpload.',
   'seo.app.qr.title': 'QR Code Generator: QR-codes voor links, wifi en contacten | ITpris',
   'seo.app.qr.description': 'QR-codes voor tekst, links, e-mail, wifi, contacten, locaties en evenementen. Download SVG of PNG, indien nodig met transparantie. Er wordt niets geüpload.',
+  'seo.app.wheel.title': 'Random Picker: draai het rad, willekeurige naamkiezer | ITpris',
+  'seo.app.wheel.description': 'Draai een rad met namen, verwijder de winnaar voor een loting, maak teams, gooi een munt, rol dobbelstenen of kies een getal. Gratis, niets geüpload.',
   'seo.app.colors.title': 'Colours: kleurkiezer, paletten en contrast | ITpris',
   'seo.app.colors.description': 'Kies kleuren uit elke afbeelding, maak paletten op een kleurenwiel (RGB, RYB of OKLCH), controleer WCAG-contrast en exporteer CSS, Tailwind, ASE of GPL.',
   'seo.app.fontcreator.title': 'Font Creator: eigen lettertype maken online | ITpris',

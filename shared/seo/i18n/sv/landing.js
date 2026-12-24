@@ -104,6 +104,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'seo.landing.serials.description': 'Serial Counter läser serienummer från en omgång foton på den här enheten, listar varje unikt serienummer en gång och summerar antalet. Inget laddas upp.',
   'seo.landing.qr.title': 'Gratis QR-kodgenerator med logotyp, Wi-Fi och vCard | QR Code Generator',
   'seo.landing.qr.description': 'Gratis QR-kodgenerator: länkar, Wi-Fi, vCard, sms och händelser, med logotyp, färger, batchläge och nedladdning i SVG eller PNG. Inget konto, inget laddas upp.',
+  'seo.landing.wheel.title': 'Gratis lyckohjul och slumpgenerator för namn | Random Picker',
+  'seo.landing.wheel.description': 'Gratis lyckohjul och slumpväljare: namn med vikter, en rättvis snurr, ta bort vinnaren, laggenerator, singla slant, tärningar och slumptal. Inget laddas upp.',
   'seo.landing.colors.title': 'Gratis pipett, palettgenerator och kontrastkontroll | Colours',
   'seo.landing.colors.description': 'Gratis pipett och palettgenerator: ett färghjul med harmonier, pipett för dina bilder, en skala från 50 till 950, WCAG-kontrastkontroll och export.',
   'seo.landing.fontcreator.title': 'Gratis typsnittsskapare: gör ett typsnitt av din handstil | Font Creator',

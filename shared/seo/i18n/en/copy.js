@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.app.serials.description': 'Read serial numbers from a batch of photos and count each unique serial once, with a table of totals. Runs in your browser; nothing is uploaded.',
   'seo.app.qr.title': 'QR Code Generator: QR codes for links, Wi-Fi and contacts | ITpris',
   'seo.app.qr.description': 'QR codes for text, links, email, Wi-Fi, contacts, locations and events. Download SVG or PNG, with transparency if you need it. Nothing is uploaded.',
+  'seo.app.wheel.title': 'Random Picker: spin the wheel, random name picker | ITpris',
+  'seo.app.wheel.description': 'Spin a wheel of names with weights, remove the winner for a raffle, make random teams, flip a coin, roll dice or pick a number. Free, nothing uploaded.',
   'seo.app.colors.title': 'Colours: colour picker, palettes and contrast | ITpris',
   'seo.app.colors.description': 'Pick colours from any picture, make palettes on a colour wheel (RGB, RYB or OKLCH), check WCAG contrast and export CSS, Tailwind, ASE or GPL. Nothing uploaded.',
   'seo.app.fontcreator.title': 'Font Creator: make your own font in the browser | ITpris',

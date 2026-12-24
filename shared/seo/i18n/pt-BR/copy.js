@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'seo.app.serials.description': 'Leia números de série de um lote de fotos e conte cada série única uma vez, com uma tabela de totais. Roda no navegador; nada é enviado.',
   'seo.app.qr.title': 'QR Code Generator: QR codes para links, Wi-Fi e contatos | ITpris',
   'seo.app.qr.description': 'QR codes para texto, links, e-mail, Wi-Fi, contatos, localizações e eventos. Baixe em SVG ou PNG, com transparência se precisar. Nada é enviado.',
+  'seo.app.wheel.title': 'Random Picker: gire a roleta, sorteador aleatório de nomes | ITpris',
+  'seo.app.wheel.description': 'Gire uma roleta de nomes com pesos, tire o vencedor, monte equipes ao acaso, jogue uma moeda, role dados ou sorteie um número. Grátis, nada é enviado.',
   'seo.app.colors.title': 'Colours: seletor de cores, paletas e contraste | ITpris',
   'seo.app.colors.description': 'Pegue cores de qualquer imagem, crie paletas numa roda de cores (RGB, RYB ou OKLCH), confira o contraste WCAG e exporte CSS, ASE ou GPL. Nada é enviado.',
   'seo.app.fontcreator.title': 'Font Creator: crie a sua própria fonte no navegador | ITpris',

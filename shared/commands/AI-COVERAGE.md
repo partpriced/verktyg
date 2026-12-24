@@ -61,6 +61,7 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 | Video Compressor (`shrink`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Email Signature (`signature`) | ✓ 1 | ✓ 2 | ✓ 5 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | QR Code Generator (`qr`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
+| Random Picker (`wheel`) | ✓ 1 | ✓ 1 | ✓ 9 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Colours (`colors`) | ✓ 1 | ✓ 2 | ✓ 10 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
 | Font Creator (`fontcreator`) | ✓ 1 | ✓ 6 | ✓ 17 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Workflows (`workflows`) | ✓ 1 | ✓ 1 | ✓ 7 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
@@ -431,6 +432,13 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 - add: `add_logo`
 - edit: `remove_logo`, `set_content`, `set_design`
 - export: `export_qr`
+
+### Random Picker
+
+- create: `new_wheel`
+- add: `add_entries`
+- edit: `flip_coin`, `make_teams`, `pick_number`, `remove_entry`, `roll_dice`, `set_weight`, `set_wheel`, `sort_entries`, `spin_wheel`
+- export: `export_list`
 
 ### Colours
 

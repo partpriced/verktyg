@@ -104,6 +104,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'seo.landing.serials.description': 'Licznik numerów seryjnych odczytuje numery z partii zdjęć na tym urządzeniu, wypisuje każdy unikalny numer raz i sumuje ilość. Nic nie jest przesyłane.',
   'seo.landing.qr.title': 'Darmowy generator kodów QR z logo, Wi-Fi i vCard | QR Code Generator',
   'seo.landing.qr.description': 'Darmowy generator kodów QR: linki, Wi-Fi, vCard, SMS i wydarzenia, z logo, kolorami, trybem wsadowym i SVG lub PNG. Bez konta i wysyłania.',
+  'seo.landing.wheel.title': 'Zakręć kołem za darmo i losowanie imion | Random Picker',
+  'seo.landing.wheel.description': 'Darmowe koło i losowanie: imiona z wagami, uczciwe kręcenie, usuwanie zwycięzcy, generator zespołów, rzut monetą, kostki i liczby losowe. Nic nie jest wysyłane.',
   'seo.landing.colors.title': 'Darmowa pipeta kolorów, palety i sprawdzacz kontrastu | Colours',
   'seo.landing.colors.description': 'Darmowa pipeta i generator palet: koło barw z harmoniami, pipeta na Twoich zdjęciach, skala od 50 do 950, sprawdzacz kontrastu WCAG i eksport.',
   'seo.landing.fontcreator.title': 'Darmowy kreator czcionek: zrób krój z własnego pisma | Font Creator',

@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'seo.app.serials.description': 'Läs serienummer i en omgång foton och räkna varje unikt serienummer en gång, med en tabell över summor. Körs i webbläsaren och inget laddas upp.',
   'seo.app.qr.title': 'QR Code Generator: QR-koder för länkar, wifi och kontakter | ITpris',
   'seo.app.qr.description': 'QR-koder för text, länkar, e-post, wifi, kontakter, platser och händelser. Ladda ned SVG eller PNG, med transparens om du behöver. Inget laddas upp.',
+  'seo.app.wheel.title': 'Random Picker: snurra hjulet och slumpa fram namn | ITpris',
+  'seo.app.wheel.description': 'Snurra ett hjul med namn och vikter, ta bort vinnaren vid en dragning, gör slumpade lag, singla slant, slå tärning eller slumpa tal. Gratis, inget laddas upp.',
   'seo.app.colors.title': 'Colours: färgväljare, paletter och kontrast | ITpris',
   'seo.app.colors.description': 'Hämta färger ur bilder, gör paletter på ett färghjul (RGB, RYB eller OKLCH), kolla WCAG-kontrast och exportera CSS, Tailwind, ASE eller GPL. Inget laddas upp.',
   'seo.app.fontcreator.title': 'Font Creator: gör ditt eget teckensnitt i webbläsaren | ITpris',

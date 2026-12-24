@@ -104,6 +104,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'seo.landing.serials.description': 'Lee números de serie de un lote de fotos en este dispositivo, cuenta cada número único una vez y totaliza. No se sube nada.',
   'seo.landing.qr.title': 'Generador gratis de códigos QR con logotipo, Wi-Fi y vCard | QR Code Generator',
   'seo.landing.qr.description': 'Generador gratis de códigos QR: enlaces, Wi-Fi, vCard, SMS y eventos, con tu logotipo, colores, modo por lotes y descarga en SVG o PNG. Sin cuenta ni subidas.',
+  'seo.landing.wheel.title': 'Gira la ruleta gratis y selector aleatorio de nombres | Random Picker',
+  'seo.landing.wheel.description': 'Selector aleatorio gratis: nombres con peso, giro justo, quitar al ganador, generador de equipos, lanzar moneda, dados y números. No se sube nada.',
   'seo.landing.colors.title': 'Cuentagotas, paletas y contraste gratis | Colours',
   'seo.landing.colors.description': 'Cuentagotas y generador de paletas gratis: rueda de color con armonías, cuentagotas en tus imágenes, escala de 50 a 950 y comprobador WCAG.',
   'seo.landing.fontcreator.title': 'Creador gratis de fuentes: crea una fuente con tu letra | Font Creator',

@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'seo.app.serials.description': 'Lisez les numéros de série d’un lot de photos et comptez chaque numéro unique une seule fois, avec un tableau des totaux. Rien n’est envoyé.',
   'seo.app.qr.title': 'QR Code Generator : codes QR pour liens, Wi-Fi et contacts | ITpris',
   'seo.app.qr.description': 'Codes QR pour texte, liens, e-mails, Wi-Fi, contacts, lieux et événements. Téléchargez en SVG ou PNG, avec transparence si besoin. Rien n’est envoyé.',
+  'seo.app.wheel.title': 'Random Picker : faire tourner la roue, tirage au sort de noms | ITpris',
+  'seo.app.wheel.description': 'Fais tourner une roue de noms pondérés, retire le gagnant, forme des équipes, lance une pièce, jette des dés ou tire un nombre. Gratuit, rien n’est envoyé.',
   'seo.app.colors.title': 'Colours : pipette, palettes et contraste | ITpris',
   'seo.app.colors.description': 'Prélevez des couleurs sur une image, créez des palettes sur une roue (RVB, RYB ou OKLCH), vérifiez le contraste WCAG, exportez CSS, Tailwind, ASE ou GPL.',
   'seo.app.fontcreator.title': 'Font Creator : créez votre police en ligne | ITpris',

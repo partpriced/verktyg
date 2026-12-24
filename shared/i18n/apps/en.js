@@ -49,6 +49,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.mq.shrink': 'Video compressor to a target size',
   'seo.mq.signature': 'Email signature generator',
   'seo.mq.qr': 'QR code generator',
+  'seo.mq.wheel': 'Spin the wheel',
   'seo.mq.colors': 'Colour picker',
   'seo.mq.fontcreator': 'Font creator',
   'seo.mq.workflows': 'Batch workflows',

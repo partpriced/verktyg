@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.app.serials.description': 'اقرأ الأرقام التسلسلية من دفعة صور، وعدّ كل رقم فريد مرة واحدة، مع جدول بالإجماليات وقائمة بالصور التي تحتاج مراجعة يدوية. يعمل في متصفحك، ولا يُرفع أي شيء.',
   'seo.app.qr.title': 'QR Code Generator: رموز QR للروابط وWi-Fi وجهات الاتصال | ITpris',
   'seo.app.qr.description': 'رموز QR للنصوص والروابط والبريد الإلكتروني وWi-Fi وجهات الاتصال والمواقع والأحداث. نزّلها بصيغة SVG أو PNG، مع الشفافية عند الحاجة. ولا يُرفع شيء.',
+  'seo.app.wheel.title': 'Random Picker: أدر العجلة، منتقي الأسماء العشوائي | ITpris',
+  'seo.app.wheel.description': 'أدر عجلة بأسماء وأوزان، وأزِل الفائز في السحب، وكوّن فرقًا عشوائية، وارمِ عملة، أو ألقِ نردًا، أو اختر رقمًا. مجانًا، ولا يُرفع أي شيء.',
   'seo.app.colors.title': 'Colours: منتقي ألوان ولوحات وتباين | ITpris',
   'seo.app.colors.description': 'التقط ألواناً من أي صورة، وأنشئ لوحات على عجلة الألوان (RGB أو RYB أو OKLCH)، وافحص تباين WCAG، وصدّر CSS وTailwind وASE أو GPL. لا يُرفع شيء.',
   'seo.app.fontcreator.title': 'Font Creator: أنشئ خطك الخاص في المتصفح | ITpris',

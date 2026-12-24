@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.app.serials.description': 'Seriennummern aus einer Reihe von Fotos auslesen und jede eindeutige Nummer einmal zählen, mit einer Summentabelle. Läuft im Browser; nichts wird hochgeladen.',
   'seo.app.qr.title': 'QR Code Generator: QR-Codes für Links, WLAN und Kontakte | ITpris',
   'seo.app.qr.description': 'QR-Codes für Text, Links, E-Mail, WLAN, Kontakte, Orte und Termine. Als SVG oder PNG laden, bei Bedarf mit Transparenz. Nichts wird hochgeladen.',
+  'seo.app.wheel.title': 'Random Picker: Glücksrad drehen, Zufallsnamen-Auswahl | ITpris',
+  'seo.app.wheel.description': 'Drehe ein Namensrad, entferne den Gewinner für eine Verlosung, bilde Teams, wirf eine Münze, würfle oder wähle eine Zahl. Gratis, nichts wird hochgeladen.',
   'seo.app.colors.title': 'Colours: Farbwähler, Paletten und Kontrast | ITpris',
   'seo.app.colors.description': 'Farben aus jedem Bild aufnehmen, Paletten auf einem Farbkreis bauen (RGB, RYB oder OKLCH), WCAG-Kontrast prüfen, als CSS, Tailwind, ASE oder GPL exportieren.',
   'seo.app.fontcreator.title': 'Font Creator: Schriften im Browser zeichnen | ITpris',
