@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'seo.landing.nodes.description': 'O Node Calculator é uma calculadora de nós: fórmulas com nome, ligadas entre si, com unidades, moedas e datas. Uma mudança atualiza tudo. Nada é enviado.',
   'seo.landing.sorter.title': 'Seleção de fotos: guarde as melhores, grátis | Photo Sorter',
   'seo.landing.sorter.description': 'Selecione um monte de fotos com as setas do teclado: curta, descarte ou etiquete cada uma e baixe as escolhidas em ZIP ou a lista em CSV. Grátis, sem envio.',
+  'seo.landing.collage.title': 'Criador de colagens: grade, mosaico e livre, grátis | Collage Maker',
+  'seo.landing.collage.description': 'Coloque de 2 a 9 fotos em uma grade, um mosaico ou um layout livre, mova e amplie cada uma, com bordas e legendas. Salve em PNG, JPEG ou PDF. Local.',
   'seo.landing.signature.title': 'Gerador grátis de assinatura de e-mail para Gmail e Outlook | ITpris',
   'seo.landing.signature.description': 'O Email Signature cria uma assinatura de e-mail profissional com o seu logotipo, contatos e redes sociais. Copie para Gmail, Outlook ou Apple Mail. Grátis.',
   'seo.landing.transcribe.title': 'Voz em texto: grave e transcreva no seu dispositivo | ITpris',

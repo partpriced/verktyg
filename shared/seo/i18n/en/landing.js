@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.landing.nodes.description': 'Node Calculator is a node calculator: named formulas wired by their names, with units, currency and dates. Changes update every node at once. Nothing is uploaded.',
   'seo.landing.sorter.title': 'Photo culling tool: swipe to keep the best, free | Photo Sorter',
   'seo.landing.sorter.description': 'Cull a pile of photos with the arrow keys: like, dislike or tag each one, then download the keepers as a ZIP or the list as CSV. Free, nothing uploaded.',
+  'seo.landing.collage.title': 'Photo collage maker: grids, mosaics and freeform, free | Collage Maker',
+  'seo.landing.collage.description': 'Put 2 to 9 photos in a grid, mosaic or freeform layout, move and zoom each one, add borders and captions, then save a PNG, JPEG or PDF. Nothing uploaded.',
   'seo.landing.signature.title': 'Free email signature generator for Gmail and Outlook | ITpris',
   'seo.landing.signature.description': 'Email Signature makes a professional email signature with your logo, contact details and social links. Copy it into Gmail, Outlook or Apple Mail. Free.',
   'seo.landing.transcribe.title': 'Voice to text: record and transcribe on your device | ITpris',

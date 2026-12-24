@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'seo.app.nodes.description': 'En nodkalkylator: namngivna formler som kopplas ihop via sina namn. Ändra ett värde så uppdateras alla noder längre ned. Körs i din webbläsare.',
   'seo.app.sorter.title': 'Photo Sorter: svep för att behålla de bästa fotona | ITpris',
   'seo.app.sorter.description': 'Släpp foton eller en mapp och svep igenom dem ett i taget: gilla, ogilla eller tagga vart och ett. Ladda ned de du behåller som en ZIP. Inget laddas upp.',
+  'seo.app.collage.title': 'Collage Maker: gratis fotocollage utan vattenstämpel | ITpris',
+  'seo.app.collage.description': 'Gör ett fotocollage i webbläsaren: 2 till 9 foton i ett rutnät, en mosaik eller fritt, med kanter och bildtexter. Utskrift eller sociala medier, PNG, JPEG, PDF.',
   'seo.app.signature.title': 'Email Signature: skapa e-postsignaturer | ITpris',
   'seo.app.signature.description': 'Gör en e-postsignatur med dina uppgifter, logotyp och sociala länkar i fyra mallar, och kopiera den sedan till Gmail, Outlook eller Apple Mail. Gratis.',
   'seo.app.transcribe.title': 'Transcription: röst, MP3 och video till text | ITpris',

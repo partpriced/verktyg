@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'seo.app.nodes.description': 'Калькулятор на вузлах: іменовані формули, з’єднані за назвами. Змініть значення, і всі наступні вузли оновляться. Працює у вашому браузері.',
   'seo.app.sorter.title': 'Photo Sorter: свайп, щоб лишити найкращі фото | ITpris',
   'seo.app.sorter.description': 'Перетягніть фото або теку і гортайте їх по одному: вподобайте, відхиліть або позначте кожне. Відібране завантажте ZIP-архівом. Нічого не вивантажується.',
+  'seo.app.collage.title': 'Collage Maker: безкоштовні колажі без водяного знака | ITpris',
+  'seo.app.collage.description': 'Створіть фотоколаж у браузері: від 2 до 9 фото в сітці, мозаїці або вільній композиції, з рамками і підписами. Для друку чи соцмереж, PNG, JPEG або PDF.',
   'seo.app.signature.title': 'Email Signature: генератор підпису для електронної пошти | ITpris',
   'seo.app.signature.description': 'Створіть підпис для е-пошти з вашими даними, логотипом і посиланнями на соцмережі у чотирьох шаблонах, потім скопіюйте його в Gmail, Outlook або Apple Mail.',
   'seo.app.transcribe.title': 'Transcription: голос, MP3 і відео в текст | ITpris',

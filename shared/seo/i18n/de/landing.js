@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.landing.nodes.description': 'Node Calculator ist ein Knotenrechner: benannte Formeln, über ihre Namen verbunden, mit Einheiten, Währung und Datum. Änderungen aktualisieren alle Knoten.',
   'seo.landing.sorter.title': 'Fotoauswahl: mit Wischen das Beste behalten | Photo Sorter',
   'seo.landing.sorter.description': 'Einen Fotostapel mit den Pfeiltasten sichten: jedes als Gefällt mir, Gefällt nicht oder mit Schlagwort markieren, dann die Auswahl als ZIP laden. Kostenlos.',
+  'seo.landing.collage.title': 'Fotocollage-Macher: Raster, Mosaik und frei, gratis | Collage Maker',
+  'seo.landing.collage.description': '2 bis 9 Fotos in Raster, Mosaik oder frei anordnen, jedes verschieben und zoomen, mit Rahmen und Bildtexten. Als PNG, JPEG oder PDF speichern. Lokal.',
   'seo.landing.signature.title': 'Kostenloser E-Mail-Signatur-Generator für Gmail und Outlook | ITpris',
   'seo.landing.signature.description': 'Email Signature erstellt eine professionelle E-Mail-Signatur mit Logo, Kontakt und Social-Links. In Gmail, Outlook oder Apple Mail einfügen. Kostenlos.',
   'seo.landing.transcribe.title': 'Sprache zu Text: aufnehmen und transkribieren | ITpris',

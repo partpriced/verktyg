@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'seo.app.nodes.description': 'Kalkulator węzłów: nazwane formuły połączone nazwami. Zmień wartość, a każdy węzeł poniżej się zaktualizuje. Działa w przeglądarce.',
   'seo.app.sorter.title': 'Photo Sorter: przesuwaj, by zostawić najlepsze zdjęcia | ITpris',
   'seo.app.sorter.description': 'Wrzuć zdjęcia lub folder i przeglądaj je po jednym: polub, odrzuć lub otaguj każde. Pobierz wybrane jako ZIP. Nic nie jest przesyłane.',
+  'seo.app.collage.title': 'Collage Maker: darmowy kreator kolaży, bez znaku wodnego | ITpris',
+  'seo.app.collage.description': 'Twórz kolaż zdjęć w przeglądarce: od 2 do 9 zdjęć w siatce, mozaice lub swobodnym układzie, z ramkami i podpisami. Do druku i na social media: PNG, JPEG, PDF.',
   'seo.app.signature.title': 'Email Signature: generator podpisu e-mail | ITpris',
   'seo.app.signature.description': 'Zrób podpis e-mail z danymi, logo i linkami do mediów społecznościowych w czterech szablonach, potem wklej go do Gmaila, Outlooka lub Apple Mail. Za darmo.',
   'seo.app.transcribe.title': 'Transcription: głos, MP3 i wideo na tekst | ITpris',

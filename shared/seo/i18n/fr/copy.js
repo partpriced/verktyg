@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'seo.app.nodes.description': 'Calculatrice à nœuds : des formules nommées reliées entre elles. Modifiez une valeur et tous les nœuds en aval se mettent à jour. Dans le navigateur.',
   'seo.app.sorter.title': 'Photo Sorter : garder les meilleures photos | ITpris',
   'seo.app.sorter.description': 'Déposez des photos ou un dossier et défilez-les une à une : aimez, rejetez ou étiquetez chacune. Téléchargez les gardées en ZIP. Rien n’est envoyé.',
+  'seo.app.collage.title': 'Collage Maker : créateur de collage gratuit, sans filigrane | ITpris',
+  'seo.app.collage.description': 'Créez un collage photo dans le navigateur : 2 à 9 photos en grille, mosaïque ou forme libre, avec bordures et légendes. Impression ou réseaux : PNG, JPEG, PDF.',
   'seo.app.signature.title': 'Email Signature : signature e-mail gratuite | ITpris',
   'seo.app.signature.description': 'Créez une signature d’e-mail avec vos coordonnées, votre logo et vos réseaux, en quatre modèles, puis copiez-la dans Gmail, Outlook ou Apple Mail.',
   'seo.app.transcribe.title': 'Transcription : voix, MP3 et vidéo en texte | ITpris',

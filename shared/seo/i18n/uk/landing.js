@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'seo.landing.nodes.description': 'Node Calculator — калькулятор на вузлах: іменовані формули, з’єднані за назвами, з одиницями, валютами й датами. Зміни оновлюють усі вузли.',
   'seo.landing.sorter.title': 'Відбір фото: свайпайте і лишайте найкращі | Photo Sorter',
   'seo.landing.sorter.description': 'Відберіть купу фото стрілками: вподобайте, відхиліть або позначте кожне, потім завантажте відібране ZIP-архівом або список CSV. Безкоштовно.',
+  'seo.landing.collage.title': 'Колажі: сітка, мозаїка і вільна композиція, безкоштовно | Collage Maker',
+  'seo.landing.collage.description': 'Розставте 2–9 фото в сітці, мозаїці або вільному макеті, пересувайте й масштабуйте кожне, додайте рамки і підписи. Збережіть у PNG, JPEG або PDF. Локально.',
   'seo.landing.signature.title': 'Безкоштовний генератор підпису для Gmail і Outlook | ITpris',
   'seo.landing.signature.description': 'Email Signature створює професійний підпис для е-пошти з логотипом, контактами й посиланнями на соцмережі. Скопіюйте в Gmail, Outlook або Apple Mail.',
   'seo.landing.transcribe.title': 'Голос у текст: запис і розшифровка на вашому пристрої | ITpris',

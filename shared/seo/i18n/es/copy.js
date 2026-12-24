@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'seo.app.nodes.description': 'Una calculadora de nodos: fórmulas con nombre que se enlazan por sus nombres. Cambia un valor y se actualiza cada nodo posterior. Funciona en tu navegador.',
   'seo.app.sorter.title': 'Photo Sorter: quédate con las mejores fotos | ITpris',
   'seo.app.sorter.description': 'Suelta fotos o una carpeta y desliza por ellas una a una: me gusta, no me gusta o etiqueta cada una. Descarga las elegidas en un ZIP. No se sube nada.',
+  'seo.app.collage.title': 'Collage Maker: creador de collages gratis, sin marca de agua | ITpris',
+  'seo.app.collage.description': 'Crea un collage de fotos en tu navegador: de 2 a 9 fotos en cuadrícula, mosaico o forma libre, con bordes y pies. Para imprimir o redes, PNG, JPEG o PDF.',
   'seo.app.signature.title': 'Email Signature: generador de firmas de correo | ITpris',
   'seo.app.signature.description': 'Crea una firma de correo con tus datos, logotipo y enlaces sociales en cuatro plantillas, y luego cópiala en Gmail, Outlook o Apple Mail. Gratis.',
   'seo.app.transcribe.title': 'Transcription: de voz, MP3 y vídeo a texto | ITpris',

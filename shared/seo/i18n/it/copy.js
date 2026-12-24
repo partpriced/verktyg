@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.app.nodes.description': 'Una calcolatrice a nodi: formule con nome, collegate tra loro per nome. Cambia un valore e ogni nodo a valle si aggiorna. Gira nel browser.',
   'seo.app.sorter.title': 'Photo Sorter: scorri per tenere le foto migliori | ITpris',
   'seo.app.sorter.description': 'Trascina foto o una cartella e scorrile una alla volta: mi piace, non mi piace o etichetta ciascuna. Scarica quelle da tenere in un ZIP. Nulla viene caricato.',
+  'seo.app.collage.title': 'Collage Maker: creatore di collage gratuito, senza filigrana | ITpris',
+  'seo.app.collage.description': 'Crea un collage di foto nel browser: da 2 a 9 foto in griglia, a mosaico o a forma libera, con bordi e didascalie. Per la stampa o i social, PNG, JPEG o PDF.',
   'seo.app.signature.title': 'Email Signature: generatore di firme email | ITpris',
   'seo.app.signature.description': 'Crea una firma email con i tuoi dati, il logo e i link ai social in quattro modelli, poi copiala in Gmail, Outlook o Apple Mail. Gratis.',
   'seo.app.transcribe.title': 'Transcription: voce, MP3 e video in testo | ITpris',

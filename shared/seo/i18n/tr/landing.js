@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.landing.nodes.description': 'Node Calculator bir düğüm hesap makinesidir: adlarıyla birbirine bağlanan formüller, birimler, para birimi ve tarihler. Değişiklikler her düğümü günceller.',
   'seo.landing.sorter.title': 'Fotoğraf eleme aracı: en iyileri tutmak için kaydırın | Photo Sorter',
   'seo.landing.sorter.description': 'Bir yığın fotoğrafı ok tuşlarıyla eleyin: beğenin, beğenmeyin ya da etiketleyin; tutulanları ZIP, listeyi CSV indirin. Ücretsiz, yükleme yok.',
+  'seo.landing.collage.title': 'Kolaj oluşturucu: ızgara, mozaik ve serbest, ücretsiz | Collage Maker',
+  'seo.landing.collage.description': '2–9 fotoğrafı ızgara, mozaik ya da serbest düzende yerleştirin, her birini taşıyıp yakınlaştırın, kenarlık ve altyazı ekleyin. PNG, JPEG, PDF olarak kaydedin.',
   'seo.landing.signature.title': 'Gmail ve Outlook için ücretsiz e-posta imzası oluşturucu | ITpris',
   'seo.landing.signature.description': 'Email Signature logonuz, iletişim bilgileriniz ve sosyal bağlantılarınızla profesyonel bir e-posta imzası yapar. Gmail, Outlook ya da Apple Mail’e kopyalayın.',
   'seo.landing.transcribe.title': 'Sesten metne: cihazınızda kaydedin ve metne çevirin | ITpris',

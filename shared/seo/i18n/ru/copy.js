@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'seo.app.nodes.description': 'Калькулятор узлов: именованные формулы связаны по именам. Измените значение, и все узлы ниже пересчитаются. Работает в браузере.',
   'seo.app.sorter.title': 'Photo Sorter: свайпами оставляйте лучшие фото | ITpris',
   'seo.app.sorter.description': 'Перетащите фото или папку и листайте по одному: отмечайте понравившиеся, непонравившиеся и теги. Лучшие скачайте ZIP. Ничего не отправляется.',
+  'seo.app.collage.title': 'Collage Maker: бесплатные коллажи без водяного знака | ITpris',
+  'seo.app.collage.description': 'Создайте фотоколлаж в браузере: от 2 до 9 фото в сетке, мозаике или свободной композиции, с рамками и подписями. Для печати или соцсетей, PNG, JPEG или PDF.',
   'seo.app.signature.title': 'Email Signature: генератор подписи для письма | ITpris',
   'seo.app.signature.description': 'Создайте подпись письма с вашими данными, логотипом и ссылками на соцсети в четырёх шаблонах, затем вставьте её в Gmail, Outlook или Apple Mail. Бесплатно.',
   'seo.app.transcribe.title': 'Transcription: голос, MP3 и видео в текст | ITpris',

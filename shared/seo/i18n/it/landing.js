@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.landing.nodes.description': 'Node Calculator è una calcolatrice a nodi: formule con nome, collegate per nome, con unità, valute e date. Ogni modifica aggiorna tutti i nodi. Nulla viene caricato.',
   'seo.landing.sorter.title': 'Selezione di foto: scorri per tenere le migliori | Photo Sorter',
   'seo.landing.sorter.description': 'Seleziona le foto con i tasti freccia: mi piace, non mi piace o etichetta ciascuna, poi scarica le scelte in ZIP o l’elenco in CSV. Nulla viene caricato.',
+  'seo.landing.collage.title': 'Creatore di collage: griglia, mosaico e libero, gratis | Collage Maker',
+  'seo.landing.collage.description': 'Metti da 2 a 9 foto in una griglia, un mosaico o a forma libera, sposta e ingrandisci ciascuna, con bordi e didascalie. Salva in PNG, JPEG o PDF. In locale.',
   'seo.landing.signature.title': 'Generatore gratuito di firme email per Gmail e Outlook | ITpris',
   'seo.landing.signature.description': 'Email Signature crea una firma email professionale con logo, dati di contatto e link ai social. Copiala in Gmail, Outlook o Apple Mail. Gratis.',
   'seo.landing.transcribe.title': 'Da voce a testo: registra e trascrivi sul tuo dispositivo | ITpris',

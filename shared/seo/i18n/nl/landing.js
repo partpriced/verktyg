@@ -92,6 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.landing.nodes.description': 'Node Calculator is een knooppuntrekenmachine: benoemde formules die via hun namen zijn verbonden, met eenheden en data. Wijzigingen werken alles bij. Niets geüpload.',
   'seo.landing.sorter.title': 'Fotoselectie: vegen om de beste te houden, gratis | Photo Sorter',
   'seo.landing.sorter.description': 'Selecteer foto’s met de pijltjestoetsen: geef elke foto leuk, niet leuk of een tag, en download de bewaarde als ZIP. Gratis, niets geüpload.',
+  'seo.landing.collage.title': 'Fotocollagemaker: raster, mozaïek en vrij, gratis | Collage Maker',
+  'seo.landing.collage.description': 'Zet 2 tot 9 foto\'s in een raster, mozaïek of vrije indeling, verplaats en zoom elke foto, met randen en bijschriften. Opslaan als PNG, JPEG of PDF. Lokaal.',
   'seo.landing.signature.title': 'Gratis generator voor e-mailhandtekeningen: Gmail en Outlook | ITpris',
   'seo.landing.signature.description': 'Email Signature maakt een professionele e-mailhandtekening met je logo, contactgegevens en sociale links. Kopieer hem naar Gmail, Outlook of Apple Mail. Gratis.',
   'seo.landing.transcribe.title': 'Spraak naar tekst: opnemen en transcriberen op je apparaat | ITpris',

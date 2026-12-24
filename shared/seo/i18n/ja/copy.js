@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'seo.app.nodes.description': '名前を付けた数式を名前でつなげるノード計算機です。値を変えると、後ろに続くすべてのノードが更新されます。ブラウザーで動きます。',
   'seo.app.sorter.title': 'Photo Sorter：スワイプで良い写真を残す | ITpris',
   'seo.app.sorter.description': '写真やフォルダーを入れて、1枚ずつスワイプできます。それぞれ、いいね、よくない、タグ付けができます。残した写真はZIPでダウンロードできます。ファイルはアップロードされません。',
+  'seo.app.collage.title': 'Collage Maker: 無料の写真コラージュ作成、透かしなし | ITpris',
+  'seo.app.collage.description': 'ブラウザで写真コラージュを作成します。格子、モザイク、自由配置で2〜9枚の写真を、間隔、枠線、キャプションと共に配置。PNG、JPEG、PDF で保存できます。',
   'seo.app.signature.title': 'Email Signature：メール署名の作成ツール | ITpris',
   'seo.app.signature.description': '名前、ロゴ、SNSのリンクを入れて、4種類のテンプレートでメール署名を作成できます。Gmail、Outlook、Apple Mailにコピーして使えます。無料です。',
   'seo.app.transcribe.title': 'Transcription：音声、MP3、動画をテキストに | ITpris',

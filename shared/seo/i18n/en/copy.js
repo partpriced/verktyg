@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.app.nodes.description': 'A node calculator: named formulas joined by their names. Change a value and every node downstream updates. Runs in your browser.',
   'seo.app.sorter.title': 'Photo Sorter: swipe to keep the best photos | ITpris',
   'seo.app.sorter.description': 'Drop photos or a folder and swipe through them one at a time: like, dislike or tag each. Download the keepers as a ZIP. Nothing is uploaded.',
+  'seo.app.collage.title': 'Collage Maker: free photo collage maker, no watermark | ITpris',
+  'seo.app.collage.description': 'Make a photo collage in your browser: 2 to 9 photos in a grid, a mosaic or freeform, with borders and captions. Print or social sizes, PNG, JPEG or PDF.',
   'seo.app.signature.title': 'Email Signature: email signature generator | ITpris',
   'seo.app.signature.description': 'Make an email signature with your details, logo and social links in four templates, then copy it into Gmail, Outlook or Apple Mail. Free.',
   'seo.app.transcribe.title': 'Transcription: voice, MP3 and video to text | ITpris',

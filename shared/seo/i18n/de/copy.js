@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.app.nodes.description': 'Knotenrechner mit benannten Formeln, die über ihre Namen verbunden sind. Ändert sich ein Wert, aktualisieren sich alle nachgelagerten Knoten. Läuft im Browser.',
   'seo.app.sorter.title': 'Photo Sorter: mit Wischen die besten Fotos behalten | ITpris',
   'seo.app.sorter.description': 'Fotos hineinziehen und einzeln durchwischen, jedes als Gefällt mir, Gefällt nicht oder mit Schlagwort markieren. Die behaltenen als ZIP laden. Ohne Upload.',
+  'seo.app.collage.title': 'Collage Maker: Fotocollagen gratis, ohne Wasserzeichen | ITpris',
+  'seo.app.collage.description': 'Mach eine Fotocollage im Browser: 2 bis 9 Fotos im Raster, als Mosaik oder frei, mit Rahmen und Bildtexten. Für Druck oder Social Media: PNG, JPEG oder PDF.',
   'seo.app.signature.title': 'Email Signature: E-Mail-Signatur erstellen | ITpris',
   'seo.app.signature.description': 'E-Mail-Signatur mit Ihren Angaben, Logo und Social-Media-Links in vier Vorlagen erstellen und dann in Gmail, Outlook oder Apple Mail einfügen. Kostenlos.',
   'seo.app.transcribe.title': 'Transcription: Sprache und Video in Text | ITpris',

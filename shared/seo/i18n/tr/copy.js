@@ -88,6 +88,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.app.nodes.description': 'Bir düğüm hesap makinesi: adlandırılmış formüller adlarıyla birbirine bağlanır. Bir değeri değiştirin, altındaki her düğüm güncellenir. Tarayıcınızda çalışır.',
   'seo.app.sorter.title': 'Photo Sorter: en iyi fotoğrafları kaydırarak seçin | ITpris',
   'seo.app.sorter.description': 'Fotoğrafları ya da bir klasörü bırakıp birer birer kaydırın; her birini beğenin, beğenmeyin ya da etiketleyin. Seçtiklerinizi ZIP olarak indirin. Yükleme yok.',
+  'seo.app.collage.title': 'Collage Maker: ücretsiz fotoğraf kolajı, filigransız | ITpris',
+  'seo.app.collage.description': 'Tarayıcıda fotoğraf kolajı yapın: ızgara, mozaik ya da serbest biçimde 2 ila 9 fotoğraf, kenarlık ve altyazılarla. Baskı ya da sosyal medya için PNG, JPEG, PDF.',
   'seo.app.signature.title': 'Email Signature: e-posta imzası oluşturucu | ITpris',
   'seo.app.signature.description': 'Bilgilerinizi, logonuzu ve sosyal bağlantılarınızı dört şablonlu bir e-posta imzasına koyun, sonra Gmail, Outlook ya da Apple Mail’e kopyalayın. Ücretsiz.',
   'seo.app.transcribe.title': 'Transcription: ses, MP3 ve videodan metne | ITpris',

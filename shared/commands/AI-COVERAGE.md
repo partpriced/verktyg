@@ -80,6 +80,7 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 | Files (`drive`) | ✓ 2 | ✓ 1 | ✓ 4 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Code Editor (`code`) | ✓ 1 | ✓ 1 | ✓ 5 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Photo Sorter (`sorter`) | ✓ 1 | ✓ 2 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
+| Collage Maker (`collage`) | ✓ 1 | ✓ 1 | ✓ 9 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Gallery (`gallery`) | ✓ 1 | ✓ 2 | ✓ 5 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | 3D Modeller (`3d`) | ✓ 2 | ✓ 2 | ✓ 8 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Music Player (`music`) | ✓ 1 | ✓ 1 | ✓ 18 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
@@ -568,6 +569,13 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 - add: `add_photos`, `add_tags`
 - edit: `remove_photos`, `remove_tag`, `set_decision`
 - export: `export_photos`
+
+### Collage Maker
+
+- create: `new_collage`
+- add: `add_photos`
+- edit: `edit_photo`, `remove_photo`, `set_caption`, `set_caption_style`, `set_layout`, `set_look`, `set_page_size`, `shuffle_photos`, `swap_photos`
+- export: `export_collage`
 
 ### Gallery
 
