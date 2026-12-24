@@ -94,6 +94,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'seo.landing.recorder.description': 'Screen Recorder nagrywa ekran, okno lub kartę, kamerę i mikrofon w przeglądarce, z odliczaniem, pauzą i przycinaniem. Bez rejestracji i znaku wodnego.',
   'seo.landing.shrink.title': 'Darmowy kompresor wideo do zadanego rozmiaru, bez wysyłania | ITpris',
   'seo.landing.shrink.description': 'Video Compressor kompresuje wideo do 8, 10, 25 lub 50 MB albo do Twojego rozmiaru, w przeglądarce, w dwóch przebiegach. Bez rejestracji i znaku wodnego.',
+  'seo.landing.audio.title': 'Darmowe cięcie MP3 i łączenie dźwięku online, bez wysyłania | ITpris',
+  'seo.landing.audio.description': 'Audio Editor tnie i łączy dźwięk w przeglądarce: wyciszenia, głośność, szybkość i wysokość, korektor, redukcja szumów i dzwonki, zapisywane jako MP3 lub WAV.',
   'seo.landing.serials.title': 'Darmowy licznik numerów seryjnych ze zdjęć | ITpris',
   'seo.landing.serials.description': 'Licznik numerów seryjnych odczytuje numery z partii zdjęć na tym urządzeniu, wypisuje każdy unikalny numer raz i sumuje ilość. Nic nie jest przesyłane.',
   'seo.landing.qr.title': 'Darmowy generator kodów QR z logo, Wi-Fi i vCard | QR Code Generator',

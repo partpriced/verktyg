@@ -90,6 +90,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.app.recorder.description': 'Ekranınızı, bir sekmeyi, web kameranızı ya da mikrofonunuzu kaydedin; ekranı köşede web kameranızla da. Kırpın, WebM, MP4 ya da GIF olarak kaydedin.',
   'seo.app.shrink.title': 'Video Compressor: videoyu 10 MB’a sıkıştırın, ücretsiz | ITpris',
   'seo.app.shrink.description': 'Bir videoyu boyut sınırına sıkıştırın: Discord için 10 MB, e-posta için 25 MB ya da kendi boyutunuz. Ücretsiz, yükleme yok, cihazınızda.',
+  'seo.app.audio.title': 'Audio Editor: ücretsiz ses düzenleyici ve MP3 kesici | ITpris',
+  'seo.app.audio.description': 'MP3 ve WAV dosyalarını kesin ve birleştirin, hızı ve perdeyi değiştirin, gürültüyü kaldırın ve zil sesleri hazırlayın, tarayıcınızda. Hiçbir şey yüklenmez.',
   'seo.app.serials.title': 'Seri sayacı: fotoğraflardan benzersiz seri sayın | ITpris',
   'seo.app.serials.description': 'Bir grup fotoğraftan seri numaralarını okuyun, her benzersiz seriyi bir kez sayın ve toplamların tablosunu alın. Tarayıcınızda çalışır; hiçbir şey yüklenmez.',
   'seo.app.qr.title': 'QR Code Generator: bağlantılar, Wi-Fi ve kişiler için QR kodları | ITpris',

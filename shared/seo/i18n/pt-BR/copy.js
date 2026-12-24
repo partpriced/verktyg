@@ -90,6 +90,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'seo.app.recorder.description': 'Grave a tela, uma aba, a webcam ou o microfone, ou a tela com a webcam em um canto. Corte e salve em WebM, MP4 ou GIF. Nada é enviado.',
   'seo.app.shrink.title': 'Video Compressor: comprimir um vídeo para 10 MB, grátis | ITpris',
   'seo.app.shrink.description': 'Comprima um vídeo para um limite de tamanho: 10 MB para o Discord, 25 MB para e-mail ou o seu. Grátis, sem envio, no seu dispositivo.',
+  'seo.app.audio.title': 'Audio Editor: editor de áudio e cortador de MP3 grátis | ITpris',
+  'seo.app.audio.description': 'Corte, apare e junte arquivos MP3 e WAV, aplique fades, mude a velocidade e o tom, remova ruído e crie toques no navegador. Nada é enviado.',
   'seo.app.serials.title': 'Contador de séries: conte números de série em fotos | ITpris',
   'seo.app.serials.description': 'Leia números de série de um lote de fotos e conte cada série única uma vez, com uma tabela de totais. Roda no navegador; nada é enviado.',
   'seo.app.qr.title': 'QR Code Generator: QR codes para links, Wi-Fi e contatos | ITpris',

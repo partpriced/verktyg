@@ -94,6 +94,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.landing.recorder.description': 'Screen Recorder ekranınızı, bir pencereyi ya da sekmeyi, web kameranızı ve mikrofonunuzu tarayıcıda kaydeder; geri sayım, duraklatma ve kırpma. Kayıt yok.',
   'seo.landing.shrink.title': 'Hedef boyuta ücretsiz video sıkıştırıcı, yükleme yok | ITpris',
   'seo.landing.shrink.description': 'Video Compressor bir videoyu 8, 10, 25 ya da 50 MB’a ya da kendi boyutunuza tarayıcıda sığdırır; tutturmak için iki geçiş yapar. Kayıt yok, filigran yok.',
+  'seo.landing.audio.title': 'Ücretsiz MP3 kesici ve ses birleştirici, yükleme yok | ITpris',
+  'seo.landing.audio.description': 'Audio Editor sesi tarayıcıda keser, kırpar ve birleştirir: geçiş efektleri, ses seviyesi, hız ve perde, ekolayzır, gürültü azaltma ve zil sesleri.',
   'seo.landing.serials.title': 'Fotoğraflardan ücretsiz seri numarası sayacı | ITpris',
   'seo.landing.serials.description': 'Seri sayacı, bu cihazdaki bir grup fotoğraftan seri numaralarını okur, her benzersiz seriyi bir kez listeler ve adedi toplar. Hiçbir şey yüklenmez.',
   'seo.landing.qr.title': 'Logolu, Wi-Fi ve vCard destekli ücretsiz QR kodu oluşturucu | QR Code Generator',

@@ -163,6 +163,7 @@ Kind: tool (open → settings → run → save), editor, records (list + form), 
 | Transcription | transcribe/ | tool | controls above, list left, text right | done | the file list stays in the view, left of the transcript |
 | Screen Recorder | recorder/ | tool | new: stage centre, settings right, Record at the panel's foot | done | |
 | Video Compressor | shrink/ | tool | new: TlbxFrame from the start | done | the videos left (two or more), the video with Original and Shrunk, its progress and the result in the view; the panel holds the size goal, picture, sound and file settings and the Plan, Shrink at its foot (Cancel while it runs, Download and Save to Files once done) |
+| Audio Editor | audio/ | tool | new: TlbxFrame from the start | done | the wave, its tools and the line of news in the view; Selection, Effect, Files and Save as in the panel, Download {format} at its foot with Save to Files and Open in… (stack); a phone bottom sheet whose closed state keeps Download |
 | Metadata Remover | clean/ | tool | choices panel right, Copy and clean in the header | done | |
 | HTML to PDF | html2pdf/ | tool | settings LEFT, Print in the header | done | |
 | Image to 3D | img3d/ | tool | settings LEFT, Send in the header | done | |

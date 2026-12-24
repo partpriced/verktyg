@@ -90,6 +90,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.app.recorder.description': 'Record your screen, a tab, your webcam or microphone, or the screen with your webcam in a corner. Trim it, save as WebM, MP4 or GIF. Nothing uploaded.',
   'seo.app.shrink.title': 'Video Compressor: compress a video to 10 MB for Discord, free | ITpris',
   'seo.app.shrink.description': 'Compress a video to a size limit: 10 MB for Discord, 25 MB for email or your own. The bitrate is worked out from the length. Free, nothing uploaded.',
+  'seo.app.audio.title': 'Audio Editor: free audio editor and MP3 cutter in your browser | ITpris',
+  'seo.app.audio.description': 'Cut, trim and join MP3 and WAV files, fade them, change the speed and pitch, take out noise and make ringtones in your browser. Nothing is uploaded.',
   'seo.app.serials.title': 'Serial Counter: count unique serials from photos | ITpris',
   'seo.app.serials.description': 'Read serial numbers from a batch of photos and count each unique serial once, with a table of totals. Runs in your browser; nothing is uploaded.',
   'seo.app.qr.title': 'QR Code Generator: QR codes for links, Wi-Fi and contacts | ITpris',
