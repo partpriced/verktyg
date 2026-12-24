@@ -110,6 +110,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.app.wheel.description': 'أدر عجلة بأسماء وأوزان، وأزِل الفائز في السحب، وكوّن فرقًا عشوائية، وارمِ عملة، أو ألقِ نردًا، أو اختر رقمًا. مجانًا، ولا يُرفع أي شيء.',
   'seo.app.colors.title': 'Colours: منتقي ألوان ولوحات وتباين | ITpris',
   'seo.app.colors.description': 'التقط ألواناً من أي صورة، وأنشئ لوحات على عجلة الألوان (RGB أو RYB أو OKLCH)، وافحص تباين WCAG، وصدّر CSS وTailwind وASE أو GPL. لا يُرفع شيء.',
+  'seo.app.diagram.title': 'Diagram Editor: منشئ مخططات تدفق بنص Mermaid | ITpris',
+  'seo.app.diagram.description': 'ارسم مخططات التدفق والمخططات في متصفحك: صناديق وقرارات وروابط تلتف حول الصناديق، أو نص Mermaid. صدّر SVG وPNG. لا يُرفع أي شيء.',
   'seo.app.fontcreator.title': 'Font Creator: أنشئ خطك الخاص في المتصفح | ITpris',
   'seo.app.fontcreator.description': 'ارسم خطاً، أو تتبّع خطك اليدوي، أو حرّر ملف TTF أو OTF أو WOFF2. قلم وأشكال وتباعد بين الأزواج واختبار للخط؛ صدّر TTF وOTF وWOFF2 وCSS. ولا يُرفع شيء.',
   'seo.app.workflows.title': 'Workflows: سير عمل دفعي عبر التطبيقات | ITpris',

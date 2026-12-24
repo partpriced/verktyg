@@ -110,6 +110,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.app.wheel.description': 'Draai een rad met namen, verwijder de winnaar voor een loting, maak teams, gooi een munt, rol dobbelstenen of kies een getal. Gratis, niets geüpload.',
   'seo.app.colors.title': 'Colours: kleurkiezer, paletten en contrast | ITpris',
   'seo.app.colors.description': 'Kies kleuren uit elke afbeelding, maak paletten op een kleurenwiel (RGB, RYB of OKLCH), controleer WCAG-contrast en exporteer CSS, Tailwind, ASE of GPL.',
+  'seo.app.diagram.title': 'Diagram Editor: maker van stroomschema’s met Mermaid-tekst | ITpris',
+  'seo.app.diagram.description': 'Teken stroomschema’s in je browser: vakken, beslissingen en verbindingen die eromheen lopen, of Mermaid-tekst. Exporteer SVG en PNG. Niets wordt geüpload.',
   'seo.app.fontcreator.title': 'Font Creator: eigen lettertype maken online | ITpris',
   'seo.app.fontcreator.description': 'Teken een lettertype, trek je handschrift over of bewerk TTF, OTF of WOFF2. Pen, vormen, kerning en een lettertest. Export naar TTF, OTF, WOFF2 en CSS.',
   'seo.app.workflows.title': 'Workflows: batchworkflows over apps heen | ITpris',

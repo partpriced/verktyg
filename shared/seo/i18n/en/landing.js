@@ -116,6 +116,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.landing.wheel.description': 'Free wheel spinner and random picker: weighted names, a fair spin, remove the winner, a team generator, coin flip, dice and random numbers. Nothing is uploaded.',
   'seo.landing.colors.title': 'Free colour picker, palette generator and contrast checker | Colours',
   'seo.landing.colors.description': 'Free colour picker and palette generator: a colour wheel with harmonies, an eyedropper on your pictures, a 50 to 950 ramp, a WCAG contrast checker and exports.',
+  'seo.landing.diagram.title': 'Free flowchart maker and Mermaid editor in your browser | Diagram Editor',
+  'seo.landing.diagram.description': 'Free flowchart and diagram maker: drag boxes, link them and they stay attached, or type Mermaid text and watch it draw. SVG, PNG and JSON, no upload.',
   'seo.landing.fontcreator.title': 'Free font maker: make a font from your handwriting | Font Creator',
   'seo.landing.fontcreator.description': 'Free font maker in your browser: draw letters, trace a handwriting sheet, kern pairs and download TTF, OTF and WOFF2 with CSS. No account, no upload.',
   'seo.landing.workflows.title': 'Batch photo and PDF workflows in your browser, free | ITpris',

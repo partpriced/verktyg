@@ -110,6 +110,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.app.wheel.description': 'Bir isim çarkını çevirin, çekiliş için kazananı çıkarın, rastgele takımlar kurun, para atın, zar atın ya da sayı seçin. Ücretsiz, hiçbir şey yüklenmez.',
   'seo.app.colors.title': 'Colours: renk seçici, paletler ve kontrast | ITpris',
   'seo.app.colors.description': 'Herhangi bir resimden renk seçin, renk çemberinde paletler oluşturun (RGB, RYB, OKLCH), WCAG kontrastını denetleyin; CSS, Tailwind, ASE, GPL dışa aktarın.',
+  'seo.app.diagram.title': 'Diagram Editor: Mermaid metniyle akış şeması oluşturucu | ITpris',
+  'seo.app.diagram.description': 'Tarayıcınızda akış şemaları çizin: kutular, kararlar ve kutuların etrafından dolaşan bağlantılar ya da Mermaid metni. SVG ve PNG dışa aktarın. Yükleme yok.',
   'seo.app.fontcreator.title': 'Font Creator: tarayıcınızda kendi yazı tipinizi yapın | ITpris',
   'seo.app.fontcreator.description': 'Yazı tipi çizin, el yazınızı izleyin ya da TTF, OTF veya WOFF2 düzenleyin. Kalem, şekiller, kerning ve yazı testi; TTF, OTF, WOFF2 ve CSS olarak dışa aktarın.',
   'seo.app.workflows.title': 'Workflows: uygulamalar arası toplu iş akışları | ITpris',

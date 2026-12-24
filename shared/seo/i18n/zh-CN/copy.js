@@ -110,6 +110,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'seo.app.wheel.description': '转动带权重姓名的轮盘，抽奖时移除中奖者，随机分组，抛硬币，掷骰子或选一个数字。免费，不上传任何内容。',
   'seo.app.colors.title': 'Colours：取色器、调色板和对比度 | ITpris',
   'seo.app.colors.description': '从任意图片取色，在色轮（RGB、RYB 或 OKLCH）上制作调色板，检查 WCAG 对比度，并导出 CSS、Tailwind、ASE 或 GPL。不上传任何内容。',
+  'seo.app.diagram.title': 'Diagram Editor：支持 Mermaid 文本的流程图制作工具 | ITpris',
+  'seo.app.diagram.description': '在浏览器中绘制流程图和图表：方框、判断、绕过方框的连线，或 Mermaid 文本。可导出 SVG 和 PNG。不上传任何内容。',
   'seo.app.fontcreator.title': 'Font Creator：在浏览器中制作你自己的字体 | ITpris',
   'seo.app.fontcreator.description': '绘制字体、描摹手写字迹，或编辑 TTF、OTF 或 WOFF2。支持钢笔、形状、字距调整和字体测试；可导出 TTF、OTF、WOFF2 和 CSS。不上传任何内容。',
   'seo.app.workflows.title': 'Workflows：跨应用的批量工作流 | ITpris',

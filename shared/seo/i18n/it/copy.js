@@ -110,6 +110,8 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.app.wheel.description': 'Gira una ruota di nomi, togli il vincitore, crea squadre a caso, lancia una moneta, tira dadi o scegli un numero. Gratis, nulla viene caricato.',
   'seo.app.colors.title': 'Colours: contagocce, palette e contrasto | ITpris',
   'seo.app.colors.description': 'Prendi colori da qualsiasi immagine, crea palette su una ruota cromatica (RGB, RYB o OKLCH), verifica il contrasto WCAG ed esporta in CSS, Tailwind, ASE o GPL.',
+  'seo.app.diagram.title': 'Diagram Editor: creatore di diagrammi di flusso con Mermaid | ITpris',
+  'seo.app.diagram.description': 'Disegna diagrammi di flusso nel browser: riquadri, decisioni e collegamenti che aggirano i riquadri, o testo Mermaid. Esporta SVG e PNG. Nessun caricamento.',
   'seo.app.fontcreator.title': 'Font Creator: crea il tuo carattere nel browser | ITpris',
   'seo.app.fontcreator.description': 'Disegna un carattere, traccia la tua calligrafia o modifica un TTF, OTF o WOFF2. Esporta TTF, OTF, WOFF2 e CSS. Nulla viene caricato.',
   'seo.app.workflows.title': 'Workflows: flussi di lavoro in batch tra le app | ITpris',

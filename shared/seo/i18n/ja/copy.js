@@ -110,6 +110,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'seo.app.wheel.description': '重み付きの名前でルーレットを回し、抽選の当選者を外し、ランダムなチームを作り、コインを投げ、サイコロを振り、数字を選べます。無料、アップロードなし。',
   'seo.app.colors.title': 'Colours：色の抽出、パレット、コントラスト確認 | ITpris',
   'seo.app.colors.description': '任意の画像から色を抽出し、色相環（RGB、RYB、OKLCH）でパレットを作れます。WCAGのコントラストを確認でき、CSS、Tailwind、ASE、GPLで書き出せます。アップロードはありません。',
+  'seo.app.diagram.title': 'Diagram Editor: Mermaid テキスト対応のフローチャート作成 | ITpris',
+  'seo.app.diagram.description': 'ブラウザでフローチャートや図を描画: 箱、判断、箱を回り込む線、または Mermaid テキスト。SVG と PNG で書き出し。アップロードなし。',
   'seo.app.fontcreator.title': 'Font Creator：ブラウザーで自分のフォントを作成 | ITpris',
   'seo.app.fontcreator.description': 'フォントを描いたり、手書き文字をトレースしたり、TTF、OTF、WOFF2を編集できます。ペン、図形、カーニング、文字の表示テストに対応し、TTF、OTF、WOFF2、CSSで書き出せます。アップロードはありません。',
   'seo.app.workflows.title': 'Workflows：アプリをまたぐ一括処理ワークフロー | ITpris',

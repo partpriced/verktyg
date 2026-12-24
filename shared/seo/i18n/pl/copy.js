@@ -110,6 +110,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'seo.app.wheel.description': 'Zakręć kołem z ważonymi imionami, usuń zwycięzcę w losowaniu, utwórz losowe zespoły, rzuć monetą, kostką lub wylosuj liczbę. Za darmo, nic nie jest wysyłane.',
   'seo.app.colors.title': 'Colours: pipeta, palety i kontrast | ITpris',
   'seo.app.colors.description': 'Pobieraj kolory ze zdjęć, twórz palety na kole barw (RGB, RYB, OKLCH), sprawdzaj kontrast WCAG, eksportuj CSS, Tailwind, ASE lub GPL. Bez wysyłania.',
+  'seo.app.diagram.title': 'Diagram Editor: kreator schematów blokowych z tekstem Mermaid | ITpris',
+  'seo.app.diagram.description': 'Rysuj schematy blokowe i diagramy w przeglądarce: pola, decyzje i połączenia omijające pola, albo tekst Mermaid. Eksportuj SVG i PNG. Nic nie jest wysyłane.',
   'seo.app.fontcreator.title': 'Font Creator: własna czcionka w przeglądarce | ITpris',
   'seo.app.fontcreator.description': 'Rysuj czcionkę, obrysuj pismo odręczne lub edytuj TTF, OTF albo WOFF2. Pióro, kształty, kerning, test kroju i eksport TTF, OTF, WOFF2 i CSS. Bez wysyłania.',
   'seo.app.workflows.title': 'Workflows: przepływy wsadowe | ITpris',

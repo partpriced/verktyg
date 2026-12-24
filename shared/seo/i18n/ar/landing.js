@@ -114,6 +114,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.landing.wheel.description': 'عجلة مجانية ومنتقٍ عشوائي: أسماء بأوزان، ودوران منصف، وإزالة الفائز، ومولّد فرق، ورمي عملة، ونرد وأرقام عشوائية. لا يُرفع أي شيء.',
   'seo.landing.colors.title': 'منتقي ألوان ومولّد لوحات وفاحص تباين مجاني | Colours',
   'seo.landing.colors.description': 'منتقي ألوان ومولّد لوحات مجاني: عجلة ألوان بتناسقات، وقطارة على صورك، وتدرج من 50 إلى 950، وفاحص تباين WCAG، وتصدير لكل الصيغ.',
+  'seo.landing.diagram.title': 'منشئ مخططات تدفق مجاني ومحرر Mermaid في متصفحك | Diagram Editor',
+  'seo.landing.diagram.description': 'منشئ مجاني لمخططات التدفق والمخططات: اسحب الصناديق واربطها فتبقى الروابط متصلة، أو اكتب نص Mermaid وشاهده يُرسم. SVG وPNG وJSON، دون رفع.',
   'seo.landing.fontcreator.title': 'صانع خطوط مجاني: أنشئ خطاً من خطك اليدوي | Font Creator',
   'seo.landing.fontcreator.description': 'صانع خطوط مجاني في متصفحك: ارسم الحروف، وتتبّع ورقة كتابة يدوية، واضبط تباعد الأزواج، ونزّل TTF وOTF وWOFF2 مع CSS. دون حساب ودون رفع.',
   'seo.landing.workflows.title': 'سير عمل دفعي للصور وملفات PDF في متصفحك مجاناً | ITpris',

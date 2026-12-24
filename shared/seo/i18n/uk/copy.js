@@ -110,6 +110,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'seo.app.wheel.description': 'Крутіть колесо з іменами, прибирайте переможця, створюйте команди, кидайте монету, кубик або обирайте число. Безкоштовно, нічого не завантажується.',
   'seo.app.colors.title': 'Colours: піпетка, палітри й контраст | ITpris',
   'seo.app.colors.description': 'Беріть кольори з будь-якого зображення, створюйте палітри на колі кольорів (RGB, RYB, OKLCH), перевіряйте контраст WCAG і експортуйте CSS, Tailwind, ASE чи GPL.',
+  'seo.app.diagram.title': 'Diagram Editor: редактор блок-схем із текстом Mermaid | ITpris',
+  'seo.app.diagram.description': 'Малюйте блок-схеми й діаграми в браузері: блоки, рішення та з’єднання, що обходять блоки, або текст Mermaid. Експорт у SVG і PNG. Нічого не завантажується.',
   'seo.app.fontcreator.title': 'Font Creator: створіть власний шрифт у браузері | ITpris',
   'seo.app.fontcreator.description': 'Намалюйте шрифт, оцифруйте рукопис або відредагуйте TTF, OTF чи WOFF2. Перо, фігури, кернінг і перевірка набору; експорт TTF, OTF, WOFF2 і CSS.',
   'seo.app.workflows.title': 'Workflows: пакетні сценарії між застосунками | ITpris',
