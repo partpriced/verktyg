@@ -6,6 +6,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'seo.landing.all-tools.description': 'Todas las herramientas gratis de ITpris Verktyg en una lista: PDF, imagen, vídeo, audio, documentos y negocio, en tu navegador, sin subidas ni cuenta.',
   'seo.landing.watermark.title': 'Pon marcas de agua a fotos, vídeos y PDF a la vez, gratis | Watermark',
   'seo.landing.watermark.description': 'Pon marcas de agua a cientos de fotos, vídeos y PDF a la vez con tu logotipo o texto: nueve posiciones, mosaico, vista previa y ZIP. Gratis, sin subidas.',
+  'seo.landing.compress.title': 'Compresor de imágenes: reduce JPEG, PNG y WebP gratis | Image Compressor',
+  'seo.landing.compress.description': 'Compresor de imágenes gratis en tu navegador: reduce en lote JPEG, PNG, WebP y AVIF, a una calidad o un tamaño de archivo. Sin subida ni registro.',
   'seo.landing.imageeditor.title': 'Editor de fotos online gratis con capas, máscaras y PSD | Image Editor',
   'seo.landing.imageeditor.description': 'Editor de fotos online gratis: capas, máscaras, 17 modos de fusión, PSD que abre y guarda, filtros y retoque. Sin instalar, sin cuenta ni subidas.',
   'seo.landing.vector.title': 'Editor vectorial online gratis: SVG, pluma y capas | Vector Editor',

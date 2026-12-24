@@ -66,6 +66,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'ui.appdesc.music': 'Play the audio in your Files, with playlists, waveform seek, shuffle and repeat.',
   'ui.appdesc.authenticator': 'Paste any text and find out whether it reads as genuine tlbx or a cheap human counterfeit.',
   'ui.appdesc.watermark': 'Watermark many pictures at once with your logo or text, then download them all as a ZIP. Nothing uploaded.',
+  'ui.appdesc.compress': 'Make many pictures smaller at once: JPEG, WebP, AVIF and PNG with fewer colours, a quality or a file size, a before and after slider, resize and metadata. Nothing uploaded.',
   'ui.appdesc.paint_classic': 'The 1998 experience: every MS Paint tool, in a window that feels like it.',
   'ui.theme.not_listed': 'That theme is not in the list.',
   'ui.theme.no_storage': 'Could not save: browser storage is blocked.',

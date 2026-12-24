@@ -44,6 +44,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.app.upscale.description': 'كبّر الصور ومقاطع الفيديو القصيرة 2× أو 4× بالذكاء الاصطناعي الذي يعمل على جهازك. وضع سريع أو جودة، مع مقارنة قبل وبعد بشريط منزلق.',
   'seo.app.watermark.title': 'Watermark: علامات مائية للصور والفيديو وPDF | ITpris',
   'seo.app.watermark.description': 'ضع علامة مائية على الصور والفيديوهات وملفات PDF دفعة واحدة بشعارك أو نصك: طبقات، وتسعة مواضع، وتكرار، ودوران. نزّل كل ملف أو ملف ZIP. ولا يُرفع أي شيء.',
+  'seo.app.compress.title': 'Image Compressor: ضغط صور JPEG وPNG وWebP وAVIF | ITpris',
+  'seo.app.compress.description': 'اضغط عدة صور دفعة واحدة في متصفحك: JPEG وWebP وAVIF وPNG بعدد ألوان أقل، حسب الجودة أو حجم الملف. ولا يُرفع أي شيء من جهازك.',
   'seo.app.contacts.title': 'مدير جهات اتصال مجاني: vCard وCSV والمكررات | ITpris',
   'seo.app.contacts.description': 'دفتر عناوين لمتصفحك. استورد vCard 2.1 و3.0 و4.0 أو CSV، ودمج المكررات، وصدّر لأجهزة iOS وAndroid وGoogle وOutlook. وتبقى جهات اتصالك على جهازك.',
   'seo.app.inventory.title': 'متتبع مخزون ومنتجات بالباركود مجاني: Inventory | ITpris',

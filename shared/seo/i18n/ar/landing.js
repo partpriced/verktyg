@@ -6,6 +6,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.landing.all-tools.description': 'كل أداة مجانية في ITpris Verktyg في قائمة واحدة: مهام PDF والصور والفيديو والصوت والمستندات والأعمال التي تعمل في متصفحك، دون رفع أي ملف ودون حساب.',
   'seo.landing.watermark.title': 'علامة مائية للصور والفيديو وPDF دفعة واحدة مجاناً | Watermark',
   'seo.landing.watermark.description': 'ضع علامة مائية على مئات الصور والفيديوهات وملفات PDF دفعة واحدة بشعارك أو نصك: تسعة مواضع، وتكرار، ومعاينة مباشرة، وملف ZIP. مجاني، ولا يُرفع أي شيء.',
+  'seo.landing.compress.title': 'ضاغط الصور: صغّر JPEG وPNG وWebP مجانًا | Image Compressor',
+  'seo.landing.compress.description': 'ضاغط صور مجاني يعمل في متصفحك: صغّر صور JPEG وPNG وWebP وAVIF بالجملة، حسب الجودة أو حجم الملف. بلا رفع للملفات ولا تسجيل.',
   'seo.landing.imageeditor.title': 'محرر صور مجاني على الإنترنت بالطبقات والأقنعة وPSD | Image Editor',
   'seo.landing.imageeditor.description': 'محرر صور مجاني على الإنترنت في متصفحك: طبقات، وأقنعة، و17 نمط مزج، وفتح PSD وحفظه، والفلاتر وأدوات الترميم. دون تثبيت أو حساب، ودون رفع أي شيء.',
   'seo.landing.vector.title': 'محرر متجهات مجاني على الإنترنت: SVG والقلم والطبقات | Vector Editor',

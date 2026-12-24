@@ -6,6 +6,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'seo.landing.all-tools.description': 'Alla gratisverktyg på ITpris Verktyg i en lista: PDF, bild, video, ljud, dokument och företag, som körs i din webbläsare utan uppladdning och utan konto.',
   'seo.landing.watermark.title': 'Vattenstämpla foton, videor och PDF:er på en gång, gratis | Watermark',
   'seo.landing.watermark.description': 'Vattenstämpla hundratals foton, videor och PDF:er med logotyp eller text: nio positioner, rutmönster, live-förhandsvisning och ZIP. Gratis, inget laddas upp.',
+  'seo.landing.compress.title': 'Bildkomprimering: gör JPEG, PNG och WebP mindre, gratis | Image Compressor',
+  'seo.landing.compress.description': 'Gratis bildkomprimering i webbläsaren: gör JPEG-, PNG-, WebP- och AVIF-bilder mindre i bulk, till en kvalitet eller en filstorlek. Ingen uppladdning.',
   'seo.landing.imageeditor.title': 'Gratis fotoredigerare online med lager, masker och PSD | Image Editor',
   'seo.landing.imageeditor.description': 'Gratis fotoredigerare i webbläsaren: lager, masker, 17 blandningslägen, PSD in och ut, filter och reparation. Ingen installation, inget konto, inget laddas upp.',
   'seo.landing.vector.title': 'Gratis vektorredigerare online: SVG, pennverktyg och lager | Vector Editor',

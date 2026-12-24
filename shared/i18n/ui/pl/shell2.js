@@ -66,6 +66,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'ui.appdesc.music': 'Odtwarzaj dźwięk z Files, z playlistami, przewijaniem po przebiegu fali, losowaniem i powtarzaniem.',
   'ui.appdesc.authenticator': 'Wklej dowolny tekst i sprawdź, czy wygląda na autentyczny tlbx, czy na tani ludzki falsyfikat.',
   'ui.appdesc.watermark': 'Nakładaj znaki wodne na wiele zdjęć naraz z logo lub tekstem, potem pobierz je wszystkie jako ZIP. Nic nie jest przesyłane.',
+  'ui.appdesc.compress': 'Zmniejsz naraz wiele obrazów: JPEG, WebP, AVIF i PNG z mniejszą liczbą kolorów, według jakości lub rozmiaru pliku, z suwakiem przed i po, zmianą rozmiaru i metadanymi. Nic nie jest wysyłane.',
   'ui.appdesc.paint_classic': 'Doświadczenie z 1998 roku: każde narzędzie MS Paint, w oknie, które się tak czuje.',
   'ui.theme.not_listed': 'Tego motywu nie ma na liście.',
   'ui.theme.no_storage': 'Nie udało się zapisać: pamięć przeglądarki jest zablokowana.',

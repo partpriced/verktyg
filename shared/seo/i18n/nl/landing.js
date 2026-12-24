@@ -6,6 +6,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.landing.all-tools.description': 'Elke gratis tool van ITpris Verktyg in één lijst: pdf-, beeld-, video-, audio-, document- en zakelijke taken, in je browser, zonder upload of account.',
   'seo.landing.watermark.title': 'Foto’s, video’s en pdf’s in één keer watermerken, gratis | Watermark',
   'seo.landing.watermark.description': 'Honderden foto’s, video’s en pdf’s in één keer voorzien van je logo of tekst: negen posities, herhalen, een live voorbeeld en een ZIP. Gratis, niets geüpload.',
+  'seo.landing.compress.title': 'Afbeeldingscompressor: JPEG, PNG en WebP kleiner maken | Image Compressor',
+  'seo.landing.compress.description': 'Gratis afbeeldingscompressor in je browser: maak JPEG, PNG, WebP en AVIF in bulk kleiner, op kwaliteit of bestandsgrootte. Zonder upload.',
   'seo.landing.imageeditor.title': 'Gratis online fotobewerker met lagen, maskers en PSD | Image Editor',
   'seo.landing.imageeditor.description': 'Gratis online fotobewerker in je browser: lagen, maskers, 17 mengmodi, PSD openen en opslaan, filters en herstel. Geen installatie, niets geüpload.',
   'seo.landing.vector.title': 'Gratis online vectortekenprogramma: SVG, pen en lagen | Vector Editor',

@@ -6,6 +6,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.landing.all-tools.description': 'Jedes kostenlose Werkzeug von ITpris Verktyg in einer Liste: PDF, Bild, Video, Audio, Dokument und Business, im Browser, ohne Upload und ohne Konto.',
   'seo.landing.watermark.title': 'Fotos, Videos und PDFs kostenlos mit Wasserzeichen | Watermark',
   'seo.landing.watermark.description': 'Hunderte Fotos, Videos und PDFs auf einmal mit Logo oder Text kennzeichnen: neun Positionen, Kachelung, Live-Vorschau und ZIP. Kostenlos, ohne Upload.',
+  'seo.landing.compress.title': 'Bildkomprimierer: JPEG, PNG und WebP kleiner machen | Image Compressor',
+  'seo.landing.compress.description': 'Kostenloser Bildkomprimierer im Browser: JPEG, PNG, WebP und AVIF im Stapel verkleinern, nach Qualität oder Dateigröße. Kein Upload.',
   'seo.landing.imageeditor.title': 'Kostenloser Online-Fotoeditor mit Ebenen, Masken und PSD | Image Editor',
   'seo.landing.imageeditor.description': 'Kostenloser Fotoeditor im Browser: Ebenen, Masken, 17 Mischmodi, PSD, Filter und Reparatur. Keine Installation, kein Konto, kein Upload.',
   'seo.landing.vector.title': 'Kostenloser Online-Vektoreditor: SVG, Zeichenstift, Ebenen | Vector Editor',

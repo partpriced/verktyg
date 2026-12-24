@@ -44,6 +44,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'seo.app.upscale.description': 'Увеличивайте фото и короткие видео в 2× или 4× с ИИ, который работает на вашем устройстве. Режим «Быстрый» или «Качество», по плиткам, с ползунком «до и после».',
   'seo.app.watermark.title': 'Watermark: водяные знаки на фото, видео и PDF | ITpris',
   'seo.app.watermark.description': 'Ставьте водяные знаки на фото, видео и PDF сразу: логотип или текст, девять позиций, мозаика и поворот. Скачивайте по одному или ZIP. Ничего не отправляется.',
+  'seo.app.compress.title': 'Image Compressor: сжатие JPEG, PNG, WebP и AVIF | ITpris',
+  'seo.app.compress.description': 'Сжимайте сразу много изображений в браузере: JPEG, WebP, AVIF и PNG с меньшим числом цветов, по качеству или размеру файла. Ничего не загружается.',
   'seo.app.contacts.title': 'Бесплатный менеджер контактов: vCard, CSV и дубликаты | ITpris',
   'seo.app.contacts.description': 'Адресная книга для браузера. Импортирует vCard 2.1, 3.0 и 4.0 или CSV, объединяет дубликаты и экспортирует для iOS, Android, Google и Outlook.',
   'seo.app.inventory.title': 'Бесплатный учёт запасов и штрихкодов: Inventory | ITpris',

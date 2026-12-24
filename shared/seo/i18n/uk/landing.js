@@ -6,6 +6,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'seo.landing.all-tools.description': 'Кожен безкоштовний інструмент ITpris Verktyg одним списком: PDF, зображення, відео, аудіо, документи й бізнес у браузері без вивантаження та облікового запису.',
   'seo.landing.watermark.title': 'Водяні знаки для фото, відео та PDF одразу, безкоштовно | Watermark',
   'seo.landing.watermark.description': 'Водяні знаки на сотнях фото, відео та PDF одразу: ваш логотип або текст, дев’ять положень, повторення і ZIP. Безкоштовно, нічого не вивантажується.',
+  'seo.landing.compress.title': 'Стиснення зображень: зменшіть JPEG, PNG і WebP безкоштовно | Image Compressor',
+  'seo.landing.compress.description': 'Безкоштовне стиснення зображень у браузері: пакетно зменшуйте JPEG, PNG, WebP і AVIF за якістю або розміром файлу. Без завантаження й реєстрації.',
   'seo.landing.imageeditor.title': 'Безкоштовний онлайн-редактор фото з шарами, масками і PSD | Image Editor',
   'seo.landing.imageeditor.description': 'Безкоштовний редактор фото у браузері: шари, маски, 17 режимів накладання, PSD, фільтри й відновлення. Без встановлення й облікового запису.',
   'seo.landing.vector.title': 'Безкоштовний онлайн-редактор векторів: SVG, перо і шари | Vector Editor',

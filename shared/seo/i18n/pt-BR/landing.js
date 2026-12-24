@@ -6,6 +6,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'seo.landing.all-tools.description': 'Todas as ferramentas grátis da ITpris Verktyg em uma lista: PDF, imagem, vídeo, áudio, documentos e negócios, no navegador, sem envio e sem conta.',
   'seo.landing.watermark.title': 'Marque fotos, vídeos e PDFs de uma vez, grátis | Watermark',
   'seo.landing.watermark.description': 'Marque centenas de fotos, vídeos e PDFs de uma vez com o seu logotipo ou texto: nove posições, repetição, prévia ao vivo e ZIP. Grátis, nada é enviado.',
+  'seo.landing.compress.title': 'Compressor de imagens: reduza JPEG, PNG e WebP grátis | Image Compressor',
+  'seo.landing.compress.description': 'Compressor de imagens grátis no navegador: reduza em lote JPEG, PNG, WebP e AVIF, por qualidade ou tamanho de arquivo. Sem envio nem cadastro.',
   'seo.landing.imageeditor.title': 'Editor de fotos online grátis com camadas, máscaras e PSD | Image Editor',
   'seo.landing.imageeditor.description': 'Editor de fotos online grátis no navegador: camadas, máscaras, 17 modos de mesclagem, PSD para abrir e salvar, filtros e correção. Sem instalar, sem conta.',
   'seo.landing.vector.title': 'Editor de vetores online grátis: SVG, caneta e camadas | Vector Editor',

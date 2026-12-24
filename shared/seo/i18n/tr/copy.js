@@ -44,6 +44,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.app.upscale.description': 'Resim ve kısa videoları cihazınızda çalışan YZ ile 2 ya da 4 kat büyütün. Hızlı ya da Kalite kipi, karolu işleme ve önce-sonra kaydırıcısı.',
   'seo.app.watermark.title': 'Watermark: fotoğraf, video ve PDF\'lere filigran | ITpris',
   'seo.app.watermark.description': 'Fotoğraf, video ve PDF\'lere logonuz ya da metninizle toplu filigran: katmanlar, dokuz konum, döşeme ve döndürme. Dosyaları tek tek ya da ZIP olarak indirin.',
+  'seo.app.compress.title': 'Image Compressor: JPEG, PNG, WebP, AVIF resim sıkıştırma | ITpris',
+  'seo.app.compress.description': 'Tarayıcıda çok sayıda resmi bir anda sıkıştırın: JPEG, WebP, AVIF ve PNG’yi daha az renkle, kaliteye veya dosya boyutuna göre. Hiçbir şey yüklenmez.',
   'seo.app.contacts.title': 'Ücretsiz kişi yöneticisi: vCard, CSV ve yinelenenler | ITpris',
   'seo.app.contacts.description': 'Tarayıcınız için bir adres defteri. vCard 2.1, 3.0 ve 4.0 ya da CSV içe aktarın, yinelenenleri birleştirin ve iOS, Android, Google ve Outlook için dışa aktarın.',
   'seo.app.inventory.title': 'Ücretsiz envanter ve barkod stok takibi: Inventory | ITpris',
