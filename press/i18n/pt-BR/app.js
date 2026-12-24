@@ -28,4 +28,5 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'press.app.paste_hint': 'Use Ctrl/Cmd+V para colar',
   'press.app.master_left': '{name} (esquerda)',
   'press.app.master_right': '{name} (direita)',
+  'press.app.autosave_failed': 'Este navegador não mantém uma cópia automática do seu trabalho. Salve em um arquivo ou no Files antes de fechar a aba.',
 });

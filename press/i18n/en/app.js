@@ -28,4 +28,5 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'press.app.paste_hint': 'Use Ctrl/Cmd+V to paste',
   'press.app.master_left': '{name} (left)',
   'press.app.master_right': '{name} (right)',
+  'press.app.autosave_failed': 'This browser would not keep an automatic copy of your work. Save it to a file or Files before you close the tab.',
 });

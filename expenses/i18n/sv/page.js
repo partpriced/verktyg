@@ -61,5 +61,6 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'expenses.cmd.new': 'Utgifter: ny utgift',
   'expenses.cmd.csv': 'Utgifter: ladda ned CSV',
   'expenses.cmd.void': 'Utgift: makulera…',
+  'expenses.cmd.pay': 'Utgift: markera som betald…',
   'expenses.cmd.copy': 'Utgift: registrera en kopia',
 });

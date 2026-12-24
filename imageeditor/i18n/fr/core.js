@@ -39,6 +39,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'imageeditor.core.step_move_layer': 'Déplacer le calque',
   'imageeditor.core.no_layer_below': 'Il n’y a aucun calque en dessous pour fusionner',
   'imageeditor.core.show_before_merge': 'Affichez le calque avant de le fusionner',
+  'imageeditor.core.show_below_before_merge': 'Affichez le calque du dessous avant de le fusionner avec lui',
+  'imageeditor.core.show_hidden_before_merge': 'Affichez les calques masqués avant de les fusionner',
   'imageeditor.core.step_merge_down': 'Fusionner avec le calque du dessous',
   'imageeditor.core.step_merge_visible': 'Fusionner les calques visibles',
   'imageeditor.core.step_flatten': 'Aplatir l’image',

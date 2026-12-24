@@ -7,7 +7,7 @@ any tab can be saved to or opened from Files. Classic scripts, no network, no bu
 
 ## Files
 
-- `tabs.js`: `TlbxDocTabs.mount(hostEl, adapter, opts)`. The strip, the keys, the overflow menu.
+- `tabs.js`: `TlbxDocTabs.mount(hostEl, adapter, opts)`. The strip, the keys, the overflow menu (a `TlbxUI.menu` under the ⋯ button, so the page needs `shared/tlbxui.js`). While a modal TlbxUI dialog is open the strip's shortcuts (Ctrl+W, Ctrl+T, Ctrl+Tab) wait; a second Close of a tab that is asking gets the same answer.
 - `drive.js`: `TlbxDocTabs.drive`. Save to Files and Open from Files (through `window.TlbxHub`).
 - `session.js`: `TlbxDocTabs.session(appId, api, opts)`. Remembers the tabs across reloads.
 - `menu.js`: `TlbxDocTabs.menu`. A tab's own menu: right-click, the Menu key or Shift+F10, or a long press on a touch screen.
@@ -58,7 +58,7 @@ nodes or canvases; encode canvases as PNG Blobs and decode them in `restore`.
   that keeps the name itself (PDF Editor's file name field) takes a rename from the `content` event and clears it, so the two never differ.
 - `changed(doc)`: call after every edit or rename. It redraws the title and the dirty dot and tells the session to save.
 - `markSaved(doc)`, `setDriveId(doc, id)`, `on(fn)` (events: `open`, `close`, `activate`, `reorder`, `content`, `drive`),
-  `overflowVisible()`, `destroy()`.
+  `overflowVisible()`, `openMenu()`, `destroy()`.
 - `saveToDrive(doc = current)`: the Drive save (see below). Open from Files is the app's intake (`TlbxIntake.fromDrive`, shared/intake), whose reader calls `openDoc(doc, { driveId, origName })`.
 
 ## Steps to add it to an app (second pass)

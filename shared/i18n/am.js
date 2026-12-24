@@ -6,6 +6,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('am', {
+    'notfound.title': '404 · እዚህ ምንም የለም',
+    'notfound.text': 'ይህ ገጽ የለም (አሁን አይደለም)።',
+    'notfound.home': 'ወደ መነሻ ገጽ ሂድ',
+    'offline.title': 'ከመስመር ውጭ ነዎት',
+    'offline.text': 'ይህ ገጽ በዚህ መሣሪያ ላይ አልተቀመጠም። ቀደም ብለው የከፈቷቸው ገጾች ከመስመር ውጭም ይሠራሉ።',
+    'offline.drive': 'Files ክፈት',
     'nav.home': 'መነሻ',
     'nav.apps': 'መተግበሪያዎች',
     'nav.status': 'ሁኔታ',

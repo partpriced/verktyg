@@ -23,4 +23,7 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'press.io.building_offline': 'Creazione della copia offline…',
   'press.io.offline_done': 'Scaricato {name}: aprilo dal disco, funziona offline',
   'press.io.offline_failed': 'Impossibile creare la copia offline: {error}',
+  'press.io.replace_title': 'Scartare le modifiche non salvate?',
+  'press.io.replace_body': '{name} ha modifiche non salvate in un file o su Files. Aprire un altro documento lo sostituisce e annulla non può ripristinarlo.',
+  'press.io.replace_discard': 'Scarta e apri',
 });

@@ -61,5 +61,6 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'expenses.cmd.new': 'Uitgaven: nieuwe uitgave',
   'expenses.cmd.csv': 'Uitgaven: CSV downloaden',
   'expenses.cmd.void': 'Uitgave: ongeldig maken…',
+  'expenses.cmd.pay': 'Uitgave: markeren als betaald…',
   'expenses.cmd.copy': 'Uitgave: een kopie registreren',
 });

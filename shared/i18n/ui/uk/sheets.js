@@ -21,4 +21,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'ui.sheets.sort_col': 'Сортувати стовпець {col}',
   'ui.sheets.filter_col': 'Фільтрувати стовпець {col}',
   'ui.sheets.col_filtered': 'Стовпець {col} відфільтровано',
+  'ui.sheets.sorted_asc': 'Відсортовано за стовпцем {col} (від A до Z)',
+  'ui.sheets.sorted_desc': 'Відсортовано за стовпцем {col} (від Z до A)',
+  'ui.sheets.no_match': 'Немає рядків, що відповідають фільтрам.',
 });

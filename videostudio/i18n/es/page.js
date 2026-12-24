@@ -60,6 +60,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'videoedit.io.saved': '{name} guardado',
   'videoedit.io.saved_drive': '{name} guardado en Files',
   'videoedit.io.save_failed': 'No se pudo guardar: {error}',
+  'videoedit.io.autosave_failed': 'Este proyecto no se guarda en este navegador (el almacenamiento está lleno o bloqueado). Guárdalo como archivo de proyecto para conservarlo.',
+  'videoedit.io.other_tab': 'Video Editor está abierto en otra pestaña, que guarda su proyecto en este navegador. Lo que hagas aquí no se guarda: guárdalo como archivo de proyecto.',
   'videoedit.io.recording': 'Grabando en tiempo real · {at} / {of}',
   'videoedit.io.reel_failed': 'No se pudo abrir el carrete: {error}',
   'videoedit.io.reel_two': 'El carrete necesita al menos dos fotos; se pudieron leer {n}',

@@ -58,6 +58,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'hex.app.empty_file': '{name} boş',
   'hex.app.drive_title': 'Hex Editor’te aç',
   'hex.app.saved': '{name} Files’a kaydedildi',
+  'hex.app.save_failed': 'Files’a kaydedilemedi: {error}',
   'hex.app.downloaded': '{name} indirildi',
   'hex.app.select_first': 'Önce bazı baytları seçin',
   'hex.app.copy_max': 'Kopyalamak için en fazla 1 MB seçin',

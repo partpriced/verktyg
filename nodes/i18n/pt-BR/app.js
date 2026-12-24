@@ -49,6 +49,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'nodes.menu.add_note': 'Adicionar uma nota',
   'nodes.menu.delete_wire': 'Excluir fio',
   'nodes.menu.change_type': 'Mudar tipo',
+  'nodes.menu.connect_to': 'Conectar a saída a',
+  'nodes.menu.disconnect_in': 'Desconectar a entrada',
   'nodes.menu.disconnect': 'Desconectar todos os fios',
   'nodes.dlg.delete': 'Excluir {name}',
   'nodes.dlg.delete_this': 'Excluir este nó',

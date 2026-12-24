@@ -6,6 +6,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('ig', {
+    'notfound.title': '404 · naanị tlbx dị ebe a',
+    'notfound.text': 'Ihe ngosi a adịghị (ọzọ).',
+    'notfound.home': 'Gaa n’ụlọ',
+    'offline.title': 'Ịnweghị ịntanetị',
+    'offline.text': 'Ekwighị echekwa ihe ngosi a na ngwaọrụ a. Ihe ngosi ị mepere tupu ya ka na-arụ ọrụ na-enweghị ịntanetị.',
+    'offline.drive': 'Mepee Files',
     'nav.home': 'Ụlọ',
     'nav.apps': 'Ngwa',
     'nav.status': 'Ọnọdụ',

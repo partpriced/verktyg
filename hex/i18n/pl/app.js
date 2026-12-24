@@ -62,6 +62,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'hex.app.empty_file': '{name} jest pusty',
   'hex.app.drive_title': 'Otwórz w Hex Editor',
   'hex.app.saved': 'Zapisano {name} na Files',
+  'hex.app.save_failed': 'Nie udało się zapisać na Files: {error}',
   'hex.app.downloaded': 'Pobrano {name}',
   'hex.app.select_first': 'Najpierw zaznacz bajty',
   'hex.app.copy_max': 'Zaznacz do 1 MB, aby skopiować',

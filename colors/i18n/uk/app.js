@@ -70,4 +70,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'colors.io.saved': '{name} збережено в Files',
   'colors.io.ase_binary': 'Файл .ase є двійковим: завантажте його або збережіть у Files',
   'colors.io.copied': 'Палітру скопійовано як {name}',
+  'colors.io.opened': 'Відкрито палітру {name}',
+  'colors.io.capped': '{name} має {n} кольорів: палітра зберігає перші {max}',
+  'colors.app.pal_cleared': 'Палітру очищено',
+  'colors.app.pal_replaced': 'Тепер палітра — {name}',
 });

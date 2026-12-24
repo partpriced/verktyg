@@ -27,4 +27,5 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'press.app.paste_hint': 'Yapıştırmak için Ctrl/Cmd+V kullanın',
   'press.app.master_left': '{name} (sol)',
   'press.app.master_right': '{name} (sağ)',
+  'press.app.autosave_failed': 'Bu tarayıcı çalışmanızın otomatik bir kopyasını tutmaz. Sekmeyi kapatmadan önce bir dosyaya veya Files\'a kaydedin.',
 });

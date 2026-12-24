@@ -5,6 +5,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('de', {
+    'notfound.title': '404 · hier gibt es nur Tlbx',
+    'notfound.text': 'Diese Seite existiert nicht (mehr).',
+    'notfound.home': 'Zur Startseite',
+    'offline.title': 'Sie sind offline',
+    'offline.text': 'Diese Seite wurde auf diesem Gerät nicht gespeichert. Zuvor geöffnete Seiten funktionieren weiterhin offline.',
+    'offline.drive': 'Files öffnen',
     'nav.home': 'Start',
     'nav.apps': 'Apps',
     'nav.status': 'Status',

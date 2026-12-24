@@ -26,4 +26,5 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'press.app.paste_hint': 'Ctrl/Cmd+V で貼り付けます',
   'press.app.master_left': '{name}（左）',
   'press.app.master_right': '{name}（右）',
+  'press.app.autosave_failed': 'このブラウザーでは作業の自動コピーを保持できません。タブを閉じる前にファイルまたは Files に保存してください。',
 });

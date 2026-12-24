@@ -25,6 +25,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'recorder.app.to_drive': 'In Files speichern',
   'recorder.app.open_in': 'Öffnen in…',
   'recorder.app.discard': 'Verwerfen',
+  'recorder.app.discard_q': 'Die nicht gespeicherte Aufnahme verwerfen?',
+  'recorder.app.discard_body': 'Sie ist nur in diesem Tab. Lade sie herunter oder speichere sie vorher in Files, um sie zu behalten.',
   'recorder.app.open': 'Aufnahme öffnen…',
   'recorder.app.making': 'Datei wird erstellt…',
   'recorder.app.save_failed': 'Speichern nicht möglich: {why}',

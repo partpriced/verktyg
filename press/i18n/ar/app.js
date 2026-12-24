@@ -31,4 +31,5 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'press.app.paste_hint': 'استخدم Ctrl/Cmd+V للصق',
   'press.app.master_left': '{name} (يسار)',
   'press.app.master_right': '{name} (يمين)',
+  'press.app.autosave_failed': 'هذا المتصفح لن يحتفظ بنسخة تلقائية من عملك. احفظه في ملف أو في Files قبل إغلاق علامة التبويب.',
 });

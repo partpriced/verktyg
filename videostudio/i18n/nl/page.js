@@ -60,6 +60,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'videoedit.io.saved': '{name} opgeslagen',
   'videoedit.io.saved_drive': '{name} opgeslagen in Files',
   'videoedit.io.save_failed': 'Kon niet opslaan: {error}',
+  'videoedit.io.autosave_failed': 'Dit project wordt niet bewaard in deze browser (de opslag is vol of geblokkeerd). Sla het op als projectbestand om het te bewaren.',
+  'videoedit.io.other_tab': 'Video Editor staat open in een ander tabblad, dat zijn project in deze browser bewaart. Wat je hier maakt wordt niet bewaard: sla het op als projectbestand.',
   'videoedit.io.recording': 'Opnemen in real time · {at} / {of}',
   'videoedit.io.reel_failed': 'Kon de reel niet openen: {error}',
   'videoedit.io.reel_two': 'De reel heeft minstens twee foto’s nodig; {n} konden worden gelezen',

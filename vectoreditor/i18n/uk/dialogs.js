@@ -79,4 +79,5 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'vector.config.open_title': 'Відкрити документ',
   'vector.config.replace': 'Замінити відкритий документ на «{name}»?',
   'vector.config.kept': 'відкритий документ збережено',
+  'vector.dlg.replace_unsaved': 'Відкритий документ має незбережені зміни. Все одно замінити?',
 });

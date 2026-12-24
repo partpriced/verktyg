@@ -28,4 +28,5 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'press.app.paste_hint': 'Klistra in med Ctrl/Cmd+V',
   'press.app.master_left': '{name} (vänster)',
   'press.app.master_right': '{name} (höger)',
+  'press.app.autosave_failed': 'Webbläsaren sparar ingen automatisk kopia av ditt arbete. Spara det i en fil eller i Filer innan du stänger fliken.',
 });

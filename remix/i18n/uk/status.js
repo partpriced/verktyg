@@ -38,6 +38,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'remix.send.no_drive': 'Files тут недоступний',
   'remix.send.sending': 'Надсилання в Video Editor…',
   'remix.send.opened': 'Відкрито в Video Editor: кліпів {n}, маніфест {name}',
+  'remix.send.failed': 'Не вдалося надіслати в Video Editor: {msg}',
   'remix.export.first': 'Спершу натисніть «Ремікс», потім експортуйте',
   'remix.export.unsupported': 'Цей браузер тут не може записувати відео. Щоб експортувати, скористайтеся «Надіслати в Video Editor».',
   'remix.export.stop': 'Зупинити експорт',

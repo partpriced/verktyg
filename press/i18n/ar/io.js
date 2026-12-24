@@ -31,4 +31,7 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'press.io.building_offline': 'جارٍ إنشاء نسخة دون اتصال…',
   'press.io.offline_done': 'تم تنزيل {name} — افتحه من الجهاز، فهو يعمل دون اتصال',
   'press.io.offline_failed': 'تعذّر إنشاء النسخة دون اتصال: {error}',
+  'press.io.replace_title': 'هل تريد تجاهل التغييرات غير المحفوظة؟',
+  'press.io.replace_body': 'لدى {name} تغييرات غير محفوظة في ملف أو في Files. فتح مستند آخر يستبدله، ولا يمكن التراجع لاستعادته.',
+  'press.io.replace_discard': 'تجاهل وافتح',
 });

@@ -39,6 +39,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.core.step_move_layer': 'Flytta lager',
   'imageeditor.core.no_layer_below': 'Det finns inget lager under att sammanfoga med',
   'imageeditor.core.show_before_merge': 'Visa lagret innan du sammanfogar det',
+  'imageeditor.core.show_below_before_merge': 'Visa lagret under innan du sammanfogar med det',
+  'imageeditor.core.show_hidden_before_merge': 'Visa de dolda lagren innan du sammanfogar dem',
   'imageeditor.core.step_merge_down': 'Sammanfoga nedåt',
   'imageeditor.core.step_merge_visible': 'Sammanfoga synliga',
   'imageeditor.core.step_flatten': 'Gör till ett lager',

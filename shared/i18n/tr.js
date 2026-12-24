@@ -5,6 +5,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('tr', {
+    'notfound.title': '404 · burada sadece tlbx var',
+    'notfound.text': 'Bu sayfa mevcut değil (artık).',
+    'notfound.home': 'Ana sayfaya git',
+    'offline.title': 'Çevrimdışısınız',
+    'offline.text': 'Bu sayfa bu cihaza kaydedilmedi. Daha önce açtığınız sayfalar çevrimdışı çalışmaya devam eder.',
+    'offline.drive': 'Files’ı aç',
     'nav.home': 'Ana sayfa',
     'nav.apps': 'Uygulamalar',
     'nav.status': 'Durum',

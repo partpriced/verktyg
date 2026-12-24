@@ -77,6 +77,7 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
 
   'eml.err.already_open': 'ya está abierto',
   'eml.err.no_messages': 'no contiene mensajes',
+  'eml.app.reading': 'Leyendo el mensaje {n} de {total}…',
   'eml.err.unreadable': 'no se pudo leer',
   'eml.err.unknown': 'error desconocido',
   'eml.err.start': 'Email Viewer no pudo iniciarse: {error}',

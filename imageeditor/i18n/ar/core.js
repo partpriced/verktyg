@@ -43,6 +43,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'imageeditor.core.step_move_layer': "نقل الطبقة",
   'imageeditor.core.no_layer_below': "لا توجد طبقة أسفل لدمجها فيها",
   'imageeditor.core.show_before_merge': "أظهر الطبقة قبل دمجها",
+  "imageeditor.core.show_below_before_merge": "أظهر الطبقة أسفلها قبل دمجها فيها",
+  "imageeditor.core.show_hidden_before_merge": "أظهر الطبقات المخفية قبل دمجها",
   'imageeditor.core.step_merge_down': "دمج للأسفل",
   'imageeditor.core.step_merge_visible': "دمج المرئي",
   'imageeditor.core.step_flatten': "تسطيح الصورة",

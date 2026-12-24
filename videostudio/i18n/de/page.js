@@ -61,6 +61,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'videoedit.io.saved': '{name} gespeichert',
   'videoedit.io.saved_drive': '{name} in Files gespeichert',
   'videoedit.io.save_failed': 'Nicht gespeichert: {error}',
+  'videoedit.io.autosave_failed': 'Dieses Projekt wird in diesem Browser nicht gespeichert (der Speicher ist voll oder gesperrt). Speichere es als Projektdatei, um es zu behalten.',
+  'videoedit.io.other_tab': 'Video Editor ist in einem anderen Tab geöffnet, der sein Projekt in diesem Browser speichert. Was du hier machst, wird nicht gespeichert: Speichere es als Projektdatei.',
   'videoedit.io.recording': 'Aufnahme in Echtzeit · {at} / {of}',
   'videoedit.io.reel_failed': 'Die Rolle konnte nicht geöffnet werden: {error}',
   'videoedit.io.reel_two': 'Die Rolle braucht mindestens zwei Fotos; {n} konnten gelesen werden',

@@ -68,6 +68,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'videoedit.io.saved': 'Збережено {name}',
   'videoedit.io.saved_drive': 'Збережено {name} в Files',
   'videoedit.io.save_failed': 'Не вдалося зберегти: {error}',
+  'videoedit.io.autosave_failed': 'Цей проєкт не зберігається в цьому браузері (сховище заповнене або заблоковане). Збережіть його як файл проєкту, щоб не втратити.',
+  'videoedit.io.other_tab': 'Video Editor відкрито в іншій вкладці, яка зберігає свій проєкт у цьому браузері. Те, що ви робите тут, не зберігається: збережіть як файл проєкту.',
   'videoedit.io.recording': 'Запис у реальному часі · {at} / {of}',
   'videoedit.io.reel_failed': 'Не вдалося відкрити ролик: {error}',
   'videoedit.io.reel_two': 'Для ролика потрібно щонайменше два фото; вдалося прочитати: {n}',

@@ -57,6 +57,7 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'hex.app.empty_file': '{name} is leeg',
   'hex.app.drive_title': 'Openen in Hex Editor',
   'hex.app.saved': '{name} opgeslagen in Files',
+  'hex.app.save_failed': 'Opslaan in Files is mislukt: {error}',
   'hex.app.downloaded': '{name} gedownload',
   'hex.app.select_first': 'Selecteer eerst wat bytes',
   'hex.app.copy_max': 'Selecteer maximaal 1 MB om te kopiëren',

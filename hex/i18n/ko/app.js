@@ -55,6 +55,7 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'hex.app.empty_file': '{name}은(는) 비어 있습니다',
   'hex.app.drive_title': 'Hex Editor에서 열기',
   'hex.app.saved': '{name}을(를) Files에 저장했습니다',
+  'hex.app.save_failed': 'Files에 저장하지 못했습니다: {error}',
   'hex.app.downloaded': '{name} 다운로드함',
   'hex.app.select_first': '먼저 바이트를 선택하세요',
   'hex.app.copy_max': '복사하려면 최대 1MB까지 선택하세요',

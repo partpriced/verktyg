@@ -25,6 +25,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'recorder.app.to_drive': 'حفظ في Files',
   'recorder.app.open_in': 'فتح في…',
   'recorder.app.discard': 'تجاهل',
+  'recorder.app.discard_q': 'تجاهل التسجيل الذي لم تحفظه؟',
+  'recorder.app.discard_body': 'إنه موجود في هذا التبويب فقط. نزّله أو احفظه في Files أولًا للاحتفاظ به.',
   'recorder.app.open': 'فتح تسجيل…',
   'recorder.app.making': 'جارٍ إنشاء الملف…',
   'recorder.app.save_failed': 'تعذّر الحفظ: {why}',

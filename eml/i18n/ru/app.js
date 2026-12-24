@@ -81,6 +81,7 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
 
   'eml.err.already_open': 'уже открыт',
   'eml.err.no_messages': 'не содержит писем',
+  'eml.app.reading': 'Чтение письма {n} из {total}…',
   'eml.err.unreadable': 'не удалось прочитать',
   'eml.err.unknown': 'неизвестная ошибка',
   'eml.err.start': 'Email Viewer не удалось запустить: {error}',

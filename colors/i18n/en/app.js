@@ -71,4 +71,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'colors.io.saved': 'Saved {name} to Files',
   'colors.io.ase_binary': 'An .ase file is binary: download it or save it to Files',
   'colors.io.copied': 'Copied the palette as {name}',
+  'colors.io.opened': 'Opened the palette {name}',
+  'colors.io.capped': '{name} has {n} colours: the palette keeps the first {max}',
+  'colors.app.pal_cleared': 'Cleared the palette',
+  'colors.app.pal_replaced': 'The palette is now {name}',
 });

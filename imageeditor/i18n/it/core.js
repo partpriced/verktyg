@@ -39,6 +39,8 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'imageeditor.core.step_move_layer': 'Sposta livello',
   'imageeditor.core.no_layer_below': 'Non c’è un livello sotto con cui unire',
   'imageeditor.core.show_before_merge': 'Mostra il livello prima di unirlo',
+  'imageeditor.core.show_below_before_merge': 'Mostra il livello sottostante prima di unirci questo',
+  'imageeditor.core.show_hidden_before_merge': 'Mostra i livelli nascosti prima di unirli',
   'imageeditor.core.step_merge_down': 'Unisci con il livello sotto',
   'imageeditor.core.step_merge_visible': 'Unisci livelli visibili',
   'imageeditor.core.step_flatten': 'Appiattisci immagine',

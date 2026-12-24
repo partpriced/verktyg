@@ -45,6 +45,18 @@
       } finally { await TlbxHub.remove(id); }
     }, { timeout: 60000 });
 
+    it('an edit marks the scene unsaved for TlbxGuard, and Download clears it', async () => {
+      await openApp();
+      await waitFor(() => app().TlbxGuard);
+      expect(app().TlbxGuard.hasUnsaved()).toBe(false);
+      app().Tlbx3D.actions.add('cube');
+      expect(app().TlbxGuard.hasUnsaved()).toBe(true);
+      app().Tlbx3D.files.downloadScene();
+      expect(app().TlbxGuard.hasUnsaved()).toBe(false);
+      app().Tlbx3D.actions.undo();
+      expect(app().TlbxGuard.hasUnsaved()).toBe(true);
+    }, { timeout: 60000 });
+
     it('refuses a broken .s3d record without crashing', async () => {
       const id = await TlbxHub.put(new Blob(['{"format":"tlbx-3d","version":1,"nodes":"oops"}'], { type: 'application/x-tlbx-3d' }), { name: 'broken.s3d', from: 'test' });
       try {
@@ -68,6 +80,19 @@
       await waitFor(() => rowNamed('Cube'), { timeout: 5000 });
       expect(primary()).toBeTruthy();
       expect(meshNode().geom.kind).toBe('cube');
+    }, { timeout: 60000 }));
+
+    it('nudging a selected cube frees the old selection outlines (GPU geometries stay level)', skipIfNoGL(async () => {
+      await openApp();
+      cmd('3d.add.cube');
+      await waitFor(() => rowNamed('Cube'));
+      const A = app().Tlbx3D.actions, info = app().Tlbx3D.app.stage.renderer.info.memory;
+      const frame = () => new Promise((res) => app().requestAnimationFrame(() => app().requestAnimationFrame(res)));
+      A.nudge(0, 1);
+      await frame();
+      const before = info.geometries;
+      for (let i = 0; i < 30; i++) { A.nudge(0, i % 2 ? 1 : -1); await frame(); }
+      expect(info.geometries).toBe(before);
     }, { timeout: 60000 }));
 
     it('the Position X field moves the cube, and undo and redo follow', skipIfNoGL(async () => {

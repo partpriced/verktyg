@@ -56,6 +56,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'videoedit.io.saved': '已儲存 {name}',
   'videoedit.io.saved_drive': '已將 {name} 儲存到 Files',
   'videoedit.io.save_failed': '無法儲存：{error}',
+  'videoedit.io.autosave_failed': '此專案未保存在此瀏覽器中（儲存空間已滿或被封鎖）。請將其儲存為專案檔案以保留。',
+  'videoedit.io.other_tab': 'Video Editor 已在另一個分頁中開啟，該分頁將其專案保存在此瀏覽器中。此處所做的內容不會保留：請將其儲存為專案檔案。',
   'videoedit.io.recording': '即時錄製中 · {at} / {of}',
   'videoedit.io.reel_failed': '無法開啟影片捲：{error}',
   'videoedit.io.reel_two': '影片捲至少需要兩張照片；只能讀取 {n} 張',

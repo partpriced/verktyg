@@ -59,6 +59,7 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'code.toast.no_cmds': 'I comandi non sono caricati',
   'code.toast.start_failed': 'Code Editor non è riuscito ad avviarsi: {error}',
   'code.toast.in_trash': '“{name}” è nel Cestino',
+  'code.toast.in_trash_unsaved': '“{name}” è nel Cestino. Usa “Salva con nome” per conservare le modifiche',
   'code.toast.restored': 'Ripristinate le tue modifiche non salvate',
   'code.toast.save_failed': 'Impossibile salvare: {error}',
   'code.toast.saved': 'Salvato in Files',

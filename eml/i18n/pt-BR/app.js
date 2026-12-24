@@ -71,6 +71,7 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'eml.cmd.images': 'Mostrar imagens incorporadas',
   'eml.err.already_open': 'já está aberto',
   'eml.err.no_messages': 'não tem mensagens',
+  'eml.app.reading': 'Lendo a mensagem {n} de {total}…',
   'eml.err.unreadable': 'não pôde ser lido',
   'eml.err.unknown': 'erro desconhecido',
   'eml.err.start': 'O Email Viewer não pôde iniciar: {error}',

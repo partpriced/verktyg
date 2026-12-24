@@ -59,6 +59,7 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'code.toast.no_cmds': 'Opdrachten zijn niet geladen',
   'code.toast.start_failed': 'Code Editor kon niet starten: {error}',
   'code.toast.in_trash': '‘{name}’ staat in de prullenbak',
+  'code.toast.in_trash_unsaved': '‘{name}’ staat in de prullenbak. Gebruik Opslaan als om je wijzigingen te bewaren',
   'code.toast.restored': 'Je niet-opgeslagen wijzigingen zijn hersteld',
   'code.toast.save_failed': 'Kon niet opslaan: {error}',
   'code.toast.saved': 'Opgeslagen in Files',

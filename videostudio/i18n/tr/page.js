@@ -60,6 +60,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'videoedit.io.saved': '{name} kaydedildi',
   'videoedit.io.saved_drive': '{name}, Files’a kaydedildi',
   'videoedit.io.save_failed': 'Kaydedilemedi: {error}',
+  'videoedit.io.autosave_failed': 'Bu proje bu tarayıcıda tutulmuyor (depolama dolu ya da engellenmiş). Tutmak için proje dosyası olarak kaydedin.',
+  'videoedit.io.other_tab': 'Video Editor başka bir sekmede açık ve projesini bu tarayıcıda tutuyor. Burada yaptıklarınız tutulmaz: proje dosyası olarak kaydedin.',
   'videoedit.io.recording': 'Gerçek zamanlı kaydediliyor · {at} / {of}',
   'videoedit.io.reel_failed': 'Reel açılamadı: {error}',
   'videoedit.io.reel_two': 'Reel için en az iki fotoğraf gerekir; {n} tanesi okunabildi',

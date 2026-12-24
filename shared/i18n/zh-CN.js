@@ -6,6 +6,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('zh-CN', {
+    'notfound.title': '404 · 这里只有 tlbx',
+    'notfound.text': '此页面不存在（或已不存在）。',
+    'notfound.home': '前往首页',
+    'offline.title': '你当前处于离线状态',
+    'offline.text': '此页面未保存在此设备上。之前打开过的页面仍可离线使用。',
+    'offline.drive': '打开 Files',
     'nav.home': '首页',
     'nav.apps': '应用',
     'nav.status': '状态',

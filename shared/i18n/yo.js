@@ -6,6 +6,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('yo', {
+    'notfound.title': '404 · tlbx nìkan ló wà níbí',
+    'notfound.text': 'Ojú-ìwé yìí kò sí mọ́.',
+    'notfound.home': 'Lọ sí ojú-ìwé ilé',
+    'offline.title': 'O wa láìsí ìntánẹ́ẹ̀tì',
+    'offline.text': 'A kò fi ojú-ìwé yìí pamọ́ sórí ẹ̀rọ yìí. Àwọn ojú-ìwé tí o ṣí tẹ́lẹ̀ ṣì ń ṣiṣẹ́ láìsí ìntánẹ́ẹ̀tì.',
+    'offline.drive': 'Ṣí Files',
     'nav.home': 'Ilé',
     'nav.apps': 'Àwọn áàpù',
     'nav.status': 'Ipò',

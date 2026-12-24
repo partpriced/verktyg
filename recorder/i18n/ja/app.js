@@ -25,6 +25,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'recorder.app.to_drive': 'Files に保存',
   'recorder.app.open_in': '別のアプリで開く…',
   'recorder.app.discard': '破棄',
+  'recorder.app.discard_q': '保存していない録画を破棄しますか？',
+  'recorder.app.discard_body': 'このタブにしかありません。残すには先にダウンロードするか、Files に保存してください。',
   'recorder.app.open': '録画を開く…',
   'recorder.app.making': 'ファイルを作成中…',
   'recorder.app.save_failed': '保存できませんでした：{why}',

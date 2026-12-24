@@ -61,6 +61,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'videoedit.io.saved': '{name} salvo',
   'videoedit.io.saved_drive': '{name} salvo no Files',
   'videoedit.io.save_failed': 'Não foi possível salvar: {error}',
+  'videoedit.io.autosave_failed': 'Este projeto não está sendo guardado neste navegador (o armazenamento está cheio ou bloqueado). Salve-o como arquivo de projeto para mantê-lo.',
+  'videoedit.io.other_tab': 'O Video Editor está aberto em outra aba, que guarda o projeto dele neste navegador. O que você faz aqui não é guardado: salve como arquivo de projeto.',
   'videoedit.io.recording': 'Gravando em tempo real · {at} / {of}',
   'videoedit.io.reel_failed': 'Não foi possível abrir o reel: {error}',
   'videoedit.io.reel_two': 'O reel precisa de pelo menos duas fotos; {n} puderam ser lidas',

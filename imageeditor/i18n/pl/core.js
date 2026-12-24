@@ -41,6 +41,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'imageeditor.core.step_move_layer': 'Przenieś warstwę',
   'imageeditor.core.no_layer_below': 'Nie ma warstwy poniżej, z którą można scalić',
   'imageeditor.core.show_before_merge': 'Pokaż warstwę przed scaleniem',
+  'imageeditor.core.show_below_before_merge': 'Pokaż warstwę poniżej przed scaleniem z nią',
+  'imageeditor.core.show_hidden_before_merge': 'Pokaż ukryte warstwy przed ich scaleniem',
   'imageeditor.core.step_merge_down': 'Scal w dół',
   'imageeditor.core.step_merge_visible': 'Scal widoczne',
   'imageeditor.core.step_flatten': 'Spłaszcz obraz',

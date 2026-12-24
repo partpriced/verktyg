@@ -6,6 +6,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('xh', {
+    'notfound.title': '404 · i-tlbx kuphela apha',
+    'notfound.text': 'Eli phepha alikho (ngoku).',
+    'notfound.home': 'Iya kwiphepha lasekhaya',
+    'offline.title': 'Awukho kwi-intanethi',
+    'offline.text': 'Eli phepha aligcinwanga kolu xhobo. Amaphepha owavula ngaphambili asasebenza ngaphandle kwe-intanethi.',
+    'offline.drive': 'Vula i-Tlbx Drive',
     'nav.home': 'Ikhaya',
     'nav.apps': 'Ii-app',
     'nav.status': 'Imeko',

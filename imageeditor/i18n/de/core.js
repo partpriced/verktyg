@@ -39,6 +39,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'imageeditor.core.step_move_layer': 'Ebene verschieben',
   'imageeditor.core.no_layer_below': 'Es gibt keine Ebene darunter, mit der sich zusammenführen ließe',
   'imageeditor.core.show_before_merge': 'Die Ebene vor dem Zusammenführen anzeigen',
+  'imageeditor.core.show_below_before_merge': 'Die Ebene darunter vor dem Zusammenführen anzeigen',
+  'imageeditor.core.show_hidden_before_merge': 'Die ausgeblendeten Ebenen vor dem Zusammenführen anzeigen',
   'imageeditor.core.step_merge_down': 'Nach unten zusammenführen',
   'imageeditor.core.step_merge_visible': 'Sichtbare zusammenführen',
   'imageeditor.core.step_flatten': 'Reduzieren',

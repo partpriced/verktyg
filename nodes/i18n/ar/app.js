@@ -56,6 +56,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'nodes.menu.add_note': 'إضافة ملاحظة',
   'nodes.menu.delete_wire': 'حذف السلك',
   'nodes.menu.change_type': 'تغيير النوع',
+  'nodes.menu.connect_to': 'توصيل الخرج بـ',
+  'nodes.menu.disconnect_in': 'فصل الدخل',
   'nodes.menu.disconnect': 'فصل كل الأسلاك',
   'nodes.dlg.delete': 'حذف {name}',
   'nodes.dlg.delete_this': 'حذف هذه العقدة',

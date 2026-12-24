@@ -60,6 +60,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'code.toast.no_cmds': 'Komutlar yüklenmedi',
   'code.toast.start_failed': 'Code Editor başlatılamadı: {error}',
   'code.toast.in_trash': '“{name}” Çöp Kutusu’nda',
+  'code.toast.in_trash_unsaved': '“{name}” Çöp Kutusu’nda. Değişikliklerinizi korumak için “Farklı kaydet” seçeneğini kullanın',
   'code.toast.restored': 'Kaydedilmemiş değişiklikleriniz geri yüklendi',
   'code.toast.save_failed': 'Kaydedilemedi: {error}',
   'code.toast.saved': 'Files’a kaydedildi',

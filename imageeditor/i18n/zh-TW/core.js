@@ -38,6 +38,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'imageeditor.core.step_move_layer': '移動圖層',
   'imageeditor.core.no_layer_below': '下方沒有可合併的圖層',
   'imageeditor.core.show_before_merge': '合併前請先顯示該圖層',
+  'imageeditor.core.show_below_before_merge': '合併前請先顯示下方圖層',
+  'imageeditor.core.show_hidden_before_merge': '合併前請先顯示隱藏的圖層',
   'imageeditor.core.step_merge_down': '向下合併',
   'imageeditor.core.step_merge_visible': '合併可見圖層',
   'imageeditor.core.step_flatten': '合併影像',

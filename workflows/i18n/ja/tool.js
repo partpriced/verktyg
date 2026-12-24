@@ -20,6 +20,7 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'workflows.lib.delete_q': '「{name}」を削除しますか？',
   'workflows.lib.gone': 'そのワークフローはもうありません。',
   'workflows.lib.import_file': '.tlbxflow ファイルをインポート…',
+  'workflows.lib.link_picture': 'リンクの画像は除外されました。ワークフローの画像はこの端末から取り込まれます。',
   'workflows.lib.no_step': 'このページにはステップ {id} がありません。',
   'workflows.lib.none': 'まだ保存されたものはありません。「保存」を押すと、このブラウザーにワークフローが保存されます。',
   'workflows.lib.not_imported': 'インポートされませんでした',

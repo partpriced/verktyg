@@ -71,6 +71,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'eml.cmd.images': "Gömülü resimleri göster",
   'eml.err.already_open': "zaten açık",
   'eml.err.no_messages': "hiç ileti içermiyor",
+  'eml.app.reading': '{n}. ileti okunuyor ({total} içinden)…',
   'eml.err.unreadable': "okunamadı",
   'eml.err.unknown': "bilinmeyen hata",
   'eml.err.start': "Email Viewer başlatılamadı: {error}",

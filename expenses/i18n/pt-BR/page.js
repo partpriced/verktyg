@@ -61,5 +61,6 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'expenses.cmd.new': 'Despesas: nova despesa',
   'expenses.cmd.csv': 'Despesas: baixar CSV',
   'expenses.cmd.void': 'Despesa: anular…',
+  'expenses.cmd.pay': 'Despesa: marcar como paga…',
   'expenses.cmd.copy': 'Despesa: lançar uma cópia',
 });

@@ -30,6 +30,7 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'remix.send.no_drive': '此处无法使用 Files',
   'remix.send.sending': '正在发送到 Video Editor…',
   'remix.send.opened': '已在 Video Editor 中打开：{n} 个素材，清单 {name}',
+  'remix.send.failed': '无法发送到 Video Editor：{msg}',
   'remix.export.first': '请先按“混剪”，然后再导出',
   'remix.export.unsupported': '此浏览器无法在此处录制视频。请使用“发送到 Video Editor”进行导出。',
   'remix.export.stop': '停止导出',

@@ -35,6 +35,7 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'projects.ed.waits': 'Wacht op (afronden voordat dit begint)',
   'projects.ed.waiting': 'Wacht hierop: {names}.',
   'projects.ed.task': 'Taak',
+  'projects.ed.unsaved': 'Deze taak heeft niet-opgeslagen wijzigingen. Toch verlaten?',
   'projects.pr.blue': 'Blauw',
   'projects.pr.green': 'Groen',
   'projects.pr.amber': 'Amber',

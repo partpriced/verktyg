@@ -33,6 +33,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'remix.send.no_drive': 'Files burada kullanılamıyor',
   'remix.send.sending': 'Video Editor’a gönderiliyor…',
   'remix.send.opened': 'Video Editor’ta açıldı: {n} klip, manifest {name}',
+  'remix.send.failed': 'Video Editor’a gönderilemedi: {msg}',
   'remix.export.first': 'Önce Remix düğmesine basın, sonra dışa aktarın',
   'remix.export.unsupported': 'Bu tarayıcı burada video kaydedemez. Dışa aktarmak için Video Editor’a gönder’i kullanın.',
   'remix.export.stop': 'Dışa aktarmayı durdur',

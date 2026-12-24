@@ -56,6 +56,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'videoedit.io.saved': '{name} を保存しました',
   'videoedit.io.saved_drive': '{name} を Files に保存しました',
   'videoedit.io.save_failed': '保存できませんでした：{error}',
+  'videoedit.io.autosave_failed': 'このプロジェクトはこのブラウザには保存されていません（ストレージがいっぱい、またはブロックされています）。残すにはプロジェクトファイルとして保存してください。',
+  'videoedit.io.other_tab': 'Video Editor は別のタブで開かれており、そちらがこのブラウザにプロジェクトを保存しています。ここでの作業は保存されません。プロジェクトファイルとして保存してください。',
   'videoedit.io.recording': 'リアルタイムで記録中 · {at} / {of}',
   'videoedit.io.reel_failed': 'リールを開けませんでした：{error}',
   'videoedit.io.reel_two': 'リールには写真が 2 枚以上必要です。読み取れたのは {n} 枚です',

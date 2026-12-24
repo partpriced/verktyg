@@ -60,6 +60,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'videoedit.io.saved': '{name} enregistré',
   'videoedit.io.saved_drive': '{name} enregistré dans Files',
   'videoedit.io.save_failed': 'Enregistrement impossible : {error}',
+  'videoedit.io.autosave_failed': 'Ce projet n’est pas conservé dans ce navigateur (le stockage est plein ou bloqué). Enregistrez-le comme fichier de projet pour le garder.',
+  'videoedit.io.other_tab': 'Video Editor est ouvert dans un autre onglet, qui conserve son projet dans ce navigateur. Ce que vous faites ici n’est pas conservé : enregistrez-le comme fichier de projet.',
   'videoedit.io.recording': 'Enregistrement en temps réel · {at} / {of}',
   'videoedit.io.reel_failed': 'Impossible d’ouvrir la bobine : {error}',
   'videoedit.io.reel_two': 'La bobine a besoin d’au moins deux photos ; {n} ont pu être lues',

@@ -16,6 +16,8 @@
     NS.settings.setSource(ref ? ref.src : null, ref ? ref.name : '');
     NS.layout.paint(api);   // the panel's buttons (app/layout.js)
     $('rs-stat').textContent = NS.list.summary(items);
+    // leaving asks first (TlbxGuard) while a run goes or a result is not yet saved to Files
+    if (window.TlbxGuard && TlbxGuard.setUnsaved) TlbxGuard.setUnsaved('resize', NS.queue.busy() || items.some((i) => i.status === 'done' && !i.drive));
   }
 
   /** File ▸ Open (and Ctrl+O) and Open from Files: sources of the one intake (shared/intake), like a drop. */

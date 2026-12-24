@@ -32,6 +32,7 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'remix.send.no_drive': 'O Files não está disponível aqui',
   'remix.send.sending': 'Enviando para o Video Editor…',
   'remix.send.opened': 'Aberto no Video Editor: {n} clipes, manifesto {name}',
+  'remix.send.failed': 'Não foi possível enviar para o Video Editor: {msg}',
   'remix.export.first': 'Clique em Remixar primeiro, depois exporte',
   'remix.export.unsupported': 'Este navegador não consegue gravar vídeo aqui. Use Enviar para o Video Editor para exportar.',
   'remix.export.stop': 'Parar exportação',

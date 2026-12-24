@@ -38,6 +38,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'imageeditor.core.step_move_layer': '移动图层',
   'imageeditor.core.no_layer_below': '下方没有可合并到的图层',
   'imageeditor.core.show_before_merge': '合并前请先显示该图层',
+  'imageeditor.core.show_below_before_merge': '合并前请先显示下方图层',
+  'imageeditor.core.show_hidden_before_merge': '合并前请先显示隐藏的图层',
   'imageeditor.core.step_merge_down': '向下合并',
   'imageeditor.core.step_merge_visible': '合并可见图层',
   'imageeditor.core.step_flatten': '拼合图像',

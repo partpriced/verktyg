@@ -62,6 +62,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'hex.app.empty_file': '{name} порожній',
   'hex.app.drive_title': 'Відкрити в Hex Editor',
   'hex.app.saved': '{name} збережено в Files',
+  'hex.app.save_failed': 'Не вдалося зберегти в Files: {error}',
   'hex.app.downloaded': '{name} завантажено',
   'hex.app.select_first': 'Спершу виділіть байти',
   'hex.app.copy_max': 'Щоб скопіювати, виділіть до 1 МБ',

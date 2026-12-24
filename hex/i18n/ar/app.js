@@ -66,6 +66,7 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'hex.app.empty_file': '{name} فارغ',
   'hex.app.drive_title': 'فتح في Hex Editor',
   'hex.app.saved': 'تم حفظ {name} في Files',
+  'hex.app.save_failed': 'تعذّر الحفظ في Files: {error}',
   'hex.app.downloaded': 'تم تنزيل {name}',
   'hex.app.select_first': 'حدِّد بعض البايتات أولًا',
   'hex.app.copy_max': 'حدِّد حتى 1 MB للنسخ',

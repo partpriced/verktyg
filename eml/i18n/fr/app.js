@@ -71,6 +71,7 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'eml.cmd.images': 'Afficher les images intégrées',
   'eml.err.already_open': 'est déjà ouvert',
   'eml.err.no_messages': 'ne contient aucun message',
+  'eml.app.reading': 'Lecture du message {n} sur {total}…',
   'eml.err.unreadable': 'n’a pas pu être lu',
   'eml.err.unknown': 'erreur inconnue',
   'eml.err.start': 'Email Viewer n’a pas pu démarrer : {error}',

@@ -1,5 +1,7 @@
 /* Video Editor tests: UI smoke on desktop and phone (390×844), shortcuts through the command layer,
-   menus, inspector edits, the sample project, and Hub launch with ?drive=. */
+   menus, inspector edits, the sample project, Hub launch with ?drive=, and the question before leaving the page while
+   an edit is kept nowhere (autosave off or failing).
+   Covers: videostudio/js/io/session.js, videostudio/js/io/project.js, videostudio/js/ui/menus.js */
 (function () {
   'use strict';
   const { describe, it, expect, waitFor } = TlbxTest;
@@ -127,6 +129,31 @@
       expect(w.SE.cmd.list.length).toBeGreaterThan(60);
       expect(typeof w.Mp4Muxer.Muxer).toBe('function');
     }, { timeout: 40000 });
+    it('asks before the page is left while an edit is kept nowhere: autosave off or failing, until a project is saved', async () => {
+      await ST.reset();
+      const win = ST.win, SE = ST.SE, U = SE.util;
+      await waitFor(() => win.TlbxGuard);
+      expect(win.TlbxGuard.hasUnsaved()).toBe(false);
+      SE.session.setEnabled(false);
+      const dl = win.TlbxUI.download, set = U.idb.set;
+      try {
+        SE.change('m', (p) => ST.matte(p, 0, 0, 2, '#00ff00'));
+        await new Promise((r) => setTimeout(r, 900));                 // past the autosave debounce: nothing stored
+        expect(win.TlbxGuard.hasUnsaved()).toBe(true);
+        win.TlbxUI.download = () => {};
+        await SE.act.downloadProject();                               // a project file keeps it
+        expect(win.TlbxGuard.hasUnsaved()).toBe(false);
+        SE.session.setEnabled(true);
+        U.idb.set = async () => { throw new Error('QuotaExceededError'); };
+        SE.change('m', (p) => ST.matte(p, 1, 0, 2, '#0000ff'));
+        await SE.session.save();
+        expect(win.TlbxGuard.hasUnsaved()).toBe(true);
+        expect(win.document.querySelector('.sui-toast').textContent).toContain('not being kept in this browser');
+        U.idb.set = set;
+        await SE.session.save();
+        expect(win.TlbxGuard.hasUnsaved()).toBe(false);
+      } finally { win.TlbxUI.download = dl; U.idb.set = set; SE.session.setEnabled(true); }
+    });
     it('reports no script errors', () => { expect(ST.errors).toEqual([]); });
   });
 })();

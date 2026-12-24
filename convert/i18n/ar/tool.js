@@ -54,6 +54,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'convert.row.with': 'مع {name}',
   'convert.tool.choose_format': 'اختر الصيغة المراد إنشاؤها',
   'convert.tool.clear': 'مسح',
+  'convert.tool.clear_q': 'هل تريد مسح الملفات ونتائجها؟',
+  'convert.tool.clear_body': 'تُحذف أيضًا الملفات المحوّلة التي لم تُنزَّل، ويتوقف أي تحويل جارٍ.',
   'convert.tool.convert': 'تحويل',
   'convert.tool.converted': 'تم التحويل',
   'convert.tool.converted_files': 'الملفات المحوّلة',

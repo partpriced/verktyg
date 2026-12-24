@@ -20,6 +20,7 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'workflows.lib.delete_q': '‘{name}’ verwijderen?',
   'workflows.lib.gone': 'Die werkstroom staat hier niet meer.',
   'workflows.lib.import_file': 'Een .tlbxflow-bestand importeren…',
+  'workflows.lib.link_picture': 'Een afbeelding uit een link is weggelaten: afbeeldingen in een workflow komen van dit apparaat.',
   'workflows.lib.no_step': 'Deze pagina heeft geen stap {id}.',
   'workflows.lib.none': 'Nog niets opgeslagen. Opslaan bewaart de werkstroom in deze browser.',
   'workflows.lib.not_imported': 'is niet geïmporteerd',

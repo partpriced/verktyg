@@ -32,6 +32,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'remix.send.no_drive': 'Files is not available here',
   'remix.send.sending': 'Sending to Video Editor…',
   'remix.send.opened': 'Opened in Video Editor: {n} clips, manifest {name}',
+  'remix.send.failed': 'Could not send to Video Editor: {msg}',
   'remix.export.first': 'Press Remix first, then export',
   'remix.export.unsupported': 'This browser cannot record video here. Use Send to Video Editor to export.',
   'remix.export.stop': 'Stop export',

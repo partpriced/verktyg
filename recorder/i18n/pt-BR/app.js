@@ -25,6 +25,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'recorder.app.to_drive': 'Salvar no Files',
   'recorder.app.open_in': 'Abrir em…',
   'recorder.app.discard': 'Descartar',
+  'recorder.app.discard_q': 'Descartar a gravação que você não salvou?',
+  'recorder.app.discard_body': 'Ela está só nesta aba. Baixe-a ou salve-a no Files antes para mantê-la.',
   'recorder.app.open': 'Abrir gravação…',
   'recorder.app.making': 'Criando o arquivo…',
   'recorder.app.save_failed': 'Não foi possível salvar: {why}',

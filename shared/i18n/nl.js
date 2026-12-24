@@ -5,6 +5,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('nl', {
+    'notfound.title': '404 · hier is alleen tlbx',
+    'notfound.text': 'Deze pagina bestaat niet (meer).',
+    'notfound.home': 'Naar de startpagina',
+    'offline.title': 'Je bent offline',
+    'offline.text': 'Deze pagina is niet op dit apparaat opgeslagen. Pagina’s die je eerder opende werken nog offline.',
+    'offline.drive': 'Files openen',
     'nav.home': 'Start',
     'nav.apps': 'Apps',
     'nav.status': 'Status',

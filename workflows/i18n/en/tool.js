@@ -20,6 +20,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'workflows.lib.delete_q': 'Delete “{name}”?',
   'workflows.lib.gone': 'That workflow is not here any more.',
   'workflows.lib.import_file': 'Import a .tlbxflow file…',
+  'workflows.lib.link_picture': 'A picture from a link was left out: pictures in a workflow come from this device.',
   'workflows.lib.no_step': 'This page has no step {id}.',
   'workflows.lib.none': 'Nothing saved yet. Save keeps the workflow in this browser.',
   'workflows.lib.not_imported': 'was not imported',

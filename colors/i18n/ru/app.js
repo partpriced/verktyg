@@ -71,4 +71,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'colors.io.saved': 'Сохранено в Files: {name}',
   'colors.io.ase_binary': 'Файл .ase двоичный: скачайте его или сохраните в Files',
   'colors.io.copied': 'Палитра скопирована как {name}',
+  'colors.io.opened': 'Открыта палитра {name}',
+  'colors.io.capped': 'В {name} {n} цветов: в палитре останутся первые {max}',
+  'colors.app.pal_cleared': 'Палитра очищена',
+  'colors.app.pal_replaced': 'Теперь палитра — {name}',
 });

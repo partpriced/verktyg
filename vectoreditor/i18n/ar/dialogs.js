@@ -77,4 +77,5 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'vector.config.open_title': "فتح مستند",
   'vector.config.replace': "هل تستبدل المستند المفتوح بـ «{name}»؟",
   'vector.config.kept': "تم الاحتفاظ بالمستند المفتوح",
+  'vector.dlg.replace_unsaved': 'يحتوي المستند المفتوح على تغييرات غير محفوظة. هل تريد استبداله على أي حال؟',
 });

@@ -54,6 +54,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'nodes.menu.add_note': 'Додати нотатку',
   'nodes.menu.delete_wire': 'Видалити провід',
   'nodes.menu.change_type': 'Змінити тип',
+  'nodes.menu.connect_to': 'З’єднати вихід з',
+  'nodes.menu.disconnect_in': 'Від’єднати вхід',
   'nodes.menu.disconnect': 'Від’єднати всі проводи',
 
   'nodes.dlg.delete': 'Видалити {name}',

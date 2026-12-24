@@ -39,6 +39,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'imageeditor.core.step_move_layer': "Katmanı taşı",
   'imageeditor.core.no_layer_below': "Birleştirilecek altta katman yok",
   'imageeditor.core.show_before_merge': "Birleştirmeden önce katmanı gösterin",
+  "imageeditor.core.show_below_before_merge": "Altındaki katmanı birleştirmeden önce gösterin",
+  "imageeditor.core.show_hidden_before_merge": "Birleştirmeden önce gizli katmanları gösterin",
   'imageeditor.core.step_merge_down': "Aşağı birleştir",
   'imageeditor.core.step_merge_visible': "Görünenleri birleştir",
   'imageeditor.core.step_flatten': "Resmi düzleştir",

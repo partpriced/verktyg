@@ -70,4 +70,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'colors.io.saved': '{name} guardado en Files',
   'colors.io.ase_binary': 'Un archivo .ase es binario: descárgalo o guárdalo en Files',
   'colors.io.copied': 'Paleta copiada como {name}',
+  'colors.io.opened': 'Se abrió la paleta {name}',
+  'colors.io.capped': '{name} tiene {n} colores: la paleta conserva los primeros {max}',
+  'colors.app.pal_cleared': 'Se vació la paleta',
+  'colors.app.pal_replaced': 'La paleta es ahora {name}',
 });

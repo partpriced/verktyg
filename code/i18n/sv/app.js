@@ -61,6 +61,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'code.toast.no_cmds': 'Kommandona är inte inlästa',
   'code.toast.start_failed': 'Code Editor kunde inte starta: {error}',
   'code.toast.in_trash': '”{name}” ligger i papperskorgen',
+  'code.toast.in_trash_unsaved': '”{name}” ligger i papperskorgen. Använd Spara som för att behålla dina ändringar',
   'code.toast.restored': 'Återställde dina osparade ändringar',
   'code.toast.save_failed': 'Kunde inte spara: {error}',
   'code.toast.saved': 'Sparade i Filer',

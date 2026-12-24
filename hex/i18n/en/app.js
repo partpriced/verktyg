@@ -59,6 +59,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'hex.app.empty_file': '{name} is empty',
   'hex.app.drive_title': 'Open in Hex Editor',
   'hex.app.saved': 'Saved {name} to Files',
+  'hex.app.save_failed': 'Could not save to Files: {error}',
   'hex.app.downloaded': 'Downloaded {name}',
   'hex.app.select_first': 'Select some bytes first',
   'hex.app.copy_max': 'Select up to 1 MB to copy',

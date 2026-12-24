@@ -41,6 +41,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'imageeditor.core.step_move_layer': 'Переместить слой',
   'imageeditor.core.no_layer_below': 'Нет нижнего слоя, с которым можно объединить',
   'imageeditor.core.show_before_merge': 'Сделайте слой видимым перед объединением',
+  'imageeditor.core.show_below_before_merge': 'Сделайте нижний слой видимым перед объединением',
+  'imageeditor.core.show_hidden_before_merge': 'Сделайте скрытые слои видимыми перед объединением',
   'imageeditor.core.step_merge_down': 'Объединить с нижним',
   'imageeditor.core.step_merge_visible': 'Объединить видимые',
   'imageeditor.core.step_flatten': 'Выполнить сведение',

@@ -39,6 +39,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'imageeditor.core.step_move_layer': 'Mover capa',
   'imageeditor.core.no_layer_below': 'No hay una capa debajo en la que combinar',
   'imageeditor.core.show_before_merge': 'Muestra la capa antes de combinarla',
+  'imageeditor.core.show_below_before_merge': 'Muestra la capa de debajo antes de combinarla con ella',
+  'imageeditor.core.show_hidden_before_merge': 'Muestra las capas ocultas antes de combinarlas',
   'imageeditor.core.step_merge_down': 'Combinar con la inferior',
   'imageeditor.core.step_merge_visible': 'Combinar visibles',
   'imageeditor.core.step_flatten': 'Aplanar imagen',

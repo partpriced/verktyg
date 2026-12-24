@@ -28,4 +28,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'press.io.building_offline': 'Budowanie kopii offline…',
   'press.io.offline_done': 'Pobrano {name} — otwórz z dysku, działa offline',
   'press.io.offline_failed': 'Nie udało się zbudować kopii offline: {error}',
+  'press.io.replace_title': 'Odrzucić niezapisane zmiany?',
+  'press.io.replace_body': '{name} ma zmiany, które nie są zapisane w pliku ani na Files. Otwarcie innego dokumentu go zastąpi, a cofnięcia nie da się go przywrócić.',
+  'press.io.replace_discard': 'Odrzuć i otwórz',
 });

@@ -57,6 +57,7 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'hex.app.empty_file': '{name} est vide',
   'hex.app.drive_title': 'Ouvrir dans Hex Editor',
   'hex.app.saved': '{name} enregistré dans Files',
+  'hex.app.save_failed': 'Impossible d’enregistrer dans Files : {error}',
   'hex.app.downloaded': '{name} téléchargé',
   'hex.app.select_first': 'Sélectionnez d’abord des octets',
   'hex.app.copy_max': 'Sélectionnez 1 Mo au maximum pour copier',

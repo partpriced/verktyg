@@ -71,4 +71,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'colors.io.saved': '{name} を Files に保存しました',
   'colors.io.ase_binary': '.ase ファイルはバイナリ形式です。ダウンロードするか、Files に保存してください',
   'colors.io.copied': 'パレットを {name} としてコピーしました',
+  'colors.io.opened': 'パレット {name} を開きました',
+  'colors.io.capped': '{name} には {n} 色あります。パレットには最初の {max} 色を残します',
+  'colors.app.pal_cleared': 'パレットをクリアしました',
+  'colors.app.pal_replaced': 'パレットを {name} に置き換えました',
 });

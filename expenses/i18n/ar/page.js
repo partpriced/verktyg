@@ -61,5 +61,6 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'expenses.cmd.new': 'المصروفات: مصروف جديد',
   'expenses.cmd.csv': 'المصروفات: تنزيل CSV',
   'expenses.cmd.void': 'المصروف: إلغاء…',
+  'expenses.cmd.pay': 'المصروف: تمييزه كمدفوع…',
   'expenses.cmd.copy': 'المصروف: تسجيل نسخة',
 });

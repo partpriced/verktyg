@@ -34,6 +34,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'settings.updates.release': 'Цей браузер має випуск {version}.',
   'settings.updates.no_copy': 'Автономної копії ще немає: сторінки завантажуються з мережі.',
   'settings.updates.loading': 'Завантажуємо останню версію…',
+  'settings.updates.offline': 'Ви офлайн: нічого не змінено. Спробуйте ще раз, коли з’єднаєтеся.',
 
   'settings.folder.needs_chromium': 'Для роботи з теками потрібні Chrome або Edge. ITpris Verktyg зберігає ваші файли в цьому браузері, і нічого не записується на ваш комп’ютер.',
   'settings.folder.none': 'Теку не підключено.',

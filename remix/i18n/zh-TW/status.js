@@ -31,6 +31,7 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'remix.send.no_drive': '此處無法使用 Files',
   'remix.send.sending': '正在傳送到 Video Editor…',
   'remix.send.opened': '已在 Video Editor 中開啟：{n} 個片段，清單 {name}',
+  'remix.send.failed': '無法傳送到 Video Editor：{msg}',
   'remix.export.first': '請先按「重新混剪」，再匯出',
   'remix.export.unsupported': '此瀏覽器無法在此錄製影片。請使用「傳送到 Video Editor」來匯出。',
   'remix.export.stop': '停止匯出',

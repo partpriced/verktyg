@@ -34,6 +34,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'settings.updates.release': 'Bu tarayıcıda {version} sürümü var.',
   'settings.updates.no_copy': 'Henüz çevrimdışı kopya yok: sayfalar ağdan yüklenir.',
   'settings.updates.loading': 'En son sürüm yükleniyor…',
+  'settings.updates.offline': 'Çevrimdışısınız: hiçbir şey değişmedi. Bağlandığınızda tekrar deneyin.',
 
   'settings.folder.needs_chromium': 'Klasörler için Chrome ya da Edge gerekir. ITpris Verktyg dosyalarınızı bu tarayıcıda tutar; bilgisayarınıza hiçbir şey yazılmaz.',
   'settings.folder.none': 'Hiçbir klasör bağlı değil.',

@@ -20,6 +20,7 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'workflows.lib.delete_q': 'Удалить «{name}»?',
   'workflows.lib.gone': 'Этого сценария здесь больше нет.',
   'workflows.lib.import_file': 'Импортировать файл .tlbxflow…',
+  'workflows.lib.link_picture': 'Изображение из ссылки не добавлено: изображения в процессе берутся с этого устройства.',
   'workflows.lib.no_step': 'На этой странице нет шага {id}.',
   'workflows.lib.none': 'Пока ничего не сохранено. «Сохранить» хранит сценарий в этом браузере.',
   'workflows.lib.not_imported': 'не импортирован',

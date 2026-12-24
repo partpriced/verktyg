@@ -29,6 +29,7 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'settings.updates.release': 'В этом браузере версия {version}.',
   'settings.updates.no_copy': 'Автономной копии пока нет: страницы загружаются из сети.',
   'settings.updates.loading': 'Загрузка последней версии…',
+  'settings.updates.offline': 'Вы офлайн: ничего не изменено. Повторите попытку, когда подключитесь.',
   'settings.folder.needs_chromium': 'Для папок нужны Chrome или Edge. ITpris Verktyg хранит ваши файлы в этом браузере, и ничего не записывается на компьютер.',
   'settings.folder.none': 'Папка не подключена.',
   'settings.folder.connect': 'Подключить папку…',

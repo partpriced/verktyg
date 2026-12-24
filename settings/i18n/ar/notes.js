@@ -34,6 +34,7 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'settings.updates.release': 'يملك هذا المتصفح الإصدار {version}.',
   'settings.updates.no_copy': 'لا توجد نسخة غير متصلة بعد: تُحمَّل الصفحات من الشبكة.',
   'settings.updates.loading': 'جارٍ تحميل أحدث إصدار…',
+  'settings.updates.offline': 'أنت غير متصل: لم يتغير شيء. حاول مرة أخرى عند الاتصال.',
 
   'settings.folder.needs_chromium': 'تحتاج المجلدات إلى Chrome أو Edge. يحتفظ ITpris Verktyg بملفاتك في هذا المتصفح، ولا يُكتب شيء على حاسوبك.',
   'settings.folder.none': 'لا يوجد مجلد متصل.',

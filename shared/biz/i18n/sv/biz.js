@@ -19,6 +19,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'biz.err.immutable': 'Posten kan inte ändras',
   'biz.err.posting_required': 'Detta går bara att ändra via sina egna regler',
   'biz.err.deleted': 'Posten har tagits bort',
+  'biz.li.deleted_party': '{name} (borttagen)',
+  'biz.li.no_supplier': '(ingen leverantör)',
   'biz.err.in_use': 'Används fortfarande',
   'biz.err.insufficient_stock': 'Inte tillräckligt i lager',
   'biz.err.overpayment': 'Mer än vad som ska betalas',

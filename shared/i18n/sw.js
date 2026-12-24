@@ -6,6 +6,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('sw', {
+    'notfound.title': '404 · ni tlbx tu hapa',
+    'notfound.text': 'Ukurasa huu haupo (tena).',
+    'notfound.home': 'Nenda kwenye ukurasa wa mwanzo',
+    'offline.title': 'Uko nje ya mtandao',
+    'offline.text': 'Ukurasa huu haukuhifadhiwa kwenye kifaa hiki. Kurasa ulizofungua awali bado hufanya kazi nje ya mtandao.',
+    'offline.drive': 'Fungua Files',
     'nav.home': 'Mwanzo',
     'nav.apps': 'Programu',
     'nav.status': 'Hali',

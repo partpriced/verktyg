@@ -39,6 +39,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'imageeditor.core.step_move_layer': 'Move Layer',
   'imageeditor.core.no_layer_below': 'There is no layer below to merge into',
   'imageeditor.core.show_before_merge': 'Show the layer before merging it',
+  'imageeditor.core.show_below_before_merge': 'Show the layer below before merging into it',
+  'imageeditor.core.show_hidden_before_merge': 'Show the hidden layers before merging them',
   'imageeditor.core.step_merge_down': 'Merge Down',
   'imageeditor.core.step_merge_visible': 'Merge Visible',
   'imageeditor.core.step_flatten': 'Flatten Image',

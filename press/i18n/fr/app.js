@@ -27,4 +27,5 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'press.app.paste_hint': 'Utilisez Ctrl/Cmd+V pour coller',
   'press.app.master_left': '{name} (gauche)',
   'press.app.master_right': '{name} (droite)',
+  'press.app.autosave_failed': 'Ce navigateur ne conserve pas de copie automatique de votre travail. Enregistrez-le dans un fichier ou sur Files avant de fermer l\'onglet.',
 });

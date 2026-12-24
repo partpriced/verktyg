@@ -69,6 +69,7 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'eml.cmd.images': '埋め込み画像を表示',
   'eml.err.already_open': 'はすでに開いています',
   'eml.err.no_messages': 'にはメッセージがありません',
+  'eml.app.reading': 'メッセージ {n} / {total} を読み込んでいます…',
   'eml.err.unreadable': 'は読み込めませんでした',
   'eml.err.unknown': '不明なエラー',
   'eml.err.start': 'Email Viewer を起動できませんでした：{error}',

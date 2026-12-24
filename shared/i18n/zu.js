@@ -6,6 +6,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('zu', {
+    'notfound.title': '404 · i-tlbx kuphela lapha',
+    'notfound.text': 'Leli khasi alikho (manje).',
+    'notfound.home': 'Iya ekhasini lokuqala',
+    'offline.title': 'Awuxhumeki ku-inthanethi',
+    'offline.text': 'Leli khasi alilondolozwanga kule divayisi. Amakhasi owavule ngaphambili asasebenza ngaphandle kwe-inthanethi.',
+    'offline.drive': 'Vula i-Tlbx Drive',
     'nav.home': 'Ikhaya',
     'nav.apps': 'Ama-app',
     'nav.status': 'Isimo',

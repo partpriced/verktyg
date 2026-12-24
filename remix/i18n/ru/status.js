@@ -36,6 +36,7 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'remix.send.no_drive': 'Files здесь недоступен',
   'remix.send.sending': 'Отправляем в Video Editor…',
   'remix.send.opened': 'Открыто в Video Editor: клипов {n}, манифест {name}',
+  'remix.send.failed': 'Не удалось отправить в Video Editor: {msg}',
   'remix.export.first': 'Сначала нажмите «Ремикс», затем экспортируйте',
   'remix.export.unsupported': 'Этот браузер здесь не может записать видео. Для экспорта используйте «Отправить в Video Editor».',
   'remix.export.stop': 'Остановить экспорт',

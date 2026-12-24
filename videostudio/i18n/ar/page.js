@@ -76,6 +76,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'videoedit.io.saved': 'تم حفظ {name}',
   'videoedit.io.saved_drive': 'تم حفظ {name} في Files',
   'videoedit.io.save_failed': 'تعذّر الحفظ: {error}',
+  'videoedit.io.autosave_failed': 'هذا المشروع غير محفوظ في هذا المتصفح (التخزين ممتلئ أو محجوب). احفظه كملف مشروع للاحتفاظ به.',
+  'videoedit.io.other_tab': 'Video Editor مفتوح في تبويب آخر، وهو يحتفظ بمشروعه في هذا المتصفح. ما تصنعه هنا لا يُحفظ: احفظه كملف مشروع.',
   'videoedit.io.recording': 'تسجيل في الوقت الفعلي · {at} / {of}',
   'videoedit.io.reel_failed': 'تعذّر فتح البكرة: {error}',
   'videoedit.io.reel_two': 'تحتاج البكرة إلى صورتين على الأقل، وقد تمت قراءة {n} فقط',

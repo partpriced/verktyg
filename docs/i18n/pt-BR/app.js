@@ -84,4 +84,10 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'docs.buf.select_first': 'Selecione um texto para copiar para a área de transferência',
   'docs.buf.copied': 'Copiado para a área de transferência',
   'docs.buf.failed': 'Não foi possível copiar para a área de transferência',
+  'docs.sr.selected': '{n} caracteres selecionados',
+  'docs.sr.selected#one': '{n} caractere selecionado',
+  'docs.sr.space': 'espaço',
+  'docs.sr.blank': 'em branco',
+  'docs.sr.mark_on': '{name} ativado',
+  'docs.sr.mark_off': '{name} desativado',
 });

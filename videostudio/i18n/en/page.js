@@ -60,6 +60,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'videoedit.io.saved': 'Saved {name}',
   'videoedit.io.saved_drive': 'Saved {name} to Files',
   'videoedit.io.save_failed': 'Could not save: {error}',
+  'videoedit.io.autosave_failed': 'This project is not being kept in this browser (the storage is full or blocked). Save it as a project file to keep it.',
+  'videoedit.io.other_tab': 'Video Editor is open in another tab, which keeps its project in this browser. What you make here is not kept: save it as a project file.',
   'videoedit.io.recording': 'Recording in real time · {at} / {of}',
   'videoedit.io.reel_failed': 'Could not open the reel: {error}',
   'videoedit.io.reel_two': 'The reel needs at least two photos; {n} could be read',

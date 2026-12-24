@@ -60,6 +60,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'videoedit.io.saved': 'Sparade {name}',
   'videoedit.io.saved_drive': 'Sparade {name} i Filer',
   'videoedit.io.save_failed': 'Kunde inte spara: {error}',
+  'videoedit.io.autosave_failed': 'Projektet sparas inte i den här webbläsaren (lagringen är full eller blockerad). Spara det som en projektfil för att behålla det.',
+  'videoedit.io.other_tab': 'Video Editor är öppet i en annan flik, som sparar sitt projekt i den här webbläsaren. Det du gör här sparas inte: spara det som en projektfil.',
   'videoedit.io.recording': 'Spelar in i realtid · {at} / {of}',
   'videoedit.io.reel_failed': 'Kunde inte öppna reelen: {error}',
   'videoedit.io.reel_two': 'Reelen behöver minst två foton; {n} kunde läsas',

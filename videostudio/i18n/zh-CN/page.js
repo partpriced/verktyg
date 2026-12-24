@@ -57,6 +57,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'videoedit.io.saved': '已保存 {name}',
   'videoedit.io.saved_drive': '已将 {name} 保存到 Files',
   'videoedit.io.save_failed': '无法保存：{error}',
+  'videoedit.io.autosave_failed': '此项目未保存在此浏览器中（存储空间已满或被阻止）。请将其保存为项目文件以保留。',
+  'videoedit.io.other_tab': 'Video Editor 已在另一个标签页中打开，该标签页将其项目保存在此浏览器中。此处所做的内容不会保留：请将其保存为项目文件。',
   'videoedit.io.recording': '正在实时录制 · {at} / {of}',
   'videoedit.io.reel_failed': '无法打开短片：{error}',
   'videoedit.io.reel_two': '短片至少需要两张照片；只能读取 {n} 张',

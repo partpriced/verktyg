@@ -39,6 +39,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'imageeditor.core.step_move_layer': 'Laag verplaatsen',
   'imageeditor.core.no_layer_below': 'Er is geen laag onder om mee samen te voegen',
   'imageeditor.core.show_before_merge': 'Toon de laag voordat je hem samenvoegt',
+  'imageeditor.core.show_below_before_merge': 'Toon de laag eronder voordat je hem samenvoegt',
+  'imageeditor.core.show_hidden_before_merge': 'Toon de verborgen lagen voordat je ze samenvoegt',
   'imageeditor.core.step_merge_down': 'Naar beneden samenvoegen',
   'imageeditor.core.step_merge_visible': 'Zichtbare lagen samenvoegen',
   'imageeditor.core.step_flatten': 'Afbeelding reduceren',

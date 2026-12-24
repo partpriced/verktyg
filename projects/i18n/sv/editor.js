@@ -35,6 +35,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'projects.ed.waits': 'Väntar på (klart innan den här börjar)',
   'projects.ed.waiting': 'Väntar på den här: {names}.',
   'projects.ed.task': 'Uppgift',
+  'projects.ed.unsaved': 'Uppgiften har ändringar som inte är sparade. Vill du lämna ändå?',
   'projects.pr.blue': 'Blå',
   'projects.pr.green': 'Grön',
   'projects.pr.amber': 'Bärnsten',

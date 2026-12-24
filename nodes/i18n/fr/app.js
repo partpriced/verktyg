@@ -48,6 +48,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'nodes.menu.add_note': 'Ajouter une note',
   'nodes.menu.delete_wire': 'Supprimer le fil',
   'nodes.menu.change_type': 'Changer le type',
+  'nodes.menu.connect_to': 'Relier la sortie à',
+  'nodes.menu.disconnect_in': 'Déconnecter l\'entrée',
   'nodes.menu.disconnect': 'Déconnecter tous les fils',
   'nodes.dlg.delete': 'Supprimer {name}',
   'nodes.dlg.delete_this': 'Supprimer ce nœud',

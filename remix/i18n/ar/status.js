@@ -41,6 +41,7 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'remix.send.no_drive': 'Files غير متاح هنا',
   'remix.send.sending': 'جارٍ الإرسال إلى Video Editor…',
   'remix.send.opened': 'فُتح في Video Editor: {n} مقاطع، والبيان {name}',
+  'remix.send.failed': 'تعذّر الإرسال إلى Video Editor: {msg}',
   'remix.export.first': 'اضغط «مزج» أولًا، ثم صدِّر',
   'remix.export.unsupported': 'لا يستطيع هذا المتصفح تسجيل الفيديو هنا. استخدم «إرسال إلى Video Editor» للتصدير.',
   'remix.export.stop': 'إيقاف التصدير',

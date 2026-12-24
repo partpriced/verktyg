@@ -32,6 +32,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'remix.send.no_drive': 'Files är inte tillgängligt här',
   'remix.send.sending': 'Skickar till Video Editor…',
   'remix.send.opened': 'Öppnade i Video Editor: {n} klipp, manifest {name}',
+  'remix.send.failed': 'Kunde inte skicka till Video Editor: {msg}',
   'remix.export.first': 'Tryck på Remixa först och exportera sedan',
   'remix.export.unsupported': 'Den här webbläsaren kan inte spela in video här. Använd Skicka till Video Editor för att exportera.',
   'remix.export.stop': 'Stoppa export',

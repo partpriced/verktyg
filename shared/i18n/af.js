@@ -5,6 +5,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('af', {
+    'notfound.title': '404 · net tlbx hier',
+    'notfound.text': 'Hierdie bladsy bestaan nie (meer nie).',
+    'notfound.home': 'Gaan na die tuisblad',
+    'offline.title': 'Jy is vanlyn',
+    'offline.text': 'Hierdie bladsy is nie op hierdie toestel gestoor nie. Bladsye wat jy vroeër oopgemaak het, werk steeds vanlyn.',
+    'offline.drive': 'Maak Files oop',
     'nav.home': 'Tuis',
     'nav.apps': 'Toepassings',
     'nav.status': 'Status',

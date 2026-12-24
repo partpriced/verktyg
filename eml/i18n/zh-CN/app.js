@@ -69,6 +69,7 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'eml.cmd.images': '显示嵌入的图片',
   'eml.err.already_open': '已经打开',
   'eml.err.no_messages': '不含任何邮件',
+  'eml.app.reading': '正在读取第 {n} 封邮件，共 {total} 封…',
   'eml.err.unreadable': '无法读取',
   'eml.err.unknown': '未知错误',
   'eml.err.start': 'Email Viewer 无法启动：{error}',

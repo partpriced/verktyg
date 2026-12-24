@@ -77,4 +77,5 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'vector.config.open_title': 'Abrir documento',
   'vector.config.replace': '¿Reemplazar el documento abierto por “{name}”?',
   'vector.config.kept': 'se conservó el documento abierto',
+  'vector.dlg.replace_unsaved': 'El documento abierto tiene cambios sin guardar. ¿Reemplazarlo de todos modos?',
 });

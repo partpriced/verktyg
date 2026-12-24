@@ -70,6 +70,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'videoedit.io.saved': 'Zapisano: {name}',
   'videoedit.io.saved_drive': 'Zapisano {name} na Files',
   'videoedit.io.save_failed': 'Nie udało się zapisać: {error}',
+  'videoedit.io.autosave_failed': 'Ten projekt nie jest zapisywany w tej przeglądarce (pamięć jest pełna lub zablokowana). Zapisz go jako plik projektu, aby go zachować.',
+  'videoedit.io.other_tab': 'Video Editor jest otwarte w innej karcie, która trzyma swój projekt w tej przeglądarce. To, co tworzysz tutaj, nie jest zachowywane: zapisz to jako plik projektu.',
   'videoedit.io.recording': 'Nagrywanie w czasie rzeczywistym · {at} / {of}',
   'videoedit.io.reel_failed': 'Nie udało się otworzyć rolki: {error}',
   'videoedit.io.reel_two': 'Rolka potrzebuje co najmniej dwóch zdjęć; udało się odczytać: {n}',

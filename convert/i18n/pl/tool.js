@@ -49,6 +49,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'convert.row.with': 'Z {name}',
   'convert.tool.choose_format': 'Wybierz format do utworzenia',
   'convert.tool.clear': 'Wyczyść',
+  'convert.tool.clear_q': 'Wyczyścić pliki i ich wyniki?',
+  'convert.tool.clear_body': 'Usunięte zostaną też przekonwertowane pliki, które nie zostały pobrane, a trwająca konwersja zostanie zatrzymana.',
   'convert.tool.convert': 'Konwertuj',
   'convert.tool.converted': 'Przekonwertowane',
   'convert.tool.converted_files': 'Przekonwertowane pliki',

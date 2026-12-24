@@ -83,6 +83,7 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'crm.bk.exported': '{what} exportiert',
   'crm.bk.del_q': '{what} löschen?',
   'crm.bk.del_body': 'Sie wandern in die Liste der gelöschten Kunden. Die Aufträge und Rechnungen bleiben erhalten.',
+  'crm.bk.del_keep': 'Angebote, Aufträge und Rechnungen bleiben erhalten und zeigen weiterhin ihre Namen. Dies kann nicht rückgängig gemacht werden.',
   'crm.bk.deleted': 'Gelöscht',
   'crm.bk.stage_aria': 'Phase der ausgewählten Kunden ändern',
   'crm.bk.stage': 'Phase ändern…',

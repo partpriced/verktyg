@@ -5,6 +5,12 @@
   'use strict';
   if (!g.TlbxI18n) return;
   g.TlbxI18n.add('he', {
+    'notfound.title': '404 · רק tlbx כאן',
+    'notfound.text': 'הדף הזה לא קיים (יותר).',
+    'notfound.home': 'מעבר לדף הבית',
+    'offline.title': 'אתה במצב לא מקוון',
+    'offline.text': 'הדף הזה לא נשמר במכשיר הזה. דפים שפתחת קודם עדיין עובדים במצב לא מקוון.',
+    'offline.drive': 'פתיחת Files',
     'nav.home': 'דף הבית',
     'nav.apps': 'אפליקציות',
     'nav.status': 'סטטוס',

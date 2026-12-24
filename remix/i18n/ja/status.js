@@ -30,6 +30,7 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'remix.send.no_drive': 'ここでは Files を利用できません',
   'remix.send.sending': 'Video Editor に送信しています…',
   'remix.send.opened': 'Video Editor で開きました：クリップ {n} 件、マニフェスト {name}',
+  'remix.send.failed': 'Video Editor への送信に失敗しました：{msg}',
   'remix.export.first': '先に「リミックス」を押してから書き出してください',
   'remix.export.unsupported': 'このブラウザーではここで動画を録画できません。書き出すには「Video Editor に送る」を使ってください。',
   'remix.export.stop': '書き出しを停止',

@@ -62,6 +62,7 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'hex.app.empty_file': '{name} пуст',
   'hex.app.drive_title': 'Открыть в Hex Editor',
   'hex.app.saved': '{name} сохранён в Files',
+  'hex.app.save_failed': 'Не удалось сохранить в Files: {error}',
   'hex.app.downloaded': 'Скачан {name}',
   'hex.app.select_first': 'Сначала выделите байты',
   'hex.app.copy_max': 'Для копирования выделите не более 1 МБ',

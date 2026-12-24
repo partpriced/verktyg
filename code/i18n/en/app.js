@@ -61,6 +61,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'code.toast.no_cmds': 'Commands are not loaded',
   'code.toast.start_failed': 'Code Editor could not start: {error}',
   'code.toast.in_trash': '“{name}” is in the Trash',
+  'code.toast.in_trash_unsaved': '“{name}” is in the Trash. Use Save as to keep your changes',
   'code.toast.restored': 'Restored your unsaved changes',
   'code.toast.save_failed': 'Could not save: {error}',
   'code.toast.saved': 'Saved to Files',

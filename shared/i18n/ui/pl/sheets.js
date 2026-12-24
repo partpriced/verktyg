@@ -21,4 +21,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'ui.sheets.sort_col': 'Sortuj kolumnę {col}',
   'ui.sheets.filter_col': 'Filtruj kolumnę {col}',
   'ui.sheets.col_filtered': 'Kolumna {col} jest filtrowana',
+  'ui.sheets.sorted_asc': 'Posortowano według kolumny {col} (od A do Z)',
+  'ui.sheets.sorted_desc': 'Posortowano według kolumny {col} (od Z do A)',
+  'ui.sheets.no_match': 'Żadne wiersze nie pasują do filtrów.',
 });

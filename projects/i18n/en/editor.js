@@ -35,6 +35,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'projects.ed.waits': 'Waits for (finish before this starts)',
   'projects.ed.waiting': 'Waiting for this: {names}.',
   'projects.ed.task': 'Task',
+  'projects.ed.unsaved': 'This task has unsaved changes. Leave anyway?',
   'projects.pr.blue': 'Blue',
   'projects.pr.green': 'Green',
   'projects.pr.amber': 'Amber',

@@ -83,6 +83,7 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'crm.bk.exported': '{what} geëxporteerd',
   'crm.bk.del_q': '{what} verwijderen?',
   'crm.bk.del_body': 'Ze gaan naar de lijst met verwijderde items. Hun bestellingen en facturen blijven bewaard.',
+  'crm.bk.del_keep': 'Hun offertes, bestellingen en facturen blijven bewaard en tonen nog steeds hun namen. Dit kan niet ongedaan worden gemaakt.',
   'crm.bk.deleted': 'Verwijderd',
   'crm.bk.stage_aria': 'Fase van de geselecteerde klanten wijzigen',
   'crm.bk.stage': 'Fase wijzigen…',

@@ -78,4 +78,5 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'vector.config.open_title': 'Открыть документ',
   'vector.config.replace': 'Заменить открытый документ на «{name}»?',
   'vector.config.kept': 'открытый документ сохранён',
+  'vector.dlg.replace_unsaved': 'В открытом документе есть несохранённые изменения. Всё равно заменить?',
 });

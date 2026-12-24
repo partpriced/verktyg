@@ -59,6 +59,7 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'code.toast.no_cmds': 'Os comandos não foram carregados',
   'code.toast.start_failed': 'O Code Editor não pôde iniciar: {error}',
   'code.toast.in_trash': '“{name}” está na Lixeira',
+  'code.toast.in_trash_unsaved': '“{name}” está na Lixeira. Use Salvar como para manter suas alterações',
   'code.toast.restored': 'Suas alterações não salvas foram restauradas',
   'code.toast.save_failed': 'Não foi possível salvar: {error}',
   'code.toast.saved': 'Salvo no Files',

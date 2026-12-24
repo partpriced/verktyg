@@ -58,6 +58,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'hex.app.empty_file': '{name} är tom',
   'hex.app.drive_title': 'Öppna i Hex Editor',
   'hex.app.saved': 'Sparade {name} i Filer',
+  'hex.app.save_failed': 'Kunde inte spara i Filer: {error}',
   'hex.app.downloaded': 'Laddade ned {name}',
   'hex.app.select_first': 'Markera några byte först',
   'hex.app.copy_max': 'Markera högst 1 MB för att kopiera',

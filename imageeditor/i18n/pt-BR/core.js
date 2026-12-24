@@ -39,6 +39,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'imageeditor.core.step_move_layer': 'Mover camada',
   'imageeditor.core.no_layer_below': 'Não há camada abaixo para mesclar',
   'imageeditor.core.show_before_merge': 'Mostre a camada antes de mesclá-la',
+  'imageeditor.core.show_below_before_merge': 'Mostre a camada de baixo antes de mesclar com ela',
+  'imageeditor.core.show_hidden_before_merge': 'Mostre as camadas ocultas antes de mesclá-las',
   'imageeditor.core.step_merge_down': 'Mesclar com a de baixo',
   'imageeditor.core.step_merge_visible': 'Mesclar visíveis',
   'imageeditor.core.step_flatten': 'Achatar imagem',

@@ -38,6 +38,8 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'imageeditor.core.step_move_layer': '레이어 이동',
   'imageeditor.core.no_layer_below': '아래쪽에 병합할 레이어가 없습니다',
   'imageeditor.core.show_before_merge': '병합하기 전에 레이어를 표시하세요',
+  'imageeditor.core.show_below_before_merge': '병합하기 전에 아래 레이어를 표시하세요',
+  'imageeditor.core.show_hidden_before_merge': '병합하기 전에 숨겨진 레이어를 표시하세요',
   'imageeditor.core.step_merge_down': '아래 레이어와 병합',
   'imageeditor.core.step_merge_visible': '보이는 레이어 병합',
   'imageeditor.core.step_flatten': '이미지 평면화',
