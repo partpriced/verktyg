@@ -86,6 +86,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'seo.app.signature.description': 'Crie uma assinatura de e-mail com os seus dados, logotipo e redes sociais em quatro modelos, depois copie para Gmail, Outlook ou Apple Mail. Grátis.',
   'seo.app.transcribe.title': 'Transcription: voz, MP3 e vídeo em texto | ITpris',
   'seo.app.transcribe.description': 'Grave a sua voz ou adicione arquivos MP3, WAV ou vídeo e obtenha o texto no seu dispositivo com o Whisper. Corrija e salve como texto, Word ou legendas.',
+  'seo.app.speak.title': 'Text to Speech: texto para voz grátis no navegador | ITpris',
+  'seo.app.speak.description': 'Cole um texto ou abra um arquivo PDF, Word ou de legenda e ouça-o lido em voz alta, com cada frase destacada. Salve como WAV ou MP3. Nada é enviado.',
   'seo.app.recorder.title': 'Screen Recorder: gravador de tela grátis no navegador | ITpris',
   'seo.app.recorder.description': 'Grave a tela, uma aba, a webcam ou o microfone, ou a tela com a webcam em um canto. Corte e salve em WebM, MP4 ou GIF. Nada é enviado.',
   'seo.app.shrink.title': 'Video Compressor: comprimir um vídeo para 10 MB, grátis | ITpris',

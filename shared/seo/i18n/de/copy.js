@@ -86,6 +86,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.app.signature.description': 'E-Mail-Signatur mit Ihren Angaben, Logo und Social-Media-Links in vier Vorlagen erstellen und dann in Gmail, Outlook oder Apple Mail einfügen. Kostenlos.',
   'seo.app.transcribe.title': 'Transcription: Sprache und Video in Text | ITpris',
   'seo.app.transcribe.description': 'Sprache aufnehmen oder MP3-, WAV- und Videodateien laden. Whisper erstellt den Text auf dem Gerät. Korrigieren, dann als Text, Word oder Untertitel speichern.',
+  'seo.app.speak.title': 'Text to Speech: kostenlose Text-zu-Sprache im Browser | ITpris',
+  'seo.app.speak.description': 'Text einfügen oder eine PDF-, Word- oder Untertiteldatei öffnen und sie vorlesen lassen. Auf diesem Gerät als WAV oder MP3 speichern. Nichts wird hochgeladen.',
   'seo.app.recorder.title': 'Screen Recorder: kostenloser Bildschirmrecorder im Browser | ITpris',
   'seo.app.recorder.description': 'Bildschirm, einen Tab, Webcam oder Mikrofon aufnehmen, auch mit Webcam-Ecke. Zuschneiden, speichern als WebM, MP4 oder GIF. Nichts wird hochgeladen.',
   'seo.app.shrink.title': 'Video Compressor: Video auf 10 MB komprimieren, kostenlos | ITpris',

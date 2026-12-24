@@ -90,6 +90,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'seo.landing.signature.description': 'Email Signature skapar en proffsig e-postsignatur med din logotyp, kontaktuppgifter och sociala länkar. Kopiera in den i Gmail, Outlook eller Apple Mail. Gratis.',
   'seo.landing.transcribe.title': 'Tal till text: spela in och transkribera på din enhet | ITpris',
   'seo.landing.transcribe.description': 'Spela in din röst eller lägg till ljud- och videofiler, så gör Whisper om talet till text i din webbläsare. Redigera och spara sedan TXT, Word, SRT eller VTT.',
+  'seo.landing.speak.title': 'Text till tal, gratis och privat: läs upp eller spara MP3 | Text to Speech',
+  'seo.landing.speak.description': 'Gratis text till tal i webbläsaren: hör text, PDF- eller Word-filer läsas upp med meningen markerad och spara som MP3 eller WAV. Inget laddas upp.',
   'seo.landing.recorder.title': 'Gratis skärminspelare med webbkamera, ingen installation | ITpris',
   'seo.landing.recorder.description': 'Screen Recorder spelar in skärm, fönster eller flik, webbkamera och mikrofon i webbläsaren, med nedräkning, paus och trimning. Inget konto, ingen vattenstämpel.',
   'seo.landing.shrink.title': 'Gratis videokomprimering till exakt storlek | ITpris',

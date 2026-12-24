@@ -90,6 +90,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.landing.signature.description': 'Email Signature erstellt eine professionelle E-Mail-Signatur mit Logo, Kontakt und Social-Links. In Gmail, Outlook oder Apple Mail einfügen. Kostenlos.',
   'seo.landing.transcribe.title': 'Sprache zu Text: aufnehmen und transkribieren | ITpris',
   'seo.landing.transcribe.description': 'Sprache aufnehmen oder Ton- und Videodateien laden. Whisper wandelt sie im Browser in Text um, den Sie als TXT, Word, SRT oder VTT speichern.',
+  'seo.landing.speak.title': 'Text-zu-Sprache kostenlos: vorlesen oder MP3 speichern | Text to Speech',
+  'seo.landing.speak.description': 'Kostenlose Text-zu-Sprache im Browser: Text, PDF- oder Word-Dateien vorlesen lassen, mit markiertem Satz, dann als MP3 oder WAV speichern. Kein Upload.',
   'seo.landing.recorder.title': 'Kostenloser Online-Bildschirmrecorder mit Webcam | ITpris',
   'seo.landing.recorder.description': 'Screen Recorder nimmt Bildschirm, Fenster oder Tab, Webcam und Mikrofon im Browser auf, mit Countdown, Pause und Zuschneiden. Kein Konto, kein Wasserzeichen.',
   'seo.landing.shrink.title': 'Kostenloser Videokompressor auf eine Zielgröße, ohne Upload | ITpris',

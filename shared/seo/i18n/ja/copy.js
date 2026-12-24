@@ -86,6 +86,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'seo.app.signature.description': '名前、ロゴ、SNSのリンクを入れて、4種類のテンプレートでメール署名を作成できます。Gmail、Outlook、Apple Mailにコピーして使えます。無料です。',
   'seo.app.transcribe.title': 'Transcription：音声、MP3、動画をテキストに | ITpris',
   'seo.app.transcribe.description': '声を録音するか、MP3、WAV、動画ファイルを追加すると、Whisperで端末上でテキストに変換されます。修正してから、テキスト、Word、字幕として保存できます。',
+  'seo.app.speak.title': 'Text to Speech: ブラウザで無料のテキスト読み上げ | ITpris',
+  'seo.app.speak.description': 'テキストを貼り付けるか、PDF、Word、字幕のファイルを開いて、各文を強調表示しながら読み上げを聞けます。お使いの端末に WAV や MP3 として保存できます。アップロードはされません。',
   'seo.app.recorder.title': 'Screen Recorder：ブラウザーで使える無料の画面録画 | ITpris',
   'seo.app.recorder.description': '画面、タブ、ウェブカメラ、マイク、または画面の隅にウェブカメラを表示した状態を録画できます。トリミングして、WebM、MP4、GIFで保存できます。アップロードはありません。',
   'seo.app.shrink.title': 'Video Compressor: 動画を 10 MB に圧縮、無料 | ITpris',

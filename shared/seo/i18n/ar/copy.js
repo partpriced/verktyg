@@ -86,6 +86,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.app.signature.description': 'أنشئ توقيعاً للبريد ببياناتك وشعارك وروابط التواصل في أربعة قوالب، ثم انسخه إلى Gmail أو Outlook أو Apple Mail، وكل ذلك مجاناً وفي متصفحك دون أي حساب.',
   'seo.app.transcribe.title': 'Transcription: الصوت وMP3 والفيديو إلى نص | ITpris',
   'seo.app.transcribe.description': 'سجّل صوتك أو أضف ملفات MP3 أو WAV أو فيديو، واحصل على النص على جهازك بواسطة Whisper. صحّحه، ثم احفظه نصاً أو Word أو ترجمة مصاحبة.',
+  'seo.app.speak.title': 'Text to Speech: تحويل نص إلى كلام مجانًا في المتصفح | ITpris',
+  'seo.app.speak.description': 'الصق نصًا أو افتح ملف PDF أو Word أو ترجمة واستمع إلى قراءته بصوت عالٍ مع تمييز كل جملة. احفظه كملف WAV أو MP3 على جهازك. لا يُرفع شيء.',
   'seo.app.recorder.title': 'Screen Recorder: مسجّل شاشة مجاني في متصفحك | ITpris',
   'seo.app.recorder.description': 'سجّل شاشتك أو تبويباً أو كاميرتك أو ميكروفونك، أو الشاشة مع كاميرتك في إحدى الزوايا. اقصّه واحفظه بصيغة WebM أو MP4 أو GIF. ولا يُرفع شيء.',
   'seo.app.shrink.title': 'Video Compressor: ضغط الفيديو إلى 10 MB، مجانًا | ITpris',

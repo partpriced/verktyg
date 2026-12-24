@@ -90,6 +90,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.landing.signature.description': 'Email Signature logonuz, iletişim bilgileriniz ve sosyal bağlantılarınızla profesyonel bir e-posta imzası yapar. Gmail, Outlook ya da Apple Mail’e kopyalayın.',
   'seo.landing.transcribe.title': 'Sesten metne: cihazınızda kaydedin ve metne çevirin | ITpris',
   'seo.landing.transcribe.description': 'Sesinizi kaydedin ya da ses ve video dosyaları ekleyin; Whisper konuşmayı tarayıcınızda metne çevirir. Düzeltin, sonra TXT, Word, SRT ya da VTT olarak kaydedin.',
+  'seo.landing.speak.title': 'Metinden sese, ücretsiz ve özel: sesli oku ya da MP3 kaydet | Text to Speech',
+  'seo.landing.speak.description': 'Tarayıcıda ücretsiz metinden ses: her metni, PDF ya da Word dosyasını cümle vurgulanarak sesli okuyun, sonra MP3 ya da WAV olarak kaydedin. Yükleme yok.',
   'seo.landing.recorder.title': 'Web kameralı ücretsiz çevrimiçi ekran kaydedici, kurulumsuz | ITpris',
   'seo.landing.recorder.description': 'Screen Recorder ekranınızı, bir pencereyi ya da sekmeyi, web kameranızı ve mikrofonunuzu tarayıcıda kaydeder; geri sayım, duraklatma ve kırpma. Kayıt yok.',
   'seo.landing.shrink.title': 'Hedef boyuta ücretsiz video sıkıştırıcı, yükleme yok | ITpris',
