@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.app.checksum.description': 'Calcola SHA-256, SHA-384, SHA-512 o SHA-1 di qualsiasi file nel browser e confrontalo con un hash pubblicato. Nulla viene caricato.',
   'seo.app.diff.title': 'Compare: confronta due testi, file, PDF o immagini | ITpris',
   'seo.app.diff.description': 'Confronta due testi, file di codice, JSON, CSV, PDF o immagini nel browser: ogni modifica parola per parola, un report e una .patch. Nulla viene caricato.',
+  'seo.app.text.title': 'Word Counter: contatore di parole e strumenti di testo gratis | ITpris',
+  'seo.app.text.description': 'Conta parole, caratteri e tempo di lettura mentre scrivi, controlla la densità delle parole chiave, cambia maiuscole, cerca e sostituisci. Non si carica nulla.',
   'seo.app.nodes.title': 'Node Calculator: calcolatrice a nodi con formule in tempo reale | ITpris',
   'seo.app.nodes.description': 'Una calcolatrice a nodi: formule con nome, collegate tra loro per nome. Cambia un valore e ogni nodo a valle si aggiorna. Gira nel browser.',
   'seo.app.sorter.title': 'Photo Sorter: scorri per tenere le foto migliori | ITpris',

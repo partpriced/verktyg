@@ -52,6 +52,7 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 | Email Viewer (`eml`) | ✓ 1 | ✓ 2 | ✓ 6 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Checksum (`checksum`) | ✓ 1 | ✓ 2 | ✓ 1 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Compare (`diff`) | ✓ 1 | ✓ 2 | ✓ 2 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
+| Word Counter (`text`) | ✓ 1 | ✓ 1 | ✓ 4 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Node Calculator (`nodes`) | ✓ 2 | ✓ 1 | ✓ 4 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Serial Counter (`serials`) | ✓ 1 | ✓ 3 | ✓ 4 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Transcription (`transcribe`) | ✓ 1 | ✓ 1 | ✓ 6 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
@@ -366,6 +367,13 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 - edit: `compare`, `set_options`
 - export: `export_report`
 - operations: `diff.report`
+
+### Word Counter
+
+- create: `new_text`
+- add: `add_text`
+- edit: `change_case`, `compare_with`, `edit_lines`, `find_replace`
+- export: `export_text`
 
 ### Node Calculator
 

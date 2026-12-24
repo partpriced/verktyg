@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'seo.landing.checksum.description': 'Checksum beräknar SHA-256, SHA-384, SHA-512 och SHA-1 för valfri fil i webbläsaren och jämför en fil med en publicerad hash. Inget laddas upp.',
   'seo.landing.diff.title': 'Gratis jämförelseverktyg: texter, filer, PDF:er och bilder | ITpris',
   'seo.landing.diff.description': 'Compare visar vad som ändrats mellan två texter, kodfiler, JSON- eller CSV-filer, PDF:er eller bilder, sida vid sida och ord för ord. Inget laddas upp.',
+  'seo.landing.text.title': 'Gratis ordräknare och teckenräknare på nätet | Word Counter',
+  'seo.landing.text.description': 'Gratis ordräknare: ord, tecken, meningar, lästid och nyckelordstäthet, plus skiftlägesbyte, radsortering och sök och ersätt. Inget laddas upp.',
   'seo.landing.nodes.title': 'Gratis nodkalkylator: levande formler som kopplas ihop | ITpris',
   'seo.landing.nodes.description': 'Node Calculator är en nodkalkylator: namngivna formler kopplade via namn, med enheter, valuta och datum. En ändring uppdaterar alla noder direkt. Inget laddas upp.',
   'seo.landing.sorter.title': 'Gallra foton: svep för att behålla de bästa, gratis | Photo Sorter',

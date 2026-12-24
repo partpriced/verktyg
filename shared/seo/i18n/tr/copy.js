@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.app.checksum.description': 'Tarayıcınızda herhangi bir dosya için SHA-256, SHA-384, SHA-512 ya da SHA-1 hesaplayın ve yayımlanmış bir özetle karşılaştırın. Hiçbir şey yüklenmez.',
   'seo.app.diff.title': 'Compare: metin, PDF ve resim karşılaştırma | ITpris',
   'seo.app.diff.description': 'Tarayıcınızda iki metni, kod dosyasını, JSON, CSV, PDF ya da resmi karşılaştırın: her değişiklik kelime kelime, bir rapor ve bir .patch. Hiçbir şey yüklenmez.',
+  'seo.app.text.title': 'Word Counter: ücretsiz kelime sayacı ve metin araçları | ITpris',
+  'seo.app.text.description': 'Yazarken kelime, karakter ve okuma süresini say, anahtar sözcük yoğunluğuna bak, büyük-küçük harfi değiştir, bul ve değiştir. Hiçbir şey yüklenmez.',
   'seo.app.nodes.title': 'Node Calculator: canlı formüllü düğüm hesap makinesi | ITpris',
   'seo.app.nodes.description': 'Bir düğüm hesap makinesi: adlandırılmış formüller adlarıyla birbirine bağlanır. Bir değeri değiştirin, altındaki her düğüm güncellenir. Tarayıcınızda çalışır.',
   'seo.app.sorter.title': 'Photo Sorter: en iyi fotoğrafları kaydırarak seçin | ITpris',

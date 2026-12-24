@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.app.checksum.description': 'احسب SHA-256 أو SHA-384 أو SHA-512 أو SHA-1 لأي ملف في متصفحك، وقارنها بالبصمة التي نشرها الناشر لتعرف هل الملف سليم. ولا يُرفع أي شيء.',
   'seo.app.diff.title': 'Compare: قارن نصين أو ملفين أو PDF أو صورتين | ITpris',
   'seo.app.diff.description': 'قارن نصين أو ملفات شيفرة أو JSON أو CSV أو PDF أو صوراً في متصفحك: كل تغيير كلمةً بكلمة، وتقرير وملف .patch. ولا يُرفع أي شيء.',
+  'seo.app.text.title': 'Word Counter: عداد كلمات مجاني وأدوات نصية | ITpris',
+  'seo.app.text.description': 'عدّ الكلمات والأحرف وزمن القراءة أثناء الكتابة، وتحقق من كثافة الكلمات المفتاحية، وغيّر حالة الأحرف، ورتّب الأسطر، وابحث واستبدل داخل متصفحك. لا يتم رفع أي شيء.',
   'seo.app.nodes.title': 'Node Calculator: آلة حاسبة عقدية بمعادلات حية | ITpris',
   'seo.app.nodes.description': 'آلة حاسبة بالعقد: معادلات مسمّاة مربوطة ببعضها بأسمائها. غيّر قيمة فتتحدث كل العقد التي تعتمد عليها فوراً، وتعمل في متصفحك دون اتصال بالإنترنت.',
   'seo.app.sorter.title': 'Photo Sorter: مرّر لتحتفظ بأفضل الصور | ITpris',

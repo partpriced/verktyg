@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.app.checksum.description': 'SHA-256, SHA-384, SHA-512 oder SHA-1 für jede Datei im Browser berechnen und mit einem veröffentlichten Hash vergleichen. Nichts wird hochgeladen.',
   'seo.app.diff.title': 'Compare: Texte, Dateien, PDFs und Bilder vergleichen | ITpris',
   'seo.app.diff.description': 'Zwei Texte, Code-Dateien, JSON, CSV, PDFs oder Bilder im Browser vergleichen: jede Änderung Wort für Wort, mit Bericht und .patch. Nichts wird hochgeladen.',
+  'seo.app.text.title': 'Word Counter: kostenloser Wortzähler und Textwerkzeuge | ITpris',
+  'seo.app.text.description': 'Wörter, Zeichen und Lesezeit beim Tippen zählen, Schlüsselwortdichte prüfen, Groß- und Kleinschreibung ändern, suchen und ersetzen. Nichts wird hochgeladen.',
   'seo.app.nodes.title': 'Node Calculator: Knotenrechner mit Live-Formeln | ITpris',
   'seo.app.nodes.description': 'Knotenrechner mit benannten Formeln, die über ihre Namen verbunden sind. Ändert sich ein Wert, aktualisieren sich alle nachgelagerten Knoten. Läuft im Browser.',
   'seo.app.sorter.title': 'Photo Sorter: mit Wischen die besten Fotos behalten | ITpris',

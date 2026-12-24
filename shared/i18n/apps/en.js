@@ -40,6 +40,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.mq.eml': 'EML previewer and converter',
   'seo.mq.checksum': 'file hash checker',
   'seo.mq.diff': 'diff two texts',
+  'seo.mq.text': 'Word counter and text tools',
   'seo.mq.nodes': 'node calculator',
   'seo.mq.serials': 'count unique serials',
   'seo.mq.transcribe': 'Voice and audio to text',

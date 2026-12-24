@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'seo.app.checksum.description': 'Calculez SHA-256, SHA-384, SHA-512 ou SHA-1 de n’importe quel fichier dans le navigateur, et comparez-le à une empreinte publiée. Rien n’est envoyé.',
   'seo.app.diff.title': 'Compare : comparer deux textes, fichiers, PDF ou images | ITpris',
   'seo.app.diff.description': 'Comparez deux textes, fichiers de code, JSON, CSV, PDF ou images dans le navigateur : chaque modification mot à mot, un rapport et un .patch. Rien n’est envoyé.',
+  'seo.app.text.title': 'Word Counter : compteur de mots et outils de texte gratuits | ITpris',
+  'seo.app.text.description': 'Comptez mots, caractères et temps de lecture en tapant, vérifiez la densité des mots-clés, changez la casse, cherchez et remplacez. Rien n’est envoyé.',
   'seo.app.nodes.title': 'Node Calculator : calculatrice à nœuds en direct | ITpris',
   'seo.app.nodes.description': 'Calculatrice à nœuds : des formules nommées reliées entre elles. Modifiez une valeur et tous les nœuds en aval se mettent à jour. Dans le navigateur.',
   'seo.app.sorter.title': 'Photo Sorter : garder les meilleures photos | ITpris',

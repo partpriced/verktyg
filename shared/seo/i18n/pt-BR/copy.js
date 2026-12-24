@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'seo.app.checksum.description': 'Calcule SHA-256, SHA-384, SHA-512 ou SHA-1 de qualquer arquivo no seu navegador e confira com um hash publicado. Nada é enviado.',
   'seo.app.diff.title': 'Compare: compare dois textos, arquivos, PDFs ou imagens | ITpris',
   'seo.app.diff.description': 'Compare dois textos, arquivos de código, JSON, CSV, PDFs ou imagens no navegador: cada mudança palavra por palavra, um relatório e um .patch. Nada é enviado.',
+  'seo.app.text.title': 'Word Counter: contador de palavras e ferramentas de texto | ITpris',
+  'seo.app.text.description': 'Conte palavras, caracteres e tempo de leitura ao digitar, confira a densidade de palavras-chave, mude maiúsculas e busque e substitua. Nada é enviado.',
   'seo.app.nodes.title': 'Node Calculator: calculadora de nós com fórmulas ao vivo | ITpris',
   'seo.app.nodes.description': 'Uma calculadora de nós: fórmulas com nome, ligadas pelos nomes. Mude um valor e todos os nós seguintes são atualizados. Roda no seu navegador.',
   'seo.app.sorter.title': 'Photo Sorter: deslize para guardar as melhores fotos | ITpris',

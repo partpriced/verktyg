@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'seo.landing.checksum.description': 'Calcula hashes SHA-256, SHA-384, SHA-512 y SHA-1 de cualquier archivo en tu navegador y compruébalo con un hash publicado. Sin subidas.',
   'seo.landing.diff.title': 'Comparador gratis de textos, archivos, PDF e imágenes | ITpris',
   'seo.landing.diff.description': 'Compare muestra lo que cambió entre dos textos, archivos de código, JSON o CSV, PDF o imágenes, lado a lado y palabra por palabra, gratis. No se sube nada.',
+  'seo.landing.text.title': 'Contador de palabras y de caracteres gratis en línea | Word Counter',
+  'seo.landing.text.description': 'Contador de palabras gratis: caracteres, tiempo de lectura y densidad de palabras clave, con cambio de mayúsculas y buscar y reemplazar. No se sube nada.',
   'seo.landing.nodes.title': 'Calculadora de nodos gratis: fórmulas en directo enlazadas | ITpris',
   'seo.landing.nodes.description': 'Node Calculator es una calculadora de nodos: fórmulas con nombre enlazadas por sus nombres, con unidades, moneda y fechas. Sin subidas.',
   'seo.landing.sorter.title': 'Selecciona fotos deslizando: quédate con las mejores | Photo Sorter',

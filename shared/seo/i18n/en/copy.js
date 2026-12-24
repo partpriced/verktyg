@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.app.checksum.description': 'Compute SHA-256, SHA-384, SHA-512 or SHA-1 for any file in your browser, and check it against a published hash. Nothing is uploaded.',
   'seo.app.diff.title': 'Compare: compare two texts, files, PDFs or images | ITpris',
   'seo.app.diff.description': 'Compare two texts, code files, JSON, CSV, PDFs or images in your browser: every change word by word, a report and a .patch. Nothing is uploaded.',
+  'seo.app.text.title': 'Word Counter: free word counter and text tools | ITpris',
+  'seo.app.text.description': 'Count words, characters and reading time as you type, check keyword density, change case, sort lines and find and replace in your browser. Nothing is uploaded.',
   'seo.app.nodes.title': 'Node Calculator: node calculator with live formulas | ITpris',
   'seo.app.nodes.description': 'A node calculator: named formulas joined by their names. Change a value and every node downstream updates. Runs in your browser.',
   'seo.app.sorter.title': 'Photo Sorter: swipe to keep the best photos | ITpris',

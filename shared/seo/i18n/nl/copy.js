@@ -78,6 +78,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.app.checksum.description': 'Bereken SHA-256, SHA-384, SHA-512 of SHA-1 voor elk bestand in je browser en vergelijk het met een gepubliceerde hash. Er wordt niets geüpload.',
   'seo.app.diff.title': 'Compare: bestanden, PDF’s en afbeeldingen vergelijken | ITpris',
   'seo.app.diff.description': 'Vergelijk teksten, codebestanden, JSON, CSV, PDF’s of afbeeldingen in je browser: elke wijziging woord voor woord, met rapport en .patch. Niets geüpload.',
+  'seo.app.text.title': 'Word Counter: gratis woordenteller en teksthulpmiddelen | ITpris',
+  'seo.app.text.description': 'Tel woorden, tekens en leestijd terwijl je typt, bekijk de dichtheid van sleutelwoorden, wijzig hoofdletters en zoek en vervang. Er wordt niets geüpload.',
   'seo.app.nodes.title': 'Node Calculator: knooppuntcalculator, live formules | ITpris',
   'seo.app.nodes.description': 'Een knooppuntcalculator: benoemde formules die je aan hun namen koppelt. Verander een waarde en elk knooppunt daarna werkt bij. Draait in je browser.',
   'seo.app.sorter.title': 'Photo Sorter: swipen om de beste foto’s te houden | ITpris',

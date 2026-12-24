@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.landing.checksum.description': 'Checksum berechnet SHA-256-, SHA-384-, SHA-512- und SHA-1-Hashes jeder Datei im Browser und prüft sie gegen einen veröffentlichten Hash. Kein Upload.',
   'seo.landing.diff.title': 'Kostenloses Vergleichswerkzeug für Texte, Dateien, PDFs | ITpris',
   'seo.landing.diff.description': 'Compare zeigt Änderungen zwischen zwei Texten, Code-, JSON- oder CSV-Dateien, PDFs oder Bildern, nebeneinander und Wort für Wort. Kostenlos.',
+  'seo.landing.text.title': 'Kostenloser Wortzähler und Zeichenzähler online | Word Counter',
+  'seo.landing.text.description': 'Kostenloser Wortzähler: Wörter, Zeichen, Sätze, Lesezeit und Schlüsselwortdichte, dazu Schreibweise ändern, Suchen und Ersetzen. Nichts wird hochgeladen.',
   'seo.landing.nodes.title': 'Kostenloser Knotenrechner mit Live-Formeln | ITpris',
   'seo.landing.nodes.description': 'Node Calculator ist ein Knotenrechner: benannte Formeln, über ihre Namen verbunden, mit Einheiten, Währung und Datum. Änderungen aktualisieren alle Knoten.',
   'seo.landing.sorter.title': 'Fotoauswahl: mit Wischen das Beste behalten | Photo Sorter',

@@ -82,6 +82,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.landing.checksum.description': 'Checksum berekent SHA-256-, SHA-384-, SHA-512- en SHA-1-hashes van elk bestand in je browser en controleert een bestand tegen een gepubliceerde hash.',
   'seo.landing.diff.title': 'Gratis vergelijkingstool: teksten, pdf’s en afbeeldingen | ITpris',
   'seo.landing.diff.description': 'Compare toont wat er tussen twee teksten, bestanden, JSON- of CSV-bestanden, pdf’s of afbeeldingen is veranderd, naast elkaar en woord voor woord. Gratis.',
+  'seo.landing.text.title': 'Gratis woordenteller en tekenteller online | Word Counter',
+  'seo.landing.text.description': 'Gratis woordenteller: tekens, zinnen, leestijd en dichtheid van sleutelwoorden, plus hoofdletters wijzigen en zoeken en vervangen. Er wordt niets geüpload.',
   'seo.landing.nodes.title': 'Gratis knooppuntrekenmachine: live formules verbonden | ITpris',
   'seo.landing.nodes.description': 'Node Calculator is een knooppuntrekenmachine: benoemde formules die via hun namen zijn verbonden, met eenheden en data. Wijzigingen werken alles bij. Niets geüpload.',
   'seo.landing.sorter.title': 'Fotoselectie: vegen om de beste te houden, gratis | Photo Sorter',
