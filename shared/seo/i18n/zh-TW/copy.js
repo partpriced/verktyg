@@ -18,6 +18,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'seo.app.ocr.description': '在您的裝置上辨識照片與掃描 PDF 中的文字。可直接編輯，再另存為 TXT、Markdown、Word 或可搜尋的 PDF。檔案不會上傳。',
   'seo.app.scan.title': 'Document Scanner: turn photos of pages into a clean PDF | ITpris',   // English until translated (Document Scanner)
   'seo.app.scan.description': 'Photos of pages to one clean PDF: edges found, pages made flat, shadows removed. Nothing is uploaded.',   // English until translated (Document Scanner)
+  'seo.app.trace.title': 'Image to SVG：在瀏覽器中將圖片轉為 SVG 向量 | ITpris',
+  'seo.app.trace.description': '將標誌、掃描件與圖示描摹為乾淨的 SVG：黑白或每種顏色一層，平滑曲線與銳利角點。免費，且不會上傳任何內容。',
   'seo.app.reports.title': 'Reports：每月獲利、未付發票與 CRM | ITpris',
   'seo.app.reports.description': '根據您自己的帳簿產生報表：每月獲利與現金流、每季營業稅、未付發票，以及各供應商的支出。唯讀，可匯出 CSV。',
   'seo.app.html2pdf.title': 'HTML 轉 PDF：列印含頁首與 QR Code 的 HTML | ITpris',

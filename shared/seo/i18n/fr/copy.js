@@ -18,6 +18,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'seo.app.ocr.description': 'Lisez le texte de photos et de PDF numérisés sur votre appareil. Corrigez-le, puis enregistrez-le en TXT, Markdown, Word ou PDF consultable. Rien n’est envoyé.',
   'seo.app.scan.title': 'Document Scanner: turn photos of pages into a clean PDF | ITpris',   // English until translated (Document Scanner)
   'seo.app.scan.description': 'Photograph pages with your phone and get one clean PDF: edges found, pages made flat, shadows removed, in black & white or colour. Nothing is uploaded.',   // English until translated (Document Scanner)
+  'seo.app.trace.title': 'Image to SVG : images en vecteurs SVG dans le navigateur | ITpris',
+  'seo.app.trace.description': 'Tracez logos, scans et icônes en SVG propre : noir et blanc ou une couche par couleur, courbes lisses et angles nets. Gratuit, et rien n’est envoyé.',
   'seo.app.reports.title': 'Reports : bénéfice par mois, factures impayées et CRM | ITpris',
   'seo.app.reports.description': 'Rapports tirés de vos comptes : bénéfice et trésorerie par mois, taxe de vente par trimestre, factures impayées. Lecture seule, export CSV.',
   'seo.app.html2pdf.title': 'HTML vers PDF : en-tête et code QR sur chaque page | ITpris',

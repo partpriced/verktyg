@@ -26,6 +26,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'seo.landing.ocr.description': 'OCR читает текст с картинок и сканов PDF на вашем устройстве при 200 dpi. Исправьте текст, скопируйте его или сохраните как .txt, .md или PDF с поиском.',
   'seo.landing.scan.title': 'Free document scanner in your browser: photo to PDF | Document Scanner',   // English until translated (Document Scanner)
   'seo.landing.scan.description': 'Free document scanner in your browser: take photos of pages, crop them automatically and download one PDF in black & white or colour. No app, no upload.',   // English until translated (Document Scanner)
+  'seo.landing.trace.title': 'Бесплатный конвертер изображения в SVG: PNG и JPG в вектор | Image to SVG',
+  'seo.landing.trace.description': 'Бесплатный конвертер изображения в SVG в браузере: обведите логотип, скан или иконку в векторные пути, чёрно-белые или цветные. Без загрузки и регистрации.',
   'seo.landing.html2pdf.title': 'HTML to PDF: печать HTML-файлов с колонтитулом и QR | ITpris',
   'seo.landing.html2pdf.description': 'HTML to PDF печатает HTML-файл в PDF в браузере, с колонтитулом на каждой странице: имя, дата и QR-код. Ничего не отправляется.',
   'seo.landing.clean.title': 'Metadata Remover: просмотр и удаление метаданных фото, например GPS | ITpris',

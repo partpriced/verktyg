@@ -18,6 +18,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'seo.app.ocr.description': '写真やスキャンしたPDFから、端末上で文字を読み取ります。編集してから、TXT、Markdown、Word、検索可能なPDFとして保存できます。ファイルはアップロードされません。',
   'seo.app.scan.title': 'Document Scanner: turn photos of pages into a clean PDF | ITpris',   // English until translated (Document Scanner)
   'seo.app.scan.description': 'Photos of pages to one clean PDF: edges found, pages made flat, shadows removed. Nothing is uploaded.',   // English until translated (Document Scanner)
+  'seo.app.trace.title': 'Image to SVG：ブラウザで画像をSVGベクターに変換 | ITpris',
+  'seo.app.trace.description': 'ロゴ、スキャン、アイコンをきれいなSVGにトレース：白黒または色ごとのレイヤー、なめらかな曲線とシャープな角。無料で、アップロードはされません。',
   'seo.app.reports.title': 'Reports：月別の利益、未払い請求書、CRM | ITpris',
   'seo.app.reports.description': '自分の帳簿から、月ごとの利益とキャッシュフロー、四半期ごとの消費税、未払い請求書、仕入先別の支出をレポートします。参照のみで、CSVに書き出せます。',
   'seo.app.html2pdf.title': 'HTML to PDF：ヘッダーとQRコード付きでHTMLを印刷 | ITpris',

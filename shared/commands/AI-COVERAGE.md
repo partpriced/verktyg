@@ -64,6 +64,7 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 | Random Picker (`wheel`) | ✓ 1 | ✓ 1 | ✓ 9 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Colours (`colors`) | ✓ 1 | ✓ 2 | ✓ 10 | ✓ 1 | 1 | ✓ own | ✓ page | ✓ | yes | yes |
 | Font Creator (`fontcreator`) | ✓ 1 | ✓ 6 | ✓ 17 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
+| Image to SVG (`trace`) | ✓ 1 | ✓ 1 | ✓ 1 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Workflows (`workflows`) | ✓ 1 | ✓ 1 | ✓ 7 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | File Converter (`convert`) | ✓ 1 | ✓ 1 | ✓ 3 | ✓ 1 |  | ✓ own | ✓ page | ✓ | yes | yes |
 | Calculator (`calculator`) | ✓ 1 | ✓ 1 | ✓ 1 | ✓ 2 |  | ✓ own | ✓ page | ✓ | yes | yes |
@@ -454,6 +455,13 @@ Covered: 64 of 64 apps. Full suite: 64 of 64 apps.
 - add: `add_characters`, `add_kerning`, `add_shape`, `draw_glyph`, `draw_glyphs`, `draw_strokes`
 - edit: `asc`, `base`, `cap`, `clear_glyph`, `copy_glyph`, `desc`, `open_font`, `path_operation`, `remove_glyph`, `select_glyph`, `set_glyph_metrics`, `set_info`, `set_metrics`, `show_view`, `subset_font`, `transform_glyph`, `x`
 - export: `export_font`
+
+### Image to SVG
+
+- create: `new_trace`
+- add: `add_picture`
+- edit: `set_trace_settings`
+- export: `export_svg`
 
 ### Workflows
 

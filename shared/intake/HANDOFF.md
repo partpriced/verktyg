@@ -187,6 +187,10 @@ pasted into a field) says why with an `// intake-ok: …` comment. When an app b
 
 ## Migrated (every entry point through take; duplicates deleted)
 
+- **Image to SVG** (`trace/js/io.js`, spec `trace`, on the shared intake from the start): Open picture…, the drop zone and
+  its sample, the empty page's second sample (`TlbxIntake.sample`), a drop anywhere, a paste, Open from Files, ?drive=
+  launch. Out: Open in Vector Editor is `TlbxOuttake.send('vector')`; More ▸ Open in… is `TlbxOuttake.items` (with Save to
+  Files…). `tests/trace/trace.test.html`.
 - **PDF Editor** (`pdf/js/ui/drop.js` spec `pdf`; parts `pdf.image` (paste-image.js), `pdf.logo` (watermark-panel.js),
   `pdf.images-to-pdf` (exports.js), `pdf.macro-test` (macro/ui.js)): drop on the stage / tab strip / a split pane (mode
   and data from the drop's place), the zone and Choose files, File ▸ Open, Insert pages from file (mode add, data.at),

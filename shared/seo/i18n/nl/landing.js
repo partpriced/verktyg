@@ -26,6 +26,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.landing.ocr.description': 'OCR leest tekst uit afbeeldingen en gescande pdf’s op je apparaat, pagina voor pagina. Bewerk de tekst en sla op als .txt, .md of doorzoekbare pdf.',
   'seo.landing.scan.title': 'Free document scanner in your browser: photo to PDF | Document Scanner',   // English until translated (Document Scanner)
   'seo.landing.scan.description': 'Free document scanner in your browser: take photos of pages, crop them automatically and download one PDF in black & white or colour. No app, no upload.',   // English until translated (Document Scanner)
+  'seo.landing.trace.title': 'Gratis afbeelding-naar-SVG-converter: PNG en JPG naar vector | Image to SVG',
+  'seo.landing.trace.description': 'Gratis afbeelding-naar-SVG-converter in de browser: zet een logo, scan of pictogram om in bewerkbare vectorpaden, zwart-wit of kleur. Geen upload of aanmelding.',
   'seo.landing.html2pdf.title': 'HTML to PDF: HTML-bestanden printen met koptekst en QR | ITpris',
   'seo.landing.html2pdf.description': 'HTML to PDF drukt een HTML-bestand in je browser af als pdf, met een koptekst op elke pagina met een naam, datum en QR-code. Er wordt niets geüpload.',
   'seo.landing.clean.title': 'Metadata Remover: foto-metagegevens zoals GPS zien en verwijderen | ITpris',

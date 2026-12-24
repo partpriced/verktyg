@@ -26,6 +26,8 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'seo.landing.ocr.description': 'OCR 在您的裝置上以 200 dpi 逐頁辨識圖片與掃描 PDF 中的文字。可編輯文字，再複製或存為 .txt、.md 或可搜尋的 PDF。',
   'seo.landing.scan.title': 'Free document scanner in your browser: photo to PDF | Document Scanner',   // English until translated (Document Scanner)
   'seo.landing.scan.description': 'Free document scanner in your browser: photos of pages to one PDF, cropped for you. No upload.',   // English until translated (Document Scanner)
+  'seo.landing.trace.title': '免費圖片轉 SVG 工具：PNG 與 JPG 轉向量 | Image to SVG',
+  'seo.landing.trace.description': '瀏覽器中的免費圖片轉 SVG 工具：將標誌、掃描件或圖示描摹為可編輯的向量路徑，黑白或彩色皆可。無需上傳，無需註冊。',
   'seo.landing.html2pdf.title': 'HTML to PDF：列印含頁首與 QR Code 的 HTML | ITpris',
   'seo.landing.html2pdf.description': 'HTML to PDF 在瀏覽器中將 HTML 檔案列印為 PDF，每頁頁首都顯示名稱、日期與 QR Code。不會上傳任何內容。',
   'seo.landing.clean.title': 'Metadata Remover：查看並移除 GPS 等照片中繼資料 | ITpris',

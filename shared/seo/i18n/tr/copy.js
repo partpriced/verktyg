@@ -18,6 +18,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.app.ocr.description': 'Fotoğraflardan ve taranmış PDF\'lerden metni cihazınızda okuyun. Düzenleyin, sonra TXT, Markdown, Word ya da aranabilir PDF olarak kaydedin. Yükleme yok.',
   'seo.app.scan.title': 'Document Scanner: turn photos of pages into a clean PDF | ITpris',   // English until translated (Document Scanner)
   'seo.app.scan.description': 'Photograph pages with your phone and get one clean PDF: edges found, pages made flat, shadows removed, in black & white or colour. Nothing is uploaded.',   // English until translated (Document Scanner)
+  'seo.app.trace.title': 'Image to SVG: tarayıcıda resimleri SVG vektörlerine dönüştürün | ITpris',
+  'seo.app.trace.description': 'Logoları, taramaları ve simgeleri temiz SVG’ye izleyin: siyah beyaz ya da renk başına bir katman, pürüzsüz eğriler ve keskin köşeler. Ücretsiz, yükleme yok.',
   'seo.app.reports.title': 'Reports: aylık kâr, ödenmemiş faturalar ve CRM | ITpris',
   'seo.app.reports.description': 'Kendi defterlerinizden raporlar: aylık kâr ve nakit akışı, üç aylık satış vergisi, ödenmemiş faturalar, tedarikçi harcamaları. Salt okunur, CSV dışa aktarma.',
   'seo.app.html2pdf.title': 'HTML’den PDF\'ye: üstbilgili ve QR kodlu yazdırma | ITpris',

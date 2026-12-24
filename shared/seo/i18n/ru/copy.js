@@ -18,6 +18,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'seo.app.ocr.description': 'Читайте текст с фото и сканов PDF на вашем устройстве. Исправьте его и сохраните как TXT, Markdown, Word или PDF с поиском. Ничего не отправляется.',
   'seo.app.scan.title': 'Document Scanner: turn photos of pages into a clean PDF | ITpris',   // English until translated (Document Scanner)
   'seo.app.scan.description': 'Photograph pages with your phone and get one clean PDF: edges found, pages made flat, shadows removed, in black & white or colour. Nothing is uploaded.',   // English until translated (Document Scanner)
+  'seo.app.trace.title': 'Image to SVG: перевод изображений в векторный SVG в браузере | ITpris',
+  'seo.app.trace.description': 'Обводите логотипы, сканы и иконки в чистый SVG: чёрно-белый режим или слой на каждый цвет, плавные кривые и чёткие углы. Бесплатно, и ничего не загружается.',
   'seo.app.reports.title': 'Reports: прибыль по месяцам, неоплаченные счета и CRM | ITpris',
   'seo.app.reports.description': 'Отчёты по вашим книгам: прибыль и денежный поток по месяцам, налог с продаж по кварталам, неоплаченные счета, расходы по поставщикам. Экспорт CSV.',
   'seo.app.html2pdf.title': 'HTML to PDF: печать HTML с колонтитулом и QR-кодом | ITpris',

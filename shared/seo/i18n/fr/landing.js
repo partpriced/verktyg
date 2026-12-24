@@ -26,6 +26,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'seo.landing.ocr.description': 'OCR lit le texte d’images et de PDF numérisés sur votre appareil, page par page à 200 dpi. Corrigez-le, puis enregistrez en .txt, .md ou PDF.',
   'seo.landing.scan.title': 'Free document scanner in your browser: photo to PDF | Document Scanner',   // English until translated (Document Scanner)
   'seo.landing.scan.description': 'Free document scanner in your browser: take photos of pages, crop them automatically and download one PDF in black & white or colour. No app, no upload.',   // English until translated (Document Scanner)
+  'seo.landing.trace.title': 'Convertisseur d’image en SVG gratuit : PNG et JPG en vecteur | Image to SVG',
+  'seo.landing.trace.description': 'Convertisseur d’image en SVG gratuit dans le navigateur : logo, scan ou icône en chemins vectoriels modifiables, en noir et blanc ou en couleur. Sans envoi.',
   'seo.landing.html2pdf.title': 'HTML vers PDF : imprimer du HTML avec en-tête et QR | ITpris',
   'seo.landing.html2pdf.description': 'HTML vers PDF imprime un fichier HTML en PDF dans votre navigateur, avec un en-tête sur chaque page : un nom, une date et un code QR. Rien n’est envoyé.',
   'seo.landing.clean.title': 'Metadata Remover : voir et supprimer les métadonnées, dont le GPS | ITpris',
