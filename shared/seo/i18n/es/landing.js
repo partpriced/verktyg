@@ -104,6 +104,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'seo.landing.shrink.description': 'Video Compressor comprime un video para que quepa en 8, 10, 25 o 50 MB, o en tu tamaño, en el navegador y en dos pasadas. Sin registro ni marca de agua.',
   'seo.landing.audio.title': 'Cortador de MP3 y unidor de audio gratis, sin subida | ITpris',
   'seo.landing.audio.description': 'Audio Editor corta, recorta y une audio en el navegador: fundidos, volumen, velocidad y tono, ecualizador, reducción de ruido y tonos de llamada, en MP3 o WAV.',
+  'seo.landing.stems.title': 'Quitavoces y separador de pistas gratis con BPM y tonalidad | Vocal Remover',
+  'seo.landing.stems.description': 'Vocal Remover quita la voz de una canción al instante, la separa en cuatro pistas con IA en tu dispositivo y halla su tempo y tonalidad. Sin registro, sin subida.',
   'seo.landing.serials.title': 'Contador gratis de números de serie desde fotos | ITpris',
   'seo.landing.serials.description': 'Lee números de serie de un lote de fotos en este dispositivo, cuenta cada número único una vez y totaliza. No se sube nada.',
   'seo.landing.qr.title': 'Generador gratis de códigos QR con logotipo, Wi-Fi y vCard | QR Code Generator',

@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.app.shrink.description': 'Bir videoyu boyut sınırına sıkıştırın: Discord için 10 MB, e-posta için 25 MB ya da kendi boyutunuz. Ücretsiz, yükleme yok, cihazınızda.',
   'seo.app.audio.title': 'Audio Editor: ücretsiz ses düzenleyici ve MP3 kesici | ITpris',
   'seo.app.audio.description': 'MP3 ve WAV dosyalarını kesin ve birleştirin, hızı ve perdeyi değiştirin, gürültüyü kaldırın ve zil sesleri hazırlayın, tarayıcınızda. Hiçbir şey yüklenmez.',
+  'seo.app.stems.title': 'Vocal Remover: ücretsiz vokal kaldırıcı ve stem ayırıcı | ITpris',
+  'seo.app.stems.description': 'Karaoke için bir şarkıdan sesi çıkarın, yapay zekâyla vokal, davul, bas ve diğer olarak ayırın ve BPM ile tonaliteyi bulun. Tarayıcınızda, hiçbir şey yüklenmez.',
   'seo.app.serials.title': 'Seri sayacı: fotoğraflardan benzersiz seri sayın | ITpris',
   'seo.app.serials.description': 'Bir grup fotoğraftan seri numaralarını okuyun, her benzersiz seriyi bir kez sayın ve toplamların tablosunu alın. Tarayıcınızda çalışır; hiçbir şey yüklenmez.',
   'seo.app.qr.title': 'QR Code Generator: bağlantılar, Wi-Fi ve kişiler için QR kodları | ITpris',

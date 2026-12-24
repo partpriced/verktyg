@@ -104,6 +104,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.landing.shrink.description': 'Video Compressor komprimiert ein Video auf 8, 10, 25 oder 50 MB oder eine eigene Größe, im Browser, in zwei Durchläufen. Keine Anmeldung, kein Wasserzeichen.',
   'seo.landing.audio.title': 'Kostenloser MP3-Schneider und Audio-Zusammenfüger online | ITpris',
   'seo.landing.audio.description': 'Audio Editor schneidet und fügt Audio im Browser zusammen: Ein- und Ausblenden, Lautstärke, Tempo und Tonhöhe, Equalizer, Rauschunterdrückung und Klingeltöne.',
+  'seo.landing.stems.title': 'Gratis Gesangsentferner und Stem-Splitter mit BPM und Tonart | Vocal Remover',
+  'seo.landing.stems.description': 'Vocal Remover entfernt sofort die Stimme aus einem Song, teilt ihn mit KI auf Ihrem Gerät in vier Stems und findet Tempo und Tonart. Keine Anmeldung, kein Upload.',
   'seo.landing.serials.title': 'Seriennummern aus Fotos zählen | ITpris',
   'seo.landing.serials.description': 'Der Seriennummern-Zähler liest Seriennummern aus Fotos auf diesem Gerät, listet jede eindeutige Nummer einmal und summiert die Menge. Kein Upload.',
   'seo.landing.qr.title': 'QR-Code-Generator mit Logo, WLAN, vCard | QR Code Generator',

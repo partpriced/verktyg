@@ -104,6 +104,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.landing.shrink.description': 'يضغط Video Compressor الفيديو ليتسع في 8 أو 10 أو 25 أو 50 MB أو في حجمك الخاص، داخل المتصفح، عبر مرورين لبلوغ الهدف. دون تسجيل أو علامة مائية.',
   'seo.landing.audio.title': 'مقصّ MP3 ووصّل الصوت مجانًا عبر الإنترنت، بلا رفع | ITpris',
   'seo.landing.audio.description': 'يقصّ Audio Editor الصوت ويقطّعه ويوصّله في المتصفح: تلاشٍ تدريجي، ومستوى الصوت، والسرعة والطبقة، والمعادل، وتقليل الضجيج، ونغمات الرنين، ويُحفظ بصيغة MP3 أو WAV.',
+  'seo.landing.stems.title': 'مزيل صوت ومقسّم مقاطع مجاني مع مُحدِّد BPM والمفتاح | Vocal Remover',
+  'seo.landing.stems.description': 'يزيل Vocal Remover الصوت من المقطوعة فورًا، ويقسمها إلى أربعة مقاطع بالذكاء الاصطناعي على جهازك، ويعثر على الإيقاع والمفتاح. بلا تسجيل، وبلا رفع.',
   'seo.landing.serials.title': 'عدّاد أرقام تسلسلية مجاني من الصور | ITpris',
   'seo.landing.serials.description': 'يقرأ عدّاد الأرقام التسلسلية الأرقام من دفعة صور على هذا الجهاز، ويسرد كل رقم فريد مرة واحدة، ويجمع الكميات. ولا يُرفع أي شيء.',
   'seo.landing.qr.title': 'مولّد رموز QR مجاني مع شعار وWi-Fi وvCard | QR Code Generator',

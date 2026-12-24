@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'seo.app.shrink.description': 'Compressez une vidéo sous une limite de taille : 10 Mo pour Discord, 25 Mo pour l’e-mail ou la vôtre. Gratuit, sans envoi, sur votre appareil.',
   'seo.app.audio.title': 'Audio Editor : éditeur audio et coupeur MP3 gratuit | ITpris',
   'seo.app.audio.description': 'Coupez, rognez et assemblez des MP3 et WAV, ajoutez des fondus, changez la vitesse et la hauteur, supprimez le bruit et créez des sonneries. Rien n’est envoyé.',
+  'seo.app.stems.title': 'Vocal Remover : supprimer la voix, séparer les pistes, gratuit | ITpris',
+  'seo.app.stems.description': 'Retirez la voix d\'un morceau pour le karaoké, séparez-le en voix, batterie, basse et autres par IA et trouvez BPM et tonalité. Dans le navigateur, sans envoi.',
   'seo.app.serials.title': 'Compteur de numéros de série : compter les séries sur photos | ITpris',
   'seo.app.serials.description': 'Lisez les numéros de série d’un lot de photos et comptez chaque numéro unique une seule fois, avec un tableau des totaux. Rien n’est envoyé.',
   'seo.app.qr.title': 'QR Code Generator : codes QR pour liens, Wi-Fi et contacts | ITpris',

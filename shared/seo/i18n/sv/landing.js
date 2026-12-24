@@ -104,6 +104,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'seo.landing.shrink.description': 'Video Compressor komprimerar en video till 8, 10, 25 eller 50 MB, eller din egen storlek, i webbläsaren, med två omgångar för att träffa rätt. Ingen registrering.',
   'seo.landing.audio.title': 'Gratis MP3-klippare och ljudsammanfogare online | ITpris',
   'seo.landing.audio.description': 'Audio Editor klipper, trimmar och sätter ihop ljud i webbläsaren: toningar, volym, hastighet, tonhöjd, equalizer, brusreducering och ringsignaler i MP3 eller WAV.',
+  'seo.landing.stems.title': 'Gratis sångborttagning och stämdelning med BPM och tonart | Vocal Remover',
+  'seo.landing.stems.description': 'Vocal Remover tar bort rösten ur en låt direkt, delar upp den i fyra stämmor med AI på din enhet och hittar tempo och tonart. Inget konto, ingen uppladdning.',
   'seo.landing.serials.title': 'Gratis räknare för serienummer från foton | ITpris',
   'seo.landing.serials.description': 'Serial Counter läser serienummer från en omgång foton på den här enheten, listar varje unikt serienummer en gång och summerar antalet. Inget laddas upp.',
   'seo.landing.qr.title': 'Gratis QR-kodgenerator med logotyp, Wi-Fi och vCard | QR Code Generator',

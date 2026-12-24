@@ -104,6 +104,8 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.landing.shrink.description': 'Video Compressor comprime un video per farlo rientrare in 8, 10, 25 o 50 MB, o nella tua dimensione, nel browser, in due passaggi. Senza registrazione né filigrana.',
   'seo.landing.audio.title': 'Tagliatore MP3 e unitore audio gratuito online | ITpris',
   'seo.landing.audio.description': 'Audio Editor taglia, ritaglia e unisce l’audio: dissolvenze, volume, velocità e tonalità, equalizzatore, riduzione del rumore e suonerie, salvati come MP3 o WAV.',
+  'seo.landing.stems.title': 'Rimozione voce e separazione tracce gratuita, BPM e tonalità | Vocal Remover',
+  'seo.landing.stems.description': 'Vocal Remover toglie subito la voce da un brano, lo divide in quattro tracce con l\'IA sul tuo dispositivo e trova tempo e tonalità. Senza registrazione né upload.',
   'seo.landing.serials.title': 'Contatore gratuito di numeri di serie dalle foto | ITpris',
   'seo.landing.serials.description': 'Il contatore legge i numeri di serie da un lotto di foto su questo dispositivo, conta ogni seriale unico una sola volta e ne dà il totale. Nulla viene caricato.',
   'seo.landing.qr.title': 'Generatore gratuito di codici QR con logo, Wi-Fi e vCard | QR Code Generator',

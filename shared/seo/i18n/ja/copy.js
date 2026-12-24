@@ -100,6 +100,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'seo.app.shrink.description': '動画をサイズ上限まで圧縮: Discord 向け 10 MB、メール向け 25 MB、または任意のサイズ。無料、アップロードなし、端末内で処理。',
   'seo.app.audio.title': 'Audio Editor: ブラウザで使える無料の音声エディター・MP3カッター | ITpris',
   'seo.app.audio.description': 'MP3 と WAV を切り取り、トリムし、つなげられます。フェードの追加、速度とピッチの変更、ノイズ除去、着信音の作成もブラウザ内で行えます。アップロードはされません。',
+  'seo.app.stems.title': 'Vocal Remover: 無料のボーカル除去・ステム分離 | ITpris',
+  'seo.app.stems.description': 'カラオケ用に曲からボーカルを抜き、AIでボーカル、ドラム、ベース、その他に分け、BPMとキーを調べます。ブラウザ内で処理され、アップロードは行いません。',
   'seo.app.serials.title': 'シリアル番号カウンター：写真から一意のシリアルを数える | ITpris',
   'seo.app.serials.description': '一連の写真からシリアル番号を読み取り、一意のシリアルを1回ずつ数えて合計表にします。ブラウザーで動き、アップロードはありません。',
   'seo.app.qr.title': 'QR Code Generator：リンク、Wi-Fi、連絡先のQRコード | ITpris',
