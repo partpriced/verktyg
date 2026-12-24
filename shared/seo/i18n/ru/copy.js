@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'seo.page.how-it-works.title': 'Как работает ITpris Verktyg: локальные файлы, хранение и сеть | ITpris',
   'seo.page.how-it-works.crumb': 'Как это работает',
   'seo.page.how-it-works.description': 'Как работают приложения ITpris Verktyg: файлы остаются на вашем устройстве, какие API браузера они используют, все сетевые запросы и как проверить это самому.',
+  'seo.app.translate.title': 'Translator: приватный переводчик текста и субтитров | ITpris',
+  'seo.app.translate.description': 'Переводите текст, Markdown и субтитры SRT или VTT в браузере с сохранением таймингов и глоссарием для ваших терминов. Ничего не загружается.',
 });

@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'seo.landing.creativepro.description': 'Alternativas grátis no navegador para edição de fotos, desenho vetorial e edição de vídeo. Não são produtos da Adobe; sem conta nem instalação.',
   'seo.landing.compare.title': 'Apps ITpris Verktyg e comparações com outras ferramentas | ITpris',
   'seo.landing.compare.description': 'Todos os apps ITpris Verktyg numa tabela, com link para a comparação lado a lado com Photopea, Acrobat e QuickBooks, recursos e tipos de arquivo.',
+  'seo.landing.translate.title': 'Tradutor privado no navegador: texto e legendas | Translator',
+  'seo.landing.translate.description': 'Traduza texto e legendas SRT ou VTT no seu dispositivo, com o tradutor do navegador ou um modelo de IA. Horários e termos mantidos, nada é enviado.',
 });

@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.page.how-it-works.title': 'ITpris Verktyg nasıl çalışır: yerel dosyalar, depolama ve ağ | ITpris',
   'seo.page.how-it-works.crumb': 'Nasıl çalışır',
   'seo.page.how-it-works.description': 'ITpris Verktyg uygulamaları nasıl çalışır: dosyalar cihazınızda kalır, kullandıkları tarayıcı API’leri, her ağ isteği ve bunu nasıl denetleyeceğiniz.',
+  'seo.app.translate.title': 'Translator: metin ve altyazılar için özel çevirmen | ITpris',
+  'seo.app.translate.description': 'Metni, Markdown’ı ve SRT ya da VTT altyazılarını tarayıcınızda çevirin; zamanlar korunur, terimleriniz için bir sözlük vardır. Hiçbir şey yüklenmez.',
 });

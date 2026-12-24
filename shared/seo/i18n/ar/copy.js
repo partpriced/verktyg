@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.page.how-it-works.title': 'كيف تعمل ITpris Verktyg: الملفات المحلية والتخزين والشبكة | ITpris',
   'seo.page.how-it-works.crumb': 'كيف تعمل',
   'seo.page.how-it-works.description': 'كيف تعمل تطبيقات ITpris Verktyg: تبقى الملفات على جهازك، وواجهات المتصفح التي تستخدمها، وكل طلب شبكة، وكيف تتحقق من ذلك بنفسك.',
+  'seo.app.translate.title': 'Translator: مترجم خاص للنصوص والترجمات | ITpris',
+  'seo.app.translate.description': 'ترجم النصوص وملفات Markdown وترجمات SRT أو VTT داخل متصفحك، مع الاحتفاظ بتوقيت كل سطر ومسرد لمصطلحاتك. لا يُرفع أي شيء على الإطلاق.',
 });

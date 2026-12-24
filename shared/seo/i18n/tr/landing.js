@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'seo.landing.creativepro.description': 'Photoshop tarzı fotoğraf düzenleme, Illustrator tarzı vektör çizimi ve video düzenleme için ücretsiz tarayıcı alternatifleri. Adobe ürünü değil; kurulum yok.',
   'seo.landing.compare.title': 'Tüm ITpris Verktyg uygulamaları ve karşılaştırmaları | ITpris',
   'seo.landing.compare.description': 'Tüm ITpris Verktyg uygulamaları tek tabloda; Photopea, Acrobat ve QuickBooks gibi araçlarla karşılaştırma bağlantısı, özellikler ve dosya türleri.',
+  'seo.landing.translate.title': 'Tarayıcınızda özel çevirmen: metin ve altyazılar | Translator',
+  'seo.landing.translate.description': 'Metni ve SRT veya VTT altyazılarını cihazınızda, tarayıcının çevirmeni ya da yapay zekâ modeliyle çevirin. Zamanlar ve terimler korunur, hiçbir şey yüklenmez.',
 });

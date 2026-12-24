@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'seo.landing.creativepro.description': 'Photoshop風の写真編集、Illustrator風のベクター描画、動画編集の無料のブラウザー版です。Adobeの製品ではありません。アカウントもインストールも不要です。',
   'seo.landing.compare.title': 'ITpris Verktygのすべてのアプリと、他ツールとの比較 | ITpris',
   'seo.landing.compare.description': 'ITpris Verktygのすべてのアプリを1つの表にまとめました。Photopea、Acrobat、QuickBooksなどのツールとの並べた比較、機能、ファイル形式へのリンクがあります。',
+  'seo.landing.translate.title': 'ブラウザ内のプライベート翻訳: テキストと字幕 | Translator',
+  'seo.landing.translate.description': 'テキストと SRT・VTT 字幕を、ブラウザの翻訳機能または AI モデルで端末上で翻訳します。時間と用語を保ち、何もアップロードされません。',
 });

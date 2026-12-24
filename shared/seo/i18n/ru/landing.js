@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'seo.landing.creativepro.description': 'Бесплатные браузерные альтернативы фоторедактору в духе Photoshop, векторному рисованию в духе Illustrator и видеомонтажу. Не продукты Adobe; без установки.',
   'seo.landing.compare.title': 'Все приложения ITpris Verktyg и их сравнение с другими | ITpris',
   'seo.landing.compare.description': 'Все приложения ITpris Verktyg в одной таблице со ссылкой на сравнение с инструментами вроде Photopea, Acrobat и QuickBooks, их возможностями и типами файлов.',
+  'seo.landing.translate.title': 'Приватный переводчик в браузере: текст и субтитры | Translator',
+  'seo.landing.translate.description': 'Переводите текст и субтитры SRT или VTT на своём устройстве: переводчиком браузера или моделью ИИ. Тайминги и термины сохраняются, ничего не загружается.',
 });

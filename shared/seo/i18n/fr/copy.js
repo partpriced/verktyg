@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'seo.page.how-it-works.title': 'Fonctionnement : fichiers locaux, stockage et réseau | ITpris',
   'seo.page.how-it-works.crumb': 'Fonctionnement',
   'seo.page.how-it-works.description': 'Le fonctionnement des applications ITpris Verktyg : fichiers sur votre appareil, API du navigateur utilisées, chaque requête réseau et comment la vérifier.',
+  'seo.app.translate.title': 'Translator : traducteur privé de texte et de sous-titres | ITpris',
+  'seo.app.translate.description': 'Traduisez texte, Markdown et sous-titres SRT ou VTT dans votre navigateur, temps et glossaire conservés. Rien n’est envoyé.',
 });

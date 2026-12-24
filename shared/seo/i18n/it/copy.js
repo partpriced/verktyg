@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.page.how-it-works.title': 'Come funziona ITpris Verktyg: file locali, spazio e rete | ITpris',
   'seo.page.how-it-works.crumb': 'Come funziona',
   'seo.page.how-it-works.description': 'Come funzionano le app ITpris Verktyg: i file restano sul tuo dispositivo, quali API del browser usano, ogni richiesta di rete e come verificarlo da solo.',
+  'seo.app.translate.title': 'Translator: traduttore privato di testi e sottotitoli | ITpris',
+  'seo.app.translate.description': 'Traduci testo, Markdown e sottotitoli SRT o VTT nel browser, con i tempi mantenuti e un glossario per i tuoi termini. Non si carica nulla.',
 });

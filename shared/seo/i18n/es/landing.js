@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'seo.landing.creativepro.description': 'Alternativas gratis en el navegador para editar fotos al estilo Photoshop, dibujar vectores y editar vídeo. No son de Adobe; sin cuenta ni instalación.',
   'seo.landing.compare.title': 'Todas las apps de ITpris Verktyg y cómo se comparan | ITpris',
   'seo.landing.compare.description': 'Todas las apps de ITpris Verktyg en una tabla, con enlace a su comparativa con herramientas como Photopea, Acrobat o QuickBooks, y sus funciones.',
+  'seo.landing.translate.title': 'Traductor privado en su navegador: texto y subtítulos | Translator',
+  'seo.landing.translate.description': 'Traduzca texto y subtítulos SRT o VTT en su dispositivo con el traductor del navegador o un modelo de IA. Tiempos y términos conservados, nada se sube.',
 });

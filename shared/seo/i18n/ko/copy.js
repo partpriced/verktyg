@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'seo.page.how-it-works.title': 'ITpris Verktyg 작동 방식: 로컬 파일, 저장공간, 네트워크 | ITpris',
   'seo.page.how-it-works.crumb': '작동 방식',
   'seo.page.how-it-works.description': 'ITpris Verktyg 앱의 작동 방식입니다. 파일이 기기에 머무는 방식, 사용하는 브라우저 API, 모든 네트워크 요청, 직접 확인하는 방법을 설명합니다.',
+  'seo.app.translate.title': 'Translator: 텍스트와 자막을 위한 개인 번역기 | ITpris',
+  'seo.app.translate.description': '텍스트, Markdown, SRT·VTT 자막을 브라우저에서 번역합니다. 시간을 유지하고 용어집으로 용어를 관리합니다. 아무것도 업로드되지 않습니다.',
 });

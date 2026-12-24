@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'seo.landing.creativepro.description': 'Kostenlose Browser-Alternativen zur Fotobearbeitung, zum Vektorzeichnen und zur Videobearbeitung. Keine Adobe-Produkte; ohne Konto und Installation.',
   'seo.landing.compare.title': 'Alle Worksuite-Apps im Vergleich mit anderen Werkzeugen | ITpris',
   'seo.landing.compare.description': 'Alle Worksuite-Apps in einer Tabelle, mit Link zum Vergleich mit Photopea, Acrobat und QuickBooks, Funktionen und Dateiformaten.',
+  'seo.landing.translate.title': 'Privater Übersetzer im Browser: Text und Untertitel | Translator',
+  'seo.landing.translate.description': 'Übersetzen Sie Text und SRT- oder VTT-Untertitel auf Ihrem Gerät, mit dem Browser-Übersetzer oder einem KI-Modell. Zeiten und Begriffe bleiben, kein Upload.',
 });

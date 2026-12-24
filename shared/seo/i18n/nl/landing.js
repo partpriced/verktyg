@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.landing.creativepro.description': 'Gratis alternatieven in de browser voor fotobewerking, vectortekenen en videobewerking. Geen Adobe-producten; geen account en geen installatie.',
   'seo.landing.compare.title': 'Alle Worksuite-apps vergeleken met andere tools | ITpris',
   'seo.landing.compare.description': 'Elke Worksuite-app in één tabel, met een link naar de vergelijking naast elkaar met tools als Photopea, Acrobat en QuickBooks, en de bestandstypen.',
+  'seo.landing.translate.title': 'Privévertaler in je browser: tekst en ondertitels | Translator',
+  'seo.landing.translate.description': 'Vertaal tekst en SRT- of VTT-ondertitels op je apparaat met de vertaler van de browser of een AI-model. Tijden en termen behouden, niets geüpload.',
 });

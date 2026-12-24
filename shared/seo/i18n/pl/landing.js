@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'seo.landing.creativepro.description': 'Darmowe alternatywy w przeglądarce dla edycji zdjęć, rysowania wektorowego i montażu wideo. To nie są produkty Adobe; bez konta i instalacji.',
   'seo.landing.compare.title': 'Wszystkie aplikacje ITpris Verktyg i ich porównanie z innymi | ITpris',
   'seo.landing.compare.description': 'Wszystkie aplikacje ITpris Verktyg w jednej tabeli z linkami do porównań z Photopea, Acrobatem czy QuickBooks, ich funkcjami i typami plików.',
+  'seo.landing.translate.title': 'Prywatny tłumacz w przeglądarce: tekst i napisy | Translator',
+  'seo.landing.translate.description': 'Tłumacz tekst oraz napisy SRT lub VTT na swoim urządzeniu, za pomocą tłumacza przeglądarki albo modelu AI. Czasy i terminy zachowane, nic nie jest wysyłane.',
 });

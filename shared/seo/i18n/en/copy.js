@@ -94,6 +94,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.app.transcribe.description': 'Record your voice or add MP3, WAV or video files and get the text on your device with Whisper. Correct it, then save as text, Word or subtitles.',
   'seo.app.speak.title': 'Text to Speech: free text to speech in your browser | ITpris',
   'seo.app.speak.description': 'Paste text or open a PDF, Word or subtitle file and hear it read aloud, each sentence highlighted. Save it as WAV or MP3 on your device. Nothing uploaded.',
+  'seo.app.translate.title': 'Translator: private translator for text and subtitles | ITpris',
+  'seo.app.translate.description': 'Translate text, Markdown and SRT or VTT subtitles in your browser, with the times kept and a glossary for your terms. Nothing is uploaded.',
   'seo.app.recorder.title': 'Screen Recorder: free screen recorder in your browser | ITpris',
   'seo.app.recorder.description': 'Record your screen, a tab, your webcam or microphone, or the screen with your webcam in a corner. Trim it, save as WebM, MP4 or GIF. Nothing uploaded.',
   'seo.app.shrink.title': 'Video Compressor: compress a video to 10 MB for Discord, free | ITpris',

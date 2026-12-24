@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'seo.page.how-it-works.title': 'Як працює ITpris Verktyg: локальні файли, сховище, мережа | ITpris',
   'seo.page.how-it-works.crumb': 'Як це працює',
   'seo.page.how-it-works.description': 'Як працюють застосунки ITpris Verktyg: файли лишаються на вашому пристрої, які API браузера вони використовують, кожен запит до мережі та як перевірити.',
+  'seo.app.translate.title': 'Translator: приватний перекладач тексту й субтитрів | ITpris',
+  'seo.app.translate.description': 'Перекладайте текст, Markdown і субтитри SRT чи VTT у браузері зі збереженням таймінгів і глосарієм для ваших термінів. Нічого не завантажується.',
 });

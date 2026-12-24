@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'seo.page.how-it-works.title': 'Jak działa ITpris Verktyg: pliki lokalnie, pamięć i sieć | ITpris',
   'seo.page.how-it-works.crumb': 'Jak to działa',
   'seo.page.how-it-works.description': 'Jak działają aplikacje ITpris Verktyg: pliki zostają na Twoim urządzeniu, jakich interfejsów przeglądarki używają, każde żądanie sieciowe i jak to sprawdzić.',
+  'seo.app.translate.title': 'Translator: prywatny tłumacz tekstu i napisów | ITpris',
+  'seo.app.translate.description': 'Tłumacz tekst, Markdown oraz napisy SRT lub VTT w przeglądarce, z zachowanymi czasami i słownikiem dla twoich terminów. Nic nie jest wysyłane.',
 });

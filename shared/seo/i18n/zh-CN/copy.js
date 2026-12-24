@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'seo.page.how-it-works.title': 'ITpris Verktyg 的工作原理：本地文件、存储和网络 | ITpris',
   'seo.page.how-it-works.crumb': '工作原理',
   'seo.page.how-it-works.description': 'ITpris Verktyg 应用的工作原理：文件保存在你的设备上，使用哪些浏览器接口，每一次网络请求，以及如何自行检查。',
+  'seo.app.translate.title': 'Translator：文本与字幕的私密翻译工具 | ITpris',
+  'seo.app.translate.description': '在浏览器中翻译文本、Markdown 以及 SRT 或 VTT 字幕，保留时间码，并可用术语表管理你的术语。不会上传任何内容。',
 });

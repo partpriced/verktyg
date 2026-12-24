@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'seo.page.how-it-works.title': 'ITpris Verktygの仕組み：ローカルファイル、保存先、通信 | ITpris',
   'seo.page.how-it-works.crumb': 'このサイトの仕組み',
   'seo.page.how-it-works.description': 'ITpris Verktygのアプリの仕組みです。ファイルは端末に残り、使われるブラウザーのAPI、すべての通信、自分で確認する方法を紹介します。',
+  'seo.app.translate.title': 'Translator: テキストと字幕のためのプライベート翻訳 | ITpris',
+  'seo.app.translate.description': 'テキスト、Markdown、SRT・VTT 字幕をブラウザで翻訳します。時間を保ち、用語は用語集で管理できます。何もアップロードされません。',
 });

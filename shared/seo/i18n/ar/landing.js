@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.landing.creativepro.description': 'بدائل مجانية في متصفحك لتحرير الصور على طراز Photoshop، ورسم المتجهات على طراز Illustrator، ومونتاج الفيديو. ليست منتجات Adobe؛ دون حساب أو تثبيت.',
   'seo.landing.compare.title': 'كل تطبيقات ITpris Verktyg وكيف تقارن كل منها بالأدوات الأخرى | ITpris',
   'seo.landing.compare.description': 'كل تطبيقات ITpris Verktyg في جدول واحد، مع رابط لمقارنتها جنباً إلى جنب بأدوات مثل Photopea وAcrobat وQuickBooks، وميزاتها وأنواع ملفاتها.',
+  'seo.landing.translate.title': 'مترجم خاص داخل متصفحك: نصوص وترجمات | Translator',
+  'seo.landing.translate.description': 'ترجم النصوص وترجمات SRT أو VTT على جهازك بمترجم المتصفح أو بنموذج ذكاء اصطناعي. مع الاحتفاظ بالتوقيت والمصطلحات، دون رفع أي شيء.',
 });

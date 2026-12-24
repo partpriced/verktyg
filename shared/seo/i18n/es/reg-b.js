@@ -242,4 +242,10 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'seo.reg.authenticator.tagline': '¿Tu texto es tlbx a escondidas? Certifícalo.',
   'seo.reg.paint-classic.title': 'Paint Classic: el programa de pintura de 1998',
   'seo.reg.paint-classic.tagline': 'La experiencia de 1998. Todas las herramientas de MS Paint.',
+  'seo.reg.translate.title': 'Traductor privado de texto y subtítulos',
+  'seo.reg.translate.tagline': 'Traduzca texto y subtítulos en su dispositivo. Nada se sube.',
+  'seo.reg.translate.features.0': 'Texto, Markdown y subtítulos (.srt, .vtt) que conservan sus tiempos',
+  'seo.reg.translate.features.1': 'El traductor del navegador, o un modelo de IA en este dispositivo',
+  'seo.reg.translate.features.2': 'Detecta el idioma; un glosario de términos que conservar',
+  'seo.reg.translate.features.3': 'Dos cuadros o línea por línea; copiar, descargar, o ambos idiomas en un archivo',
 });

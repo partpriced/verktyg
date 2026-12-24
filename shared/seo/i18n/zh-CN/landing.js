@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'seo.landing.creativepro.description': '可替代 Photoshop 式照片编辑、Illustrator 式矢量绘图和视频编辑的免费浏览器应用。不是 Adobe 的产品；无需账户，也无需安装。',
   'seo.landing.compare.title': 'ITpris Verktyg 全部应用，以及它们与其他工具的对比 | ITpris',
   'seo.landing.compare.description': '在一张表中列出 ITpris Verktyg 的全部应用，附带与 Photopea、Acrobat、QuickBooks 等工具的并排对比链接，以及它们的功能和文件类型。',
+  'seo.landing.translate.title': '浏览器中的私密翻译：文本与字幕 | Translator',
+  'seo.landing.translate.description': '在你的设备上，借助浏览器翻译器或 AI 模型翻译文本和 SRT 或 VTT 字幕。保留时间码和术语，不会上传任何内容。',
 });
