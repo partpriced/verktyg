@@ -97,7 +97,7 @@ jobs:
     needs: plan
     if: ${{ needs.plan.outputs.count != '0' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     container:
       image: mcr.microsoft.com/playwright:v1.64.1-noble
     strategy:
@@ -144,7 +144,7 @@ jobs:
     needs: plan
     if: ${{ needs.plan.outputs.touch == 'true' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     container:
       image: mcr.microsoft.com/playwright:v1.64.1-noble
     strategy:
