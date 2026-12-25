@@ -22,6 +22,7 @@
   <url><loc>https://verktyg.itpris.se/en/resize/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/upscale/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/watermark/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/compress/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/contacts/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/inventory/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/orders/</loc><lastmod>2026-10-20</lastmod></url>
@@ -38,15 +39,25 @@
   <url><loc>https://verktyg.itpris.se/en/hex/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/eml/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/checksum/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/unzip/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/diff/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/text/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/nodes/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/serials/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/transcribe/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/speak/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/translate/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/recorder/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/shrink/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/audio/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/stems/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/signature/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/qr/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/wheel/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/colors/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/fontcreator/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/trace/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/diagram/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/workflows/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/convert/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/calculator/</loc><lastmod>2026-10-20</lastmod></url>
@@ -61,6 +72,7 @@
   <url><loc>https://verktyg.itpris.se/en/drive/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/code/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/sorter/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/collage/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/gallery/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/3d/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/music/</loc><lastmod>2026-10-20</lastmod></url>
@@ -231,6 +243,7 @@
   <url><loc>https://verktyg.itpris.se/en/apps/resize/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/upscale/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/watermark/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/compress/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/contacts/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/inventory/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/orders/</loc><lastmod>2026-10-20</lastmod></url>
@@ -247,15 +260,25 @@
   <url><loc>https://verktyg.itpris.se/en/apps/hex/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/eml/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/checksum/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/unzip/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/diff/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/text/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/nodes/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/serials/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/transcribe/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/speak/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/translate/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/recorder/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/shrink/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/audio/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/stems/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/signature/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/qr/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/wheel/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/colors/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/fontcreator/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/trace/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/diagram/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/workflows/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/convert/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/calculator/</loc><lastmod>2026-10-20</lastmod></url>
@@ -270,6 +293,7 @@
   <url><loc>https://verktyg.itpris.se/en/apps/drive/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/code/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/sorter/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/apps/collage/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/gallery/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/3d/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/apps/music/</loc><lastmod>2026-10-20</lastmod></url>
@@ -467,6 +491,9 @@
   <url><loc>https://verktyg.itpris.se/en/recorder/record-screen-with-audio/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/recorder/loom-alternative/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/recorder/webcam-recorder/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/shrink/compress-video-for-discord/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/shrink/compress-video-for-email/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/shrink/compress-video-to-8mb/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/colors/contrast-checker/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/colors/color-picker-from-image/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/colors/color-palette-generator/</loc><lastmod>2026-10-25</lastmod></url>
@@ -475,7 +502,29 @@
   <url><loc>https://verktyg.itpris.se/en/fontcreator/handwriting-font/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/fontcreator/fontforge-alternative/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/fontcreator/ttf-to-woff2/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/trace/png-to-svg/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/trace/logo-to-vector/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/diagram/flowchart-maker/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/diagram/mermaid-editor/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/diagram/flowchart-to-png/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/code/open-filemaker-file/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/compress/compress-png/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/compress/compress-jpeg/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/compress/tinypng-alternative/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/wheel/random-name-picker/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/wheel/team-generator/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/wheel/flip-a-coin/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/wheel/dice-roller/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/wheel/random-number-generator/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/unzip/open-rar-file/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/unzip/open-7z-file/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/unzip/make-zip-file/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/translate/translate-subtitles/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/translate/translate-text-offline/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/translate/translate-markdown/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/collage/photo-collage-maker/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/collage/instagram-collage/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://verktyg.itpris.se/en/collage/print-photo-collage/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/all-tools/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/imageeditor/getting-started/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://verktyg.itpris.se/en/imageeditor/layers/</loc><lastmod>2026-10-24</lastmod></url>
