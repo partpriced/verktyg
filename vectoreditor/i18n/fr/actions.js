@@ -91,4 +91,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'vector.act.help_shortcuts': 'Raccourcis clavier',
   'vector.act.help_about': 'À propos de Vector Editor',
   'vector.act.help_commands': 'Rechercher des commandes…',
+  'vector.act.type_on_path': 'Placer sur le tracé',
+  'vector.act.type_release_path': 'Détacher du tracé',
+  'vector.act.type_path_start': 'Commencer sur le tracé…',
+  'vector.act.object_trace': 'Tracé d’image…',
 });

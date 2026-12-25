@@ -35,6 +35,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'ai.chat.from_drive': 'Från Filer…',
   'ai.chat.text_only': '{name}: än så länge går det bara att bifoga textfiler',
   'ai.chat.first_part': 'första 24 000 tecknen',
+  'ai.chat.first_chars': 'första {n} tecknen',
+  'ai.chat.too_long': 'Det här är mer än modellen kan läsa på en gång. Bifoga en kortare fil eller starta en ny chatt.',
   'ai.chat.remove_att': 'Ta bort {name}',
   'ai.chat.load_first': 'Läs in en modell först',
   'ai.chat.allow': 'Tillåt',

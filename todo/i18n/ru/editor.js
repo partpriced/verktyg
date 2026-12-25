@@ -43,4 +43,5 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'todo.ed.del_final': 'Это нельзя отменить.',
   'todo.ed.edit_task': 'Изменить задачу',
   'todo.ed.new_task': 'Новая задача',
+  'todo.ed.del_undo': 'Отмена в следующем сообщении вернёт её.',
 });

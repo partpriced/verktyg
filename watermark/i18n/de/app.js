@@ -114,4 +114,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'watermark.cmd.apply': 'Auf alle anwenden',
   'watermark.cmd.zip': 'Alle herunterladen (ZIP)',
   'watermark.cmd.clear': 'Liste leeren',
+  'watermark.undo.change': 'Das Wasserzeichen ändern',
+  'watermark.undo.group': 'Eine Gruppe ändern',
+  'watermark.undo.undone': 'Rückgängig gemacht: {what}.',
+  'watermark.undo.reset_done': 'Das Wasserzeichen ist wieder auf den Standardwerten',
 });

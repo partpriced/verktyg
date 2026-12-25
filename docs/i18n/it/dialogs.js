@@ -58,6 +58,7 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'docs.ol.last': 'Questa sezione è già l’ultima del suo livello',
   'docs.ol.lowest': 'Titolo 3 è il livello più basso della struttura',
   'docs.ol.top': 'Titolo 1 è già il livello più alto',
+  'docs.ol.new_section': 'Nuova sezione',
   'docs.ol.rename_title': 'Rinomina sezione',
   'docs.ol.rename_label': 'Titolo',
   'docs.ol.delete': 'Elimina sezione',

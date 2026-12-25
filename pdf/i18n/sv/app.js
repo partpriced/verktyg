@@ -124,4 +124,5 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'pdf.app.preview_step1': 'Släpp PDF:er eller bilder',
   'pdf.app.preview_step2': 'Ordna om, sammanfoga, signera eller stämpla sidorna',
   'pdf.app.preview_step3': 'Ladda ned den nya PDF:en',
+  'pdf.app.wait_edit': 'Vänta lite: en ändring av sidan görs fortfarande.',
 });

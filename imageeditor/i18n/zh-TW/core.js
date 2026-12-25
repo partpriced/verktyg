@@ -82,4 +82,9 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'imageeditor.layer.shape_other': '形狀 {n}',
   'imageeditor.layer.auto_enhance': '自動增強 {n}',
   'imageeditor.layer.remove_object': '移除物件 {n}',
+  'imageeditor.core.too_large': '此圖片對此瀏覽器來說太大：{w} × {h} px',
+  'imageeditor.core.too_large_title': '圖片太大',
+  'imageeditor.core.too_large_open': '“{name}”為 {w} × {h} px，超出此瀏覽器單張圖片的容量。要改為以 {sw} × {sh} px 開啟嗎？',
+  'imageeditor.core.open_smaller': '開啟較小版本',
+  'imageeditor.core.size_capped': '已調整為 {w} × {h} px，這是此瀏覽器能處理的最大尺寸',
 });

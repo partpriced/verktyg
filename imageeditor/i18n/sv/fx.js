@@ -1,4 +1,4 @@
-/* Image Editor, Swedish: layer effects, effect presets, the Layer Style dialog, blend modes and masks. Rules: shared/i18n/APPS-HOWTO.md. */
+/* Image Editor, Swedish: layer effects, effect presets, the Layer Style dialog, blend modes, masks and adjustment layers. Rules: shared/i18n/APPS-HOWTO.md. */
 window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.fx.presets': 'Förinställningar',
   'imageeditor.fx.export': 'Exportera…',
@@ -57,4 +57,9 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.layer.step_invert_mask': 'Invertera mask',
   'imageeditor.layer.step_create_clip': 'Skapa urklippsmask',
   'imageeditor.layer.step_release_clip': 'Släpp urklippsmask',
+  'imageeditor.adj.step_new': 'Nytt lager: {name}',
+  'imageeditor.adj.step_edit': 'Ändra {name}',
+  'imageeditor.adj.no_pixels': 'Ett justeringslager har inga pixlar: måla på dess mask för att välja var det verkar',
+  'imageeditor.adj.no_merge_into': 'Ett justeringslager har inga pixlar att slå ihop med',
+  'imageeditor.adj.no_settings': '{name} har inga inställningar att ändra',
 });

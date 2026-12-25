@@ -109,4 +109,10 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'imageeditor.tool.transparent_here': '此处透明：颜色未改变',
   'imageeditor.tool.step_edit_shape': '编辑形状',
   'imageeditor.tool.rasterized_fill': '填充图层已栅格化',
+  'imageeditor.tool.crop_hint': '{w} × {h} px · 按 Enter 裁剪',
+  'imageeditor.tool.tf_mode': '模式',
+  'imageeditor.tool.tf_free': '自由',
+  'imageeditor.tool.tf_skew': '斜切',
+  'imageeditor.tool.tf_distort': '扭曲',
+  'imageeditor.tool.tf_perspective': '透视',
 });

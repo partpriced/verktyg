@@ -50,4 +50,6 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'html2pdf.status.builtin': 'integrato',
   'html2pdf.status.not_opened': 'La finestra di stampa non si è aperta.',
   'html2pdf.cmd.open': 'Apri un file HTML…',
+  'html2pdf.source.attach_files': 'Allega immagini e fogli di stile locali…',
+  'html2pdf.source.clear_files': 'Rimuovi i file allegati',
 });

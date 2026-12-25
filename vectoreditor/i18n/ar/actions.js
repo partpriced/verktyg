@@ -91,4 +91,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'vector.act.help_shortcuts': "اختصارات لوحة المفاتيح",
   'vector.act.help_about': "حول Vector Editor",
   'vector.act.help_commands': "بحث في الأوامر…",
+  'vector.act.type_on_path': "وضع على المسار",
+  'vector.act.type_release_path': "إزالة من المسار",
+  'vector.act.type_path_start': "البدء على المسار…",
+  'vector.act.object_trace': "تتبّع الصورة…",
 });

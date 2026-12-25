@@ -43,4 +43,5 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'todo.ed.del_final': 'Tego nie można cofnąć.',
   'todo.ed.edit_task': 'Edytuj zadanie',
   'todo.ed.new_task': 'Nowe zadanie',
+  'todo.ed.del_undo': 'Cofnij w komunikacie, który się pojawi, przywraca ją.',
 });

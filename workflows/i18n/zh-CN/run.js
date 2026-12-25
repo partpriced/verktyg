@@ -56,4 +56,6 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'workflows.cmd.ai_run_workflow': '工作流：运行工作流',
   'workflows.cmd.ai_save_workflow': '工作流：保存到此浏览器',
   'workflows.cmd.ai_export_workflow': '工作流：导出为 .tlbxflow 文件',
+  'workflows.run.saving_drive': '正在保存第 {i} 个（共 {n} 个）到 Files…',
+  'workflows.run.drive_failed': '已将 {n} 个文件中的 {saved} 个保存到 Files，之后中断：{why}',
 });

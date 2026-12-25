@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'imageeditor.menu.undo_load_selection': '選択範囲を読み込み',
   'imageeditor.menu.solid_color_dots': '単色…',
   'imageeditor.menu.outline_dots': 'アウトライン…',
+  'imageeditor.menu.skew': '傾斜',
+  'imageeditor.menu.perspective': '遠近',
+  'imageeditor.menu.new_adjustment_layer': '新規調整レイヤー',
 });

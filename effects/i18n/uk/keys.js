@@ -30,4 +30,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'effects.undo.delete_keys': 'Видалити ключові кадри',
   'effects.undo.paste_keys': 'Вставити ключові кадри',
   'effects.undo.move_keys': 'Перемістити ключові кадри',
+  'effects.ctx.copy_keys': 'Копіювати ключові кадри',
+  'effects.ctx.delete_keys': 'Видалити ключові кадри',
+  'effects.ctx.add_layer': 'Додати шар',
 });

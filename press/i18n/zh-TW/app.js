@@ -1,5 +1,6 @@
 /* Page Layout, Traditional Chinese (Taiwan): the app shell, the rulers, the status and the notices. Same keys as press/i18n/en/app.js. Terms: shared/i18n/glossary-zh-TW.md. */
 window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
+  'press.app.distribute_three': '請選取三個以上的框架以進行分散',
   'press.app.main_menu': '主選單',
   'press.app.toggle_panels': '顯示或隱藏面板',
   'press.app.control_bar': '控制列',

@@ -109,4 +109,10 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'imageeditor.tool.transparent_here': "Burada saydam: renk değişmedi",
   'imageeditor.tool.step_edit_shape': 'Şekli düzenle',
   'imageeditor.tool.rasterized_fill': 'Dolgu katmanı piksel tabanlı yapıldı',
+  'imageeditor.tool.crop_hint': '{w} × {h} piksel · Kırpmak için Enter',
+  'imageeditor.tool.tf_mode': 'Kip',
+  'imageeditor.tool.tf_free': 'Serbest',
+  'imageeditor.tool.tf_skew': 'Eğ',
+  'imageeditor.tool.tf_distort': 'Bozult',
+  'imageeditor.tool.tf_perspective': 'Perspektif',
 });

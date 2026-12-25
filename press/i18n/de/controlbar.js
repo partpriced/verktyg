@@ -56,6 +56,7 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'press.ctl.fit.center_tip': 'Inhalt zentrieren',
   'press.ctl.fit.stretch': 'Strecken',
   'press.ctl.fit.stretch_tip': 'Inhalt an Rahmen anpassen',
+  'press.ctl.group': 'Gruppieren',
   'press.ctl.wrap': 'Umbruch',
   'press.ctl.wrap.none_tip': 'Kein Textumbruch',
   'press.ctl.wrap.box_tip': 'Text um den Begrenzungsrahmen herum',

@@ -82,4 +82,5 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'pdf.cmd.undo_add_image': 'Resim ekle',
   'pdf.cmd.undo_fill_field': '“{name}” doldur',
   'pdf.cmd.undo_document_info': 'Belge bilgisi',
+  'pdf.cmd.annot_link': 'Bağlantı ekle veya düzenle',
 });

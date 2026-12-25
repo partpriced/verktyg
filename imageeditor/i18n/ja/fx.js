@@ -56,4 +56,9 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'imageeditor.layer.step_invert_mask': 'マスクを反転',
   'imageeditor.layer.step_create_clip': 'クリッピング マスクを作成',
   'imageeditor.layer.step_release_clip': 'クリッピング マスクを解除',
+  'imageeditor.adj.step_new': '新規{name}レイヤー',
+  'imageeditor.adj.step_edit': '{name}を編集',
+  'imageeditor.adj.no_pixels': '調整レイヤーにはピクセルがありません。マスクに描いて適用範囲を指定してください',
+  'imageeditor.adj.no_merge_into': '調整レイヤーには結合先のピクセルがありません',
+  'imageeditor.adj.no_settings': '{name}には変更できる設定がありません',
 });

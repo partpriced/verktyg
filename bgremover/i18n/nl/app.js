@@ -25,6 +25,7 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'cutout.app.no_image': 'Geen afbeelding',
   'cutout.app.local_only': 'Alleen lokaal',
   'cutout.app.choose_images': 'Afbeeldingen kiezen',
+  'cutout.app.choose_files': 'Afbeeldingen of video’s kiezen',
   'cutout.app.try_sample': 'Probeer een voorbeeld',
   'cutout.app.download_fmt': '{fmt} downloaden',
   'cutout.app.export_n_zip': '{n} foto’s exporteren (ZIP)',

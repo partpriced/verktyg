@@ -49,4 +49,6 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'html2pdf.status.builtin': 'встроенный',
   'html2pdf.status.not_opened': 'Окно печати не открылось.',
   'html2pdf.cmd.open': 'Открыть HTML-файл…',
+  'html2pdf.source.attach_files': 'Прикрепить локальные изображения и таблицы стилей…',
+  'html2pdf.source.clear_files': 'Очистить прикреплённые файлы',
 });

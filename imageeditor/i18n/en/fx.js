@@ -1,4 +1,4 @@
-/* Image Editor, English: layer effects, effect presets, the Layer Style dialog, blend modes and masks. Rules: shared/i18n/APPS-HOWTO.md. */
+/* Image Editor, English: layer effects, effect presets, the Layer Style dialog, blend modes, masks and adjustment layers. Rules: shared/i18n/APPS-HOWTO.md. */
 window.TlbxI18n && window.TlbxI18n.add('en', {
   'imageeditor.fx.presets': 'Presets',
   'imageeditor.fx.export': 'Export…',
@@ -57,4 +57,9 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'imageeditor.layer.step_invert_mask': 'Invert Mask',
   'imageeditor.layer.step_create_clip': 'Create Clipping Mask',
   'imageeditor.layer.step_release_clip': 'Release Clipping Mask',
+  'imageeditor.adj.step_new': 'New {name} Layer',
+  'imageeditor.adj.step_edit': 'Edit {name}',
+  'imageeditor.adj.no_pixels': 'An adjustment layer has no pixels: paint on its mask to choose where it applies',
+  'imageeditor.adj.no_merge_into': 'An adjustment layer has no pixels to merge into',
+  'imageeditor.adj.no_settings': '{name} has no settings to change',
 });

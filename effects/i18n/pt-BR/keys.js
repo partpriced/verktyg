@@ -26,4 +26,7 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'effects.undo.delete_keys': 'Excluir quadros-chave',
   'effects.undo.paste_keys': 'Colar quadros-chave',
   'effects.undo.move_keys': 'Mover quadros-chave',
+  'effects.ctx.copy_keys': 'Copiar quadros-chave',
+  'effects.ctx.delete_keys': 'Excluir quadros-chave',
+  'effects.ctx.add_layer': 'Adicionar camada',
 });

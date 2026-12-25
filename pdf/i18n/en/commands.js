@@ -83,4 +83,6 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'pdf.cmd.undo_add_image': 'Add image',
   'pdf.cmd.undo_fill_field': 'Fill “{name}”',
   'pdf.cmd.undo_document_info': 'Document info',
+  // editor/links.js
+  'pdf.cmd.annot_link': 'Add or edit a link',
 });

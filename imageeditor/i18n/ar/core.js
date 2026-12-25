@@ -87,4 +87,9 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'imageeditor.layer.shape_other': "شكل {n}",
   'imageeditor.layer.auto_enhance': "تحسين تلقائي {n}",
   'imageeditor.layer.remove_object': "إزالة كائن {n}",
+  'imageeditor.core.too_large': "هذه الصورة كبيرة جدًا على هذا المتصفح: {w} × {h} بكسل",
+  'imageeditor.core.too_large_title': "الصورة كبيرة جدًا",
+  'imageeditor.core.too_large_open': "“{name}” بحجم {w} × {h} بكسل، أكبر مما يستطيع هذا المتصفح حمله في صورة واحدة. هل تريد فتحها بحجم {sw} × {sh} بكسل بدلًا من ذلك؟",
+  'imageeditor.core.open_smaller': "فتح بحجم أصغر",
+  'imageeditor.core.size_capped': "أُنشئت بحجم {w} × {h} بكسل، وهو أكبر ما يستطيع هذا المتصفح حمله",
 });

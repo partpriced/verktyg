@@ -65,4 +65,5 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'orders.core.status': 'Статус',
   'orders.core.gone': 'этого заказа больше нет',
   'orders.core.only_confirmed': 'выполнить можно только подтверждённый заказ',
+  'orders.core.short': '{name}: на складе {have}, для заказа нужно {need}',
 });

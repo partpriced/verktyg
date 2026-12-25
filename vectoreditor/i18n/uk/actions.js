@@ -92,4 +92,8 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'vector.act.help_shortcuts': 'Сполучення клавіш',
   'vector.act.help_about': 'Про Vector Editor',
   'vector.act.help_commands': 'Пошук команд…',
+  'vector.act.type_on_path': 'Розмістити на контурі',
+  'vector.act.type_release_path': 'Вилучити з контуру',
+  'vector.act.type_path_start': 'Почати на контурі…',
+  'vector.act.object_trace': 'Трасування зображення…',
 });

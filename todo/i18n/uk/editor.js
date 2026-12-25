@@ -43,4 +43,5 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'todo.ed.del_final': 'Цю дію не можна скасувати.',
   'todo.ed.edit_task': 'Редагувати завдання',
   'todo.ed.new_task': 'Нове завдання',
+  'todo.ed.del_undo': 'Скасування в наступному повідомленні поверне її.',
 });

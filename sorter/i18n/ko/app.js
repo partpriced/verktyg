@@ -50,4 +50,7 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'sorter.drop.step2': '넘기기: ↑ 좋아요, ↓ 싫어요, 입력하여 태그 달기',
   'sorter.drop.step3': '남길 사진을 ZIP으로 다운로드하세요',
   'sorter.drop.sample': '샘플 사진 8장으로 체험하기',
+  'sorter.app.saving_drive': 'Files에 저장 중 {i}/{n}…',
+  'sorter.app.drive_failed': '좋아요한 사진 {n}장 중 {saved}장을 {folder}에 Files로 저장했지만 그다음 중단되었습니다: {why}',
+  'sorter.app.zip_failed': 'ZIP을 만들지 못했습니다: {why}',
 });

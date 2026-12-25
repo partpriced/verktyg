@@ -123,4 +123,5 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'pdf.app.preview_step1': 'Déposez des PDF ou des images',
   'pdf.app.preview_step2': 'Réordonnez, fusionnez, signez ou tamponnez les pages',
   'pdf.app.preview_step3': 'Téléchargez le nouveau PDF',
+  'pdf.app.wait_edit': 'Patientez un instant : une modification de la page est encore en cours.',
 });

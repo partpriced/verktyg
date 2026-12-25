@@ -1,5 +1,6 @@
 /* The Page Layout string tables, Arabic: the top bar, the canvas and rulers, and the app's toasts. Same keys as press/i18n/en/app.js. Terms: shared/i18n/glossary-ar.md. */
 window.TlbxI18n && window.TlbxI18n.add('ar', {
+  'press.app.distribute_three': 'اختر ثلاثة إطارات أو أكثر للتوزيع',
   'press.app.main_menu': 'القائمة الرئيسية',
   'press.app.toggle_panels': 'إظهار اللوحات أو إخفاؤها',
   'press.app.control_bar': 'شريط التحكم',

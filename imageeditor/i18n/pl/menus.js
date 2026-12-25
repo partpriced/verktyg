@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'imageeditor.menu.undo_load_selection': 'Wczytaj zaznaczenie',
   'imageeditor.menu.solid_color_dots': 'Jednolity kolor…',
   'imageeditor.menu.outline_dots': 'Obrys…',
+  'imageeditor.menu.skew': 'Pochylenie',
+  'imageeditor.menu.perspective': 'Perspektywa',
+  'imageeditor.menu.new_adjustment_layer': 'Nowa warstwa dopasowania',
 });

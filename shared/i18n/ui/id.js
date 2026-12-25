@@ -52,6 +52,8 @@ window.TlbxI18n && window.TlbxI18n.add('id', {
   'ui.dlg.reset_form_plain': 'Setel ulang formulir ini? Hasil edit Anda akan hilang.',
   'ui.undo.nothing': 'Tidak ada yang bisa diurungkan.',
   'ui.undo.failed': 'Tidak dapat mengurungkan tindakan itu.',
+  'ui.undo.nothing_redo': 'Tidak ada yang bisa diulangi.',
+  'ui.undo.redo_failed': 'Tidak dapat mengulangi tindakan itu.',
   // TlbxFrame and its panel (shared/frame), panel resizing (shared/ui/resize-panel.js), sheets, lists, flow, video
   'ui.frame.panel': 'Panel',
   'ui.frame.list': 'Daftar',
@@ -179,6 +181,8 @@ window.TlbxI18n && window.TlbxI18n.add('id', {
   'ui.intake.refused': '{label} ({n} akan ditolak)',
   // TlbxOuttake (shared/intake/outtake.js): the Open in… menu
   'ui.outtake.opened_in': 'Dibuka di {app}',
+  'ui.outtake.blocked': 'Browser menahan tab baru tetap tertutup. Berkas ada di Files.',
+  'ui.outtake.open': 'Buka {app}',
   'ui.outtake.open_in': 'Buka di {app}',
   'ui.outtake.open_in_dots': 'Buka di…',
   'ui.outtake.save_drive': 'Simpan ke Files…',
@@ -205,6 +209,8 @@ window.TlbxI18n && window.TlbxI18n.add('id', {
   'ui.tabs.new_tip': 'Dokumen baru (Ctrl+T)',
   'ui.tabs.all': 'Semua dokumen terbuka',
   'ui.tabs.close_tip': 'Tutup (Ctrl+W)',
+  'ui.tabs.new_tip_key': 'Dokumen baru ({key})',
+  'ui.tabs.close_tip_key': 'Tutup ({key})',
   'ui.tabs.orig_name': 'Nama asli: {name}',
   'ui.tabs.unsaved': 'perubahan belum disimpan',
   'ui.tabs.doc_name': 'Nama dokumen',

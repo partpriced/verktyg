@@ -82,4 +82,9 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'imageeditor.layer.shape_other': '図形 {n}',
   'imageeditor.layer.auto_enhance': '自動補正 {n}',
   'imageeditor.layer.remove_object': 'オブジェクト削除 {n}',
+  'imageeditor.core.too_large': 'この画像はこのブラウザで扱うには大きすぎます：{w} × {h} px',
+  'imageeditor.core.too_large_title': '画像が大きすぎます',
+  'imageeditor.core.too_large_open': '「{name}」は {w} × {h} px で、このブラウザが1つの画像として扱える大きさを超えています。代わりに {sw} × {sh} px で開きますか？',
+  'imageeditor.core.open_smaller': '小さく開く',
+  'imageeditor.core.size_capped': '{w} × {h} px に縮小しました。このブラウザが扱える最大サイズです',
 });

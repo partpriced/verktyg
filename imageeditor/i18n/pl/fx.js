@@ -59,4 +59,9 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'imageeditor.layer.step_invert_mask': 'Odwróć maskę',
   'imageeditor.layer.step_create_clip': 'Utwórz maskę przycinającą',
   'imageeditor.layer.step_release_clip': 'Zwolnij maskę przycinającą',
+  'imageeditor.adj.step_new': 'Nowa warstwa: {name}',
+  'imageeditor.adj.step_edit': 'Edytuj {name}',
+  'imageeditor.adj.no_pixels': 'Warstwa dopasowania nie ma pikseli: maluj na jej masce, aby wybrać, gdzie działa',
+  'imageeditor.adj.no_merge_into': 'Warstwa dopasowania nie ma pikseli do scalenia',
+  'imageeditor.adj.no_settings': '{name} nie ma ustawień do zmiany',
 });

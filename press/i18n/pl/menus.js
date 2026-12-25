@@ -16,6 +16,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'press.menu.composer': 'Składacz',
   'press.menu.arrange': 'Ułóż',
   'press.menu.fitting': 'Dopasowanie',
+  'press.menu.align': 'Wyrównaj',
+  'press.menu.distribute': 'Rozłóż',
   'press.menu.text_wrap': 'Opływ tekstu',
   'press.menu.theme': 'Motyw',
   'press.menu.hub_unavailable': 'Hub niedostępny',

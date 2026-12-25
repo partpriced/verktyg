@@ -114,4 +114,8 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'watermark.cmd.apply': 'Aplicar a todos',
   'watermark.cmd.zip': 'Descargar todo (ZIP)',
   'watermark.cmd.clear': 'Vaciar la lista',
+  'watermark.undo.change': 'Cambiar la marca de agua',
+  'watermark.undo.group': 'Cambiar un grupo',
+  'watermark.undo.undone': 'Deshecho: {what}.',
+  'watermark.undo.reset_done': 'La marca de agua volvió a los valores predeterminados',
 });

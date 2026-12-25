@@ -86,4 +86,9 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'imageeditor.layer.shape_other': 'Фігура {n}',
   'imageeditor.layer.auto_enhance': 'Автопокращення {n}',
   'imageeditor.layer.remove_object': 'Видалення об’єкта {n}',
+  'imageeditor.core.too_large': 'Це зображення завелике для цього браузера: {w} × {h} пкс',
+  'imageeditor.core.too_large_title': 'Зображення завелике',
+  'imageeditor.core.too_large_open': '«{name}» має розмір {w} × {h} пкс, що більше, ніж цей браузер може втримати в одному зображенні. Відкрити розміром {sw} × {sh} пкс натомість?',
+  'imageeditor.core.open_smaller': 'Відкрити менше',
+  'imageeditor.core.size_capped': 'Створено розміром {w} × {h} пкс, найбільшим, який може втримати цей браузер',
 });

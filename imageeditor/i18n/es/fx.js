@@ -57,4 +57,9 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'imageeditor.layer.step_invert_mask': 'Invertir máscara',
   'imageeditor.layer.step_create_clip': 'Crear máscara de recorte',
   'imageeditor.layer.step_release_clip': 'Liberar máscara de recorte',
+  'imageeditor.adj.step_new': 'Nueva capa {name}',
+  'imageeditor.adj.step_edit': 'Editar {name}',
+  'imageeditor.adj.no_pixels': 'Una capa de ajuste no tiene píxeles: pinta en su máscara para elegir dónde se aplica',
+  'imageeditor.adj.no_merge_into': 'Una capa de ajuste no tiene píxeles en los que fusionarse',
+  'imageeditor.adj.no_settings': '{name} no tiene ajustes que cambiar',
 });

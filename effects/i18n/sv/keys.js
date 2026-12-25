@@ -26,4 +26,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'effects.undo.delete_keys': 'Ta bort nycklar',
   'effects.undo.paste_keys': 'Klistra in nycklar',
   'effects.undo.move_keys': 'Flytta nycklar',
+  'effects.ctx.copy_keys': 'Kopiera nyckelbildrutor',
+  'effects.ctx.delete_keys': 'Ta bort nyckelbildrutor',
+  'effects.ctx.add_layer': 'Lägg till lager',
 });

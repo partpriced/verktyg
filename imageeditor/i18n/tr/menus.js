@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'imageeditor.menu.undo_load_selection': "Seçimi yükle",
   'imageeditor.menu.solid_color_dots': 'Düz renk…',
   'imageeditor.menu.outline_dots': 'Kontur…',
+  'imageeditor.menu.skew': 'Eğ',
+  'imageeditor.menu.perspective': 'Perspektif',
+  'imageeditor.menu.new_adjustment_layer': 'Yeni Ayarlama Katmanı',
 });

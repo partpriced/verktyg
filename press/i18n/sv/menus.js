@@ -16,6 +16,8 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'press.menu.composer': 'Disposition',
   'press.menu.arrange': 'Ordna',
   'press.menu.fitting': 'Anpassning',
+  'press.menu.align': 'Justera',
+  'press.menu.distribute': 'Fördela',
   'press.menu.text_wrap': 'Textombrytning',
   'press.menu.theme': 'Tema',
   'press.menu.hub_unavailable': 'Hub är inte tillgänglig',

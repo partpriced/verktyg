@@ -56,4 +56,9 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'imageeditor.layer.step_invert_mask': '反相蒙版',
   'imageeditor.layer.step_create_clip': '建立剪贴蒙版',
   'imageeditor.layer.step_release_clip': '释放剪贴蒙版',
+  'imageeditor.adj.step_new': '新建{name}图层',
+  'imageeditor.adj.step_edit': '编辑{name}',
+  'imageeditor.adj.no_pixels': '调整图层没有像素：在其蒙版上绘制以选择作用范围',
+  'imageeditor.adj.no_merge_into': '调整图层没有可合并的像素',
+  'imageeditor.adj.no_settings': '{name}没有可更改的设置',
 });

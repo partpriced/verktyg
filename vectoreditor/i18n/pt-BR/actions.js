@@ -91,4 +91,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'vector.act.help_shortcuts': 'Atalhos de teclado',
   'vector.act.help_about': 'Sobre o Vector Editor',
   'vector.act.help_commands': 'Pesquisar comandos…',
+  'vector.act.type_on_path': 'Colocar no caminho',
+  'vector.act.type_release_path': 'Soltar do caminho',
+  'vector.act.type_path_start': 'Começar no caminho…',
+  'vector.act.object_trace': 'Rastreio de imagem…',
 });

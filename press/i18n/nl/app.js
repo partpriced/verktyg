@@ -1,5 +1,6 @@
 /* The Page Layout strings, Dutch: the app shell, rulers, status messages and page hints. Same keys as press/i18n/en/app.js. Terms: shared/i18n/glossary-nl.md. */
 window.TlbxI18n && window.TlbxI18n.add('nl', {
+  'press.app.distribute_three': 'Selecteer drie of meer kaders om te verdelen',
   'press.app.main_menu': 'Hoofdmenu',
   'press.app.toggle_panels': 'Deelvensters tonen of verbergen',
   'press.app.control_bar': 'Bedieningsbalk',

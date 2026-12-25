@@ -69,4 +69,5 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'orders.core.status': 'الحالة',
   'orders.core.gone': 'هذا الطلب لم يعد موجودًا',
   'orders.core.only_confirmed': 'لا يمكن تنفيذ إلا الطلب المؤكد',
+  'orders.core.short': '{name} لديه {have} في المخزون، والطلب يحتاج {need}',
 });

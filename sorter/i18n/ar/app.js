@@ -78,4 +78,7 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'sorter.drop.step2': 'مرّر: ↑ أعجبني، ↓ لم يعجبني، واكتب لإضافة وسم',
   'sorter.drop.step3': 'نزّل المختارات كملف ZIP',
   'sorter.drop.sample': 'جرّبه بـ 8 صور عينة',
+  'sorter.app.saving_drive': 'جارٍ الحفظ في Files: {i} من {n}…',
+  'sorter.app.drive_failed': 'تم حفظ {saved} من أصل {n} صورة إلى Files، في {folder}، ثم توقف: {why}',
+  'sorter.app.zip_failed': 'تعذّر إنشاء ملف ZIP: {why}',
 });

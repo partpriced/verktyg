@@ -54,6 +54,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'biz.ln.custom': 'Custom line (no product)',
   'biz.ln.new_product': '+ New product…',
   'biz.ln.desc': 'Description',
+  'biz.ln.removed': 'Line removed',
   'biz.ln.qty': 'Qty',
   'biz.ln.unit_price': 'Unit price ({currency})',
   'biz.ln.tax': 'Tax %',

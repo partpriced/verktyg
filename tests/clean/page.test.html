@@ -138,6 +138,23 @@
       expect((await H.get(id)).name).toBe('beach.jpg');
     });
 
+    it('a Files that fails (storage full or blocked) is said in a toast, for Save and for Replace original', async () => {
+      const { put, update } = W.TlbxHub, confirm = W.TlbxUI.confirm, before = (await H.get(id)).size;
+      const toast = () => (W.document.querySelector('.sui-toast') || { textContent: '' }).textContent;
+      W.TlbxHub.pickFolder = async () => null;
+      W.TlbxHub.put = async () => { throw new Error('QuotaExceededError'); };
+      W.TlbxHub.update = async () => { throw new Error('QuotaExceededError'); };
+      W.TlbxUI.confirm = async () => true;
+      try {
+        [...W.document.querySelectorAll('.cl-card .cl-acts button')].find((b) => b.textContent.startsWith('Save to Files')).click();
+        await waitFor(() => /Could not save to Files: QuotaExceededError/.test(toast()), { timeout: 5000 });
+        [...W.document.querySelectorAll('.cl-card .cl-acts button')].find((b) => b.textContent === 'Replace original…').click();
+        await waitFor(() => /Could not replace the original in Files: QuotaExceededError/.test(toast()), { timeout: 5000 });
+        expect((await H.get(id)).size).toBe(before);
+        expect(!![...W.document.querySelectorAll('.cl-card .cl-acts button')].find((b) => b.textContent === 'Replace original…')).toBe(true);
+      } finally { Object.assign(W.TlbxHub, { put, update }); W.TlbxUI.confirm = confirm; }
+    });
+
     it('Replace original overwrites the Drive file only after the confirmation', async () => {
       const before = (await H.get(id)).size;
       W.TlbxUI.confirm = async () => false;

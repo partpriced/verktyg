@@ -69,4 +69,6 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'workflows.cmd.ai_run_workflow': 'Сценарії: запустити сценарій',
   'workflows.cmd.ai_save_workflow': 'Сценарії: зберегти в цьому браузері',
   'workflows.cmd.ai_export_workflow': 'Сценарії: експорт у файл .tlbxflow',
+  'workflows.run.saving_drive': 'Збереження {i} з {n} у Files…',
+  'workflows.run.drive_failed': 'Збережено {saved} з {n} файлів у Files, після чого зупинилося: {why}',
 });

@@ -24,4 +24,7 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'effects.undo.delete_keys': '删除关键帧',
   'effects.undo.paste_keys': '粘贴关键帧',
   'effects.undo.move_keys': '移动关键帧',
+  'effects.ctx.copy_keys': '复制关键帧',
+  'effects.ctx.delete_keys': '删除关键帧',
+  'effects.ctx.add_layer': '添加图层',
 });

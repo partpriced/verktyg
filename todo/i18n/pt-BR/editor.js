@@ -41,4 +41,5 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'todo.ed.del_final': 'Isto não pode ser desfeito.',
   'todo.ed.edit_task': 'Editar tarefa',
   'todo.ed.new_task': 'Nova tarefa',
+  'todo.ed.del_undo': 'Desfazer na mensagem seguinte traz de volta.',
 });

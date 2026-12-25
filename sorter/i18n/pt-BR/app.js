@@ -55,4 +55,7 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'sorter.drop.step2': 'Deslize: ↑ curtir, ↓ não curtir, digite para marcar',
   'sorter.drop.step3': 'Baixe as escolhidas em um ZIP',
   'sorter.drop.sample': 'Experimente com 8 fotos de exemplo',
+  'sorter.app.saving_drive': 'Salvando {i} de {n} no Files…',
+  'sorter.app.drive_failed': '{saved} de {n} fotos curtidas salvas no Files, em {folder}, depois parou: {why}',
+  'sorter.app.zip_failed': 'Não foi possível criar o ZIP: {why}',
 });

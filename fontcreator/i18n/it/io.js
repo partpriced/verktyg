@@ -87,4 +87,6 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'fontcreator.sheet.empty_n': '({n} riquadri erano vuoti)',
   'fontcreator.sheet.empty_n#one': '({n} riquadro era vuoto)',
   'fontcreator.sheet.all_empty': 'Tutti i riquadri erano vuoti: scrivi con una penna più scura',
+  'fontcreator.io.unreadable': '{name} non può essere letto come carattere: il file potrebbe essere danneggiato',
+  'fontcreator.store.not_kept': 'Questo browser non ha conservato il tipo di carattere, che potrebbe sparire dopo un ricaricamento. Scarica il progetto per conservarlo.',
 });

@@ -91,4 +91,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'vector.act.help_shortcuts': 'Сочетания клавиш',
   'vector.act.help_about': 'О Vector Editor',
   'vector.act.help_commands': 'Поиск команд…',
+  'vector.act.type_on_path': 'Поместить на контур',
+  'vector.act.type_release_path': 'Убрать с контура',
+  'vector.act.type_path_start': 'Начать на контуре…',
+  'vector.act.object_trace': 'Трассировка изображения…',
 });

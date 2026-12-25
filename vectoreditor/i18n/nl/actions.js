@@ -91,4 +91,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'vector.act.help_shortcuts': 'Sneltoetsen',
   'vector.act.help_about': 'Over Vector Editor',
   'vector.act.help_commands': 'Opdrachten zoeken…',
+  'vector.act.type_on_path': 'Op pad zetten',
+  'vector.act.type_release_path': 'Loshalen van pad',
+  'vector.act.type_path_start': 'Beginnen op het pad…',
+  'vector.act.object_trace': 'Afbeelding traceren…',
 });

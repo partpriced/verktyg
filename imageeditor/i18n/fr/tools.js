@@ -109,4 +109,10 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'imageeditor.tool.transparent_here': 'Transparent à cet endroit : couleur inchangée',
   'imageeditor.tool.step_edit_shape': 'Modifier la forme',
   'imageeditor.tool.rasterized_fill': 'Calque de remplissage rastérisé',
+  'imageeditor.tool.crop_hint': '{w} × {h} px · Entrée pour recadrer',
+  'imageeditor.tool.tf_mode': 'Mode',
+  'imageeditor.tool.tf_free': 'Libre',
+  'imageeditor.tool.tf_skew': 'Inclinaison',
+  'imageeditor.tool.tf_distort': 'Distorsion',
+  'imageeditor.tool.tf_perspective': 'Perspective',
 });

@@ -83,4 +83,9 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'imageeditor.layer.shape_other': 'Forma {n}',
   'imageeditor.layer.auto_enhance': 'Mejora automática {n}',
   'imageeditor.layer.remove_object': 'Quitar objeto {n}',
+  'imageeditor.core.too_large': 'Esta imagen es demasiado grande para este navegador: {w} × {h} px',
+  'imageeditor.core.too_large_title': 'Imagen demasiado grande',
+  'imageeditor.core.too_large_open': '“{name}” mide {w} × {h} px, más de lo que este navegador puede contener en una imagen. ¿Abrirla a {sw} × {sh} px?',
+  'imageeditor.core.open_smaller': 'Abrir más pequeña',
+  'imageeditor.core.size_capped': 'Creada con {w} × {h} px, el máximo que puede contener este navegador',
 });

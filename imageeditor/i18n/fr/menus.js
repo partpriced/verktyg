@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'imageeditor.menu.undo_load_selection': 'Charger la sélection',
   'imageeditor.menu.solid_color_dots': 'Couleur unie…',
   'imageeditor.menu.outline_dots': 'Contour…',
+  'imageeditor.menu.skew': 'Inclinaison',
+  'imageeditor.menu.perspective': 'Perspective',
+  'imageeditor.menu.new_adjustment_layer': 'Nouveau calque de réglage',
 });

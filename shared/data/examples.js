@@ -51,7 +51,7 @@
   function download(kind) {
     const blob = new Blob([csv(kind)], { type: 'text/csv;charset=utf-8' });
     if (g.TlbxUI && g.TlbxUI.download) g.TlbxUI.download(blob, filename(kind));
-    else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = filename(kind); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+    else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = filename(kind); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }   // a minute: iOS reads it after its question
   }
 
   g.TlbxExamples = { kinds, info, csv, filename, download };

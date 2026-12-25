@@ -109,4 +109,10 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'imageeditor.tool.transparent_here': 'ここは透明：色は変わりません',
   'imageeditor.tool.step_edit_shape': '図形を編集',
   'imageeditor.tool.rasterized_fill': '塗りつぶしレイヤーをラスタライズしました',
+  'imageeditor.tool.crop_hint': '{w} × {h} px · Enterで切り抜き',
+  'imageeditor.tool.tf_mode': 'モード',
+  'imageeditor.tool.tf_free': '自由',
+  'imageeditor.tool.tf_skew': '傾斜',
+  'imageeditor.tool.tf_distort': '歪み',
+  'imageeditor.tool.tf_perspective': '遠近',
 });

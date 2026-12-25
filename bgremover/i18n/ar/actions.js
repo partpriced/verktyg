@@ -17,6 +17,7 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'cutout.act.saving_drive': "جارٍ الحفظ في Files",
   'cutout.act.no_workflows': "سير العمل غير متاح هنا",
   'cutout.act.remove_ask': "هل تريد إزالة {what} من قائمة الانتظار؟",
+  'cutout.act.remove_body': 'ستُحذف معها عمليات القص وتعديلات الفرشاة. لا يمكن التراجع عن ذلك.',
   'cutout.act.removing': "جارٍ الإزالة",
   'cutout.act.copy': "نسخ الإعدادات",
   'cutout.act.paste': "لصق الإعدادات",

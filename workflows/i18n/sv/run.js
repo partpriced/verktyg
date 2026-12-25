@@ -60,4 +60,6 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'workflows.cmd.ai_run_workflow': 'Arbetsflöden: kör arbetsflödet',
   'workflows.cmd.ai_save_workflow': 'Arbetsflöden: spara i den här webbläsaren',
   'workflows.cmd.ai_export_workflow': 'Arbetsflöden: exportera som en .tlbxflow-fil',
+  'workflows.run.saving_drive': 'Sparar {i} av {n} i Filer…',
+  'workflows.run.drive_failed': 'Sparade {saved} av {n} filer i Filer, sedan stannade det: {why}',
 });

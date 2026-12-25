@@ -83,4 +83,9 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'imageeditor.layer.shape_other': "Şekil {n}",
   'imageeditor.layer.auto_enhance': "Otomatik iyileştirme {n}",
   'imageeditor.layer.remove_object': "Nesne kaldırma {n}",
+  'imageeditor.core.too_large': "Bu resim bu tarayıcı için çok büyük: {w} × {h} piksel",
+  'imageeditor.core.too_large_title': "Resim çok büyük",
+  'imageeditor.core.too_large_open': "“{name}” {w} × {h} piksel, bu tarayıcının tek bir resimde tutabileceğinden büyük. Bunun yerine {sw} × {sh} piksel olarak açılsın mı?",
+  'imageeditor.core.open_smaller': "Daha küçük aç",
+  'imageeditor.core.size_capped': "{w} × {h} piksel olarak oluşturuldu, bu tarayıcının tutabileceği en büyük boyut",
 });

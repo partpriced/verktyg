@@ -26,4 +26,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'effects.undo.delete_keys': 'Delete keys',
   'effects.undo.paste_keys': 'Paste keys',
   'effects.undo.move_keys': 'Move keys',
+  'effects.ctx.copy_keys': 'Copy keyframes',
+  'effects.ctx.delete_keys': 'Delete keyframes',
+  'effects.ctx.add_layer': 'Add layer',
 });

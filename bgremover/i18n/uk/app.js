@@ -26,6 +26,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'cutout.app.no_image': 'Немає зображення',
   'cutout.app.local_only': 'Лише локально',
   'cutout.app.choose_images': 'Вибрати зображення',
+  'cutout.app.choose_files': 'Вибрати зображення або відео',
   'cutout.app.try_sample': 'Спробувати зразок',
   'cutout.app.download_fmt': 'Завантажити {fmt}',
   'cutout.app.export_n_zip': 'Експортувати {n} зображень (ZIP)',

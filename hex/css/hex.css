@@ -1,16 +1,18 @@
-/* Hex Editor: tokens (light and dark), the header and bars, the info strip, and the byte grid.
+/* Hex Editor: tokens (light and dark), the header and bars, the info strip, and the byte grid. The background, surfaces,
+ * lines, text and accent are the chosen ITpris theme's (--sl-*, set by shared/theme/theme.js; Lime and Classic 98 too),
+ * with the Hex colours as fallbacks; the selection, cursor and column inks stay the Hex ones of the light or dark look.
  * The grid is fixed-height rows in a monospace font. On a phone the header stacks and the grid scrolls sideways. */
 :root {
-  --hx-bg: #0f1116; --hx-panel: #171a22; --hx-line: #262d3a; --hx-fg: #e5e8ee; --hx-dim: #8f9bb4; --hx-faint: #586784;
-  --hx-accent: #ffeae8; --hx-sel: #24482c; --hx-cur: #3d7a2c; --hx-hover: #1e232d; --hx-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --hx-bg: var(--sl-background, #0f1116); --hx-panel: var(--sl-surface, #171a22); --hx-line: var(--sl-border, #262d3a); --hx-fg: var(--sl-text, #e5e8ee); --hx-dim: #8f9bb4; --hx-faint: #586784;
+  --hx-accent: var(--sl-accent, #ffeae8); --hx-sel: #24482c; --hx-cur: #3d7a2c; --hx-hover: #1e232d; --hx-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   --hx-asc: #7fd1ff; --hx-off: #8f9bb4;
 }
 :root:not([data-theme="light"]) { color-scheme: dark; }
 @media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) { --hx-bg: #f5f6f8; --hx-panel: #ffffff; --hx-line: #d4d9e2; --hx-fg: #14171e; --hx-dim: #4a566f; --hx-faint: #7d8ba8; --hx-accent: #c10d00; --hx-sel: #f3dbda; --hx-cur: #dca6a2; --hx-hover: #eceef2; --hx-asc: #0b5c8a; --hx-off: #5c6b8a; }
+  :root:not([data-theme="dark"]) { --hx-bg: var(--sl-background, #f5f6f8); --hx-panel: var(--sl-surface, #ffffff); --hx-line: var(--sl-border, #d4d9e2); --hx-fg: var(--sl-text, #14171e); --hx-dim: #4a566f; --hx-faint: #7d8ba8; --hx-accent: var(--sl-accent, #c10d00); --hx-sel: #f3dbda; --hx-cur: #dca6a2; --hx-hover: #eceef2; --hx-asc: #0b5c8a; --hx-off: #5c6b8a; }
 }
-:root[data-theme="dark"] { --hx-bg: #0f1116; --hx-panel: #171a22; --hx-line: #262d3a; --hx-fg: #e5e8ee; --hx-dim: #8f9bb4; --hx-faint: #586784; --hx-accent: #ffeae8; --hx-sel: #24482c; --hx-cur: #3d7a2c; --hx-hover: #1e232d; --hx-asc: #7fd1ff; --hx-off: #8f9bb4; }
-:root[data-theme="light"] { --hx-bg: #f5f6f8; --hx-panel: #ffffff; --hx-line: #d4d9e2; --hx-fg: #14171e; --hx-dim: #4a566f; --hx-faint: #7d8ba8; --hx-accent: #c10d00; --hx-sel: #f3dbda; --hx-cur: #dca6a2; --hx-hover: #eceef2; --hx-asc: #0b5c8a; --hx-off: #5c6b8a; }
+:root[data-theme="dark"] { --hx-bg: var(--sl-background, #0f1116); --hx-panel: var(--sl-surface, #171a22); --hx-line: var(--sl-border, #262d3a); --hx-fg: var(--sl-text, #e5e8ee); --hx-dim: #8f9bb4; --hx-faint: #586784; --hx-accent: var(--sl-accent, #ffeae8); --hx-sel: #24482c; --hx-cur: #3d7a2c; --hx-hover: #1e232d; --hx-asc: #7fd1ff; --hx-off: #8f9bb4; }
+:root[data-theme="light"] { --hx-bg: var(--sl-background, #f5f6f8); --hx-panel: var(--sl-surface, #ffffff); --hx-line: var(--sl-border, #d4d9e2); --hx-fg: var(--sl-text, #14171e); --hx-dim: #4a566f; --hx-faint: #7d8ba8; --hx-accent: var(--sl-accent, #c10d00); --hx-sel: #f3dbda; --hx-cur: #dca6a2; --hx-hover: #eceef2; --hx-asc: #0b5c8a; --hx-off: #5c6b8a; }
 [hidden] { display: none !important; }
 html, body { height: 100%; margin: 0; }
 body { background: var(--hx-bg); color: var(--hx-fg); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; overflow: hidden; }

@@ -59,4 +59,9 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'imageeditor.layer.step_invert_mask': 'Инвертировать маску',
   'imageeditor.layer.step_create_clip': 'Создать обтравочную маску',
   'imageeditor.layer.step_release_clip': 'Снять обтравочную маску',
+  'imageeditor.adj.step_new': 'Новый слой «{name}»',
+  'imageeditor.adj.step_edit': 'Изменить: {name}',
+  'imageeditor.adj.no_pixels': 'У корректирующего слоя нет пикселей: рисуйте на его маске, чтобы выбрать, где он действует',
+  'imageeditor.adj.no_merge_into': 'У корректирующего слоя нет пикселей для объединения',
+  'imageeditor.adj.no_settings': 'У «{name}» нет настроек для изменения',
 });

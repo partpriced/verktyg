@@ -35,6 +35,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'ai.chat.from_drive': 'From Files…',
   'ai.chat.text_only': '{name}: only text files can be attached for now',
   'ai.chat.first_part': 'first 24k chars',
+  'ai.chat.first_chars': 'first {n} characters',
+  'ai.chat.too_long': 'This is more than the model can read at once. Attach a shorter file, or start a new chat.',
   'ai.chat.remove_att': 'Remove {name}',
   'ai.chat.load_first': 'Load a model first',
   'ai.chat.allow': 'Allow',

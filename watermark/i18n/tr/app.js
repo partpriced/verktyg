@@ -114,4 +114,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'watermark.cmd.apply': "Tümüne uygula",
   'watermark.cmd.zip': "Tümünü indir (ZIP)",
   'watermark.cmd.clear': "Listeyi temizle",
+  'watermark.undo.change': 'Filigranı değiştir',
+  'watermark.undo.group': 'Bir grubu değiştir',
+  'watermark.undo.undone': 'Geri alındı: {what}.',
+  'watermark.undo.reset_done': 'Filigran varsayılan ayarlara döndü',
 });

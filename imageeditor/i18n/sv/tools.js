@@ -109,4 +109,10 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.tool.transparent_here': 'Genomskinligt här: färgen ändrades inte',
   'imageeditor.tool.step_edit_shape': 'Redigera form',
   'imageeditor.tool.rasterized_fill': 'Fyllningslagret rastrerades',
+  'imageeditor.tool.crop_hint': '{w} × {h} px · Enter för att beskära',
+  'imageeditor.tool.tf_mode': 'Läge',
+  'imageeditor.tool.tf_free': 'Fritt',
+  'imageeditor.tool.tf_skew': 'Skeva',
+  'imageeditor.tool.tf_distort': 'Förvräng',
+  'imageeditor.tool.tf_perspective': 'Perspektiv',
 });

@@ -30,6 +30,17 @@
       expect(W().TlbxGuard.hasUnsaved()).toBe(false);
       await W().TlbxHub.remove(S.file.driveId).catch(() => {});
     }, { timeout: 30000 });
+    it('a save that fails (storage full or blocked) says so in a toast and leaves the project unsaved', async () => {
+      const { act, io } = W().TlbxEffects.app, H = W().TlbxHub, put = H.put;
+      act.addLayer('solid', { color: '#0000ff' });
+      H.pickFolder = async () => null;
+      H.put = async () => { throw new Error('QuotaExceededError'); };
+      try {
+        await io.saveDrive();   // resolves: the failure is not an unhandled rejection
+        await waitFor(() => /Could not save to Files: QuotaExceededError/.test((W().document.querySelector('.sui-toast') || {}).textContent || ''), { timeout: 3000 });
+        expect(W().TlbxGuard.hasUnsaved()).toBe(true);
+      } finally { H.put = put; }
+    }, { timeout: 30000 });
   });
   TlbxTest.run({ name: 'Motion Graphics unsaved' });
   </script>

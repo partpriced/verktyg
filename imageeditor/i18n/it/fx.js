@@ -57,4 +57,9 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'imageeditor.layer.step_invert_mask': 'Inverti maschera',
   'imageeditor.layer.step_create_clip': 'Crea maschera di ritaglio',
   'imageeditor.layer.step_release_clip': 'Rilascia maschera di ritaglio',
+  'imageeditor.adj.step_new': 'Nuovo livello {name}',
+  'imageeditor.adj.step_edit': 'Modifica {name}',
+  'imageeditor.adj.no_pixels': 'Un livello di regolazione non ha pixel: dipingi sulla sua maschera per scegliere dove si applica',
+  'imageeditor.adj.no_merge_into': 'Un livello di regolazione non ha pixel in cui unirsi',
+  'imageeditor.adj.no_settings': '{name} non ha impostazioni da modificare',
 });

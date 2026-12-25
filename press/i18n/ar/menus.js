@@ -15,6 +15,8 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'press.menu.composer': 'المُنسِّق',
   'press.menu.arrange': 'ترتيب',
   'press.menu.fitting': 'الملاءمة',
+  'press.menu.align': 'محاذاة',
+  'press.menu.distribute': 'توزيع',
   'press.menu.text_wrap': 'التفاف النص',
   'press.menu.theme': 'السمة',
   'press.menu.hub_unavailable': 'Hub غير متاح',

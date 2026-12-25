@@ -9,6 +9,7 @@ async function runFilter(id, presetParams) {
   if (!L) return;
   if (L.locked) { toast(tr('imageeditor.layer.locked')); return; }
   if (!L.visible) { toast(tr('imageeditor.filter.show_layer_first')); return; }
+  if (L.adj) { toast(tr('imageeditor.adj.no_pixels')); return; }
   if (TE.el) await endTypeEdit();
   if (TRANSFORM.active) commitTransform();
   L = activeLayer();

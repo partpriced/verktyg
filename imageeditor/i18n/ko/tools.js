@@ -109,4 +109,10 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'imageeditor.tool.transparent_here': '여기는 투명합니다: 색은 바뀌지 않습니다',
   'imageeditor.tool.step_edit_shape': '도형 편집',
   'imageeditor.tool.rasterized_fill': '채우기 레이어를 래스터화했습니다',
+  'imageeditor.tool.crop_hint': '{w} × {h} px · Enter로 자르기',
+  'imageeditor.tool.tf_mode': '모드',
+  'imageeditor.tool.tf_free': '자유',
+  'imageeditor.tool.tf_skew': '기울이기',
+  'imageeditor.tool.tf_distort': '왜곡',
+  'imageeditor.tool.tf_perspective': '원근',
 });

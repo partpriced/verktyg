@@ -82,4 +82,9 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'imageeditor.layer.shape_other': '도형 {n}',
   'imageeditor.layer.auto_enhance': '자동 보정 {n}',
   'imageeditor.layer.remove_object': '개체 제거 {n}',
+  'imageeditor.core.too_large': '이 사진은 이 브라우저에서 다루기에 너무 큽니다: {w} × {h} px',
+  'imageeditor.core.too_large_title': '사진이 너무 큽니다',
+  'imageeditor.core.too_large_open': '“{name}”은(는) {w} × {h} px로, 이 브라우저가 한 사진으로 담을 수 있는 크기를 넘습니다. 대신 {sw} × {sh} px로 열까요?',
+  'imageeditor.core.open_smaller': '더 작게 열기',
+  'imageeditor.core.size_capped': '{w} × {h} px로 만들었습니다. 이 브라우저가 담을 수 있는 최대 크기입니다',
 });

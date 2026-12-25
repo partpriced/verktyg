@@ -57,4 +57,9 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'imageeditor.layer.step_invert_mask': 'Inverser le masque',
   'imageeditor.layer.step_create_clip': 'Créer un masque d’écrêtage',
   'imageeditor.layer.step_release_clip': 'Libérer le masque d’écrêtage',
+  'imageeditor.adj.step_new': 'Nouveau calque {name}',
+  'imageeditor.adj.step_edit': 'Modifier {name}',
+  'imageeditor.adj.no_pixels': 'Un calque de réglage n\'a pas de pixels : peignez sur son masque pour choisir où il s\'applique',
+  'imageeditor.adj.no_merge_into': 'Un calque de réglage n\'a pas de pixels à fusionner',
+  'imageeditor.adj.no_settings': '{name} n\'a aucun réglage à modifier',
 });

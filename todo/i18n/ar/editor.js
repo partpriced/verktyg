@@ -45,4 +45,5 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'todo.ed.del_final': 'لا يمكن التراجع عن هذا.',
   'todo.ed.edit_task': 'تعديل المهمة',
   'todo.ed.new_task': 'مهمة جديدة',
+  'todo.ed.del_undo': 'التراجع في الرسالة التالية يعيدها.',
 });

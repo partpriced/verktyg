@@ -54,6 +54,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'biz.ln.custom': 'Egen rad (ingen produkt)',
   'biz.ln.new_product': '+ Ny produkt…',
   'biz.ln.desc': 'Beskrivning',
+  'biz.ln.removed': 'Raden togs bort',
   'biz.ln.qty': 'Antal',
   'biz.ln.unit_price': 'À-pris ({currency})',
   'biz.ln.tax': 'Moms %',

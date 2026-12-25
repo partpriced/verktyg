@@ -1,6 +1,7 @@
 /* Page Layout, Russian (the top bar, the canvas and rulers, and the app's toasts). Same keys as press/i18n/en/app.js.
  * Terms: shared/i18n/glossary-ru.md. */
 window.TlbxI18n && window.TlbxI18n.add('ru', {
+  'press.app.distribute_three': 'Чтобы распределить, выберите не меньше трёх фреймов',
   'press.app.main_menu': 'Главное меню',
   'press.app.toggle_panels': 'Показать или скрыть панели',
   'press.app.control_bar': 'Панель управления',

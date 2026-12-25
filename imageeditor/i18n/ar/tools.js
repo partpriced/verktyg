@@ -109,4 +109,10 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'imageeditor.tool.transparent_here': "شفاف هنا: اللون لم يتغير",
   'imageeditor.tool.step_edit_shape': 'تحرير الشكل',
   'imageeditor.tool.rasterized_fill': 'طبقة التعبئة حُوّلت إلى صورة',
+  'imageeditor.tool.crop_hint': '{w} × {h} بكسل · Enter للقص',
+  'imageeditor.tool.tf_mode': 'الوضع',
+  'imageeditor.tool.tf_free': 'حر',
+  'imageeditor.tool.tf_skew': 'إمالة',
+  'imageeditor.tool.tf_distort': 'تشويه',
+  'imageeditor.tool.tf_perspective': 'منظور',
 });

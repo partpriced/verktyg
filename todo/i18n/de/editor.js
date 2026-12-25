@@ -41,4 +41,5 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'todo.ed.del_final': 'Dies kann nicht rückgängig gemacht werden.',
   'todo.ed.edit_task': 'Aufgabe bearbeiten',
   'todo.ed.new_task': 'Neue Aufgabe',
+  'todo.ed.del_undo': 'Rückgängig in der folgenden Meldung holt sie zurück.',
 });

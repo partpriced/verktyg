@@ -68,4 +68,6 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'workflows.cmd.ai_run_workflow': 'Przepływy pracy: uruchom przepływ',
   'workflows.cmd.ai_save_workflow': 'Przepływy pracy: zapisz w tej przeglądarce',
   'workflows.cmd.ai_export_workflow': 'Przepływy pracy: wyeksportuj jako plik .tlbxflow',
+  'workflows.run.saving_drive': 'Zapisywanie {i} z {n} na Files…',
+  'workflows.run.drive_failed': 'Zapisano {saved} z {n} plików na Files, potem przerwano: {why}',
 });

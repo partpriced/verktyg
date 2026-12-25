@@ -115,4 +115,5 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'pdf.app.preview_step1': 'Zet PDF’s of foto’s neer',
   'pdf.app.preview_step2': 'Herorden, voeg samen, onderteken of stempel de pagina’s',
   'pdf.app.preview_step3': 'Download de nieuwe PDF',
+  'pdf.app.wait_edit': 'Even wachten: er wordt nog een wijziging aan de pagina aangebracht.',
 });

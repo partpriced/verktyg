@@ -82,4 +82,5 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'pdf.cmd.undo_add_image': '画像の追加',
   'pdf.cmd.undo_fill_field': '「{name}」の入力',
   'pdf.cmd.undo_document_info': 'ドキュメント情報',
+  'pdf.cmd.annot_link': 'リンクを追加または編集',
 });

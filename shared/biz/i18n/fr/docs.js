@@ -54,6 +54,7 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'biz.ln.custom': 'Ligne libre (sans produit)',
   'biz.ln.new_product': '+ Nouveau produit…',
   'biz.ln.desc': 'Description',
+  'biz.ln.removed': 'Ligne supprimée',
   'biz.ln.qty': 'Qté',
   'biz.ln.unit_price': 'Prix unitaire ({currency})',
   'biz.ln.tax': 'TVA %',

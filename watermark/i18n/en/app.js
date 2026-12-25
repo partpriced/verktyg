@@ -116,4 +116,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'watermark.cmd.apply': 'Apply to all',
   'watermark.cmd.zip': 'Download all (ZIP)',
   'watermark.cmd.clear': 'Clear the list',
+  'watermark.undo.change': 'Change the watermark',
+  'watermark.undo.group': 'Change a group',
+  'watermark.undo.undone': 'Undone: {what}.',
+  'watermark.undo.reset_done': 'The watermark is back to the defaults',
 });

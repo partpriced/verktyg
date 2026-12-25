@@ -55,4 +55,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'sorter.drop.step2': 'Kaydırın: ↑ beğen, ↓ beğenme, yazarak etiketle',
   'sorter.drop.step3': 'Tuttuklarınızı ZIP olarak indirin',
   'sorter.drop.sample': '8 örnek fotoğrafla deneyin',
+  'sorter.app.saving_drive': '{i}/{n} Files’a kaydediliyor…',
+  'sorter.app.drive_failed': '{n} beğenilen fotoğraftan {saved} tanesi {folder} içinde Files’a kaydedildi, sonra durdu: {why}',
+  'sorter.app.zip_failed': 'ZIP oluşturulamadı: {why}',
 });

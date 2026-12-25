@@ -83,4 +83,9 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.layer.shape_other': 'Form {n}',
   'imageeditor.layer.auto_enhance': 'Autoförbättring {n}',
   'imageeditor.layer.remove_object': 'Ta bort objekt {n}',
+  'imageeditor.core.too_large': 'Bilden är för stor för den här webbläsaren: {w} × {h} px',
+  'imageeditor.core.too_large_title': 'Bilden är för stor',
+  'imageeditor.core.too_large_open': '”{name}” är {w} × {h} px, mer än den här webbläsaren kan rymma i en bild. Öppna den i {sw} × {sh} px i stället?',
+  'imageeditor.core.open_smaller': 'Öppna mindre',
+  'imageeditor.core.size_capped': 'Gjordes {w} × {h} px, det största den här webbläsaren kan rymma',
 });

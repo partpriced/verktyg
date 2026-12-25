@@ -109,4 +109,10 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'imageeditor.tool.transparent_here': 'Hier transparant: kleur ongewijzigd',
   'imageeditor.tool.step_edit_shape': 'Vorm bewerken',
   'imageeditor.tool.rasterized_fill': 'Vullaag gerasterd',
+  'imageeditor.tool.crop_hint': '{w} × {h} px · Enter om bij te snijden',
+  'imageeditor.tool.tf_mode': 'Modus',
+  'imageeditor.tool.tf_free': 'Vrij',
+  'imageeditor.tool.tf_skew': 'Scheef',
+  'imageeditor.tool.tf_distort': 'Vervormen',
+  'imageeditor.tool.tf_perspective': 'Perspectief',
 });

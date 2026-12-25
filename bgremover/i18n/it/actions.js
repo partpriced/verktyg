@@ -14,6 +14,7 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'cutout.act.saving_drive': 'Salvataggio in Files',
   'cutout.act.no_workflows': 'I flussi di lavoro non sono disponibili qui',
   'cutout.act.remove_ask': 'Rimuovere {what} dalla coda?',
+  'cutout.act.remove_body': 'I loro ritagli e le modifiche a pennello vanno con loro. Non si può annullare.',
   'cutout.act.removing': 'Rimozione',
   'cutout.act.copy': 'Copia impostazioni',
   'cutout.act.paste': 'Incolla impostazioni',

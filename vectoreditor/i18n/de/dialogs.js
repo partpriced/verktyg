@@ -78,4 +78,5 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'vector.config.replace': 'Das geöffnete Dokument durch „{name}“ ersetzen?',
   'vector.config.kept': 'das geöffnete Dokument wurde beibehalten',
   'vector.dlg.replace_unsaved': 'Das geöffnete Dokument enthält nicht gespeicherte Änderungen. Trotzdem ersetzen?',
+  'vector.dlg.path_start': 'Wo der Text beginnt, als Prozentsatz der Pfadlänge (0 bis 100)',
 });

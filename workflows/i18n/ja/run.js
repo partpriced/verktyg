@@ -56,4 +56,6 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'workflows.cmd.ai_run_workflow': 'ワークフロー：実行',
   'workflows.cmd.ai_save_workflow': 'ワークフロー：このブラウザーに保存',
   'workflows.cmd.ai_export_workflow': 'ワークフロー：.tlbxflow ファイルとして書き出す',
+  'workflows.run.saving_drive': 'Files に保存中 {i}/{n}…',
+  'workflows.run.drive_failed': '{n} 件中 {saved} 件のファイルを Files に保存しましたが、その後中断しました: {why}',
 });

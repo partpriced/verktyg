@@ -57,4 +57,9 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'imageeditor.layer.step_invert_mask': "Maskeyi ters çevir",
   'imageeditor.layer.step_create_clip': "Kırpma maskesi oluştur",
   'imageeditor.layer.step_release_clip': "Kırpma maskesini bırak",
+  'imageeditor.adj.step_new': "Yeni {name} katmanı",
+  'imageeditor.adj.step_edit': "{name} düzenle",
+  'imageeditor.adj.no_pixels': "Bir ayarlama katmanında piksel yoktur: uygulanacağı yeri seçmek için maskesine boya",
+  'imageeditor.adj.no_merge_into': "Bir ayarlama katmanının birleştirilecek pikseli yok",
+  'imageeditor.adj.no_settings': "{name} değiştirilecek bir ayara sahip değil",
 });

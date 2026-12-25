@@ -54,6 +54,7 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'biz.ln.custom': 'Своя строка (без товара)',
   'biz.ln.new_product': '+ Новый товар…',
   'biz.ln.desc': 'Описание',
+  'biz.ln.removed': 'Строка удалена',
   'biz.ln.qty': 'Кол-во',
   'biz.ln.unit_price': 'Цена за единицу ({currency})',
   'biz.ln.tax': 'Налог, %',

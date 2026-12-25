@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'imageeditor.menu.undo_load_selection': 'Загрузить выделение',
   'imageeditor.menu.solid_color_dots': 'Сплошной цвет…',
   'imageeditor.menu.outline_dots': 'Обводка…',
+  'imageeditor.menu.skew': 'Наклон',
+  'imageeditor.menu.perspective': 'Перспектива',
+  'imageeditor.menu.new_adjustment_layer': 'Новый корректирующий слой',
 });

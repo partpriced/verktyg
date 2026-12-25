@@ -79,4 +79,5 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'pdf.cmd.undo_add_image': 'Añadir imagen',
   'pdf.cmd.undo_fill_field': 'Rellenar «{name}»',
   'pdf.cmd.undo_document_info': 'Información del documento',
+  'pdf.cmd.annot_link': 'Añadir o editar un enlace',
 });

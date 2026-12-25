@@ -60,4 +60,9 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'imageeditor.layer.step_invert_mask': 'Інвертувати маску',
   'imageeditor.layer.step_create_clip': 'Створити маску обтинання',
   'imageeditor.layer.step_release_clip': 'Зняти маску обтинання',
+  'imageeditor.adj.step_new': 'Новий шар «{name}»',
+  'imageeditor.adj.step_edit': 'Редагувати: {name}',
+  'imageeditor.adj.no_pixels': 'Коригувальний шар не має пікселів: малюйте на його масці, щоб вибрати, де він діє',
+  'imageeditor.adj.no_merge_into': 'Коригувальний шар не має пікселів для об\'єднання',
+  'imageeditor.adj.no_settings': '«{name}» не має налаштувань для зміни',
 });

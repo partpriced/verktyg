@@ -34,6 +34,8 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'ai.chat.from_drive': 'Depuis Files…',
   'ai.chat.text_only': '{name} : seuls les fichiers texte peuvent être joints pour l’instant',
   'ai.chat.first_part': 'premiers 24 000 caractères',
+  'ai.chat.first_chars': 'les {n} premiers caractères',
+  'ai.chat.too_long': 'C’est plus que ce que le modèle peut lire d’un coup. Joignez un fichier plus court ou commencez une nouvelle conversation.',
   'ai.chat.remove_att': 'Retirer {name}',
   'ai.chat.load_first': 'Chargez d’abord un modèle',
   'ai.chat.allow': 'Autoriser',

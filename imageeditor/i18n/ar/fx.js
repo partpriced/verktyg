@@ -61,4 +61,9 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'imageeditor.layer.step_invert_mask': "عكس القناع",
   'imageeditor.layer.step_create_clip': "إنشاء قناع قص",
   'imageeditor.layer.step_release_clip': "فك قناع القص",
+  'imageeditor.adj.step_new': "طبقة {name} جديدة",
+  'imageeditor.adj.step_edit': "تعديل {name}",
+  'imageeditor.adj.no_pixels': "طبقة التعديل ليس لها بكسلات: ارسم على قناعها لتحديد مكان تطبيقها",
+  'imageeditor.adj.no_merge_into': "ليس لطبقة التعديل بكسلات للدمج فيها",
+  'imageeditor.adj.no_settings': "{name} ليس لديه إعدادات لتغييرها",
 });

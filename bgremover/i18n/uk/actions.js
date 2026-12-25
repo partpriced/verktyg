@@ -16,6 +16,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'cutout.act.saving_drive': 'Зберігаємо в Files',
   'cutout.act.no_workflows': 'Сценарії тут недоступні',
   'cutout.act.remove_ask': 'Вилучити з черги: {what}?',
+  'cutout.act.remove_body': 'Їхні вирізки та правки пензлем зникнуть разом із ними. Це не можна скасувати.',
   'cutout.act.removing': 'Вилучаємо',
   'cutout.act.copy': 'Копіювати параметри',
   'cutout.act.paste': 'Вставити параметри',

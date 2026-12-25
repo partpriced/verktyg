@@ -65,4 +65,5 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'orders.core.status': 'Статус',
   'orders.core.gone': 'цього замовлення більше не існує',
   'orders.core.only_confirmed': 'виконати можна лише підтверджене замовлення',
+  'orders.core.short': '{name} має {have} в наявності, для замовлення потрібно {need}',
 });

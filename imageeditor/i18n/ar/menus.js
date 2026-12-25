@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'imageeditor.menu.undo_load_selection': "تحميل التحديد",
   'imageeditor.menu.solid_color_dots': 'لون صلب…',
   'imageeditor.menu.outline_dots': 'حد خارجي…',
+  'imageeditor.menu.skew': 'إمالة',
+  'imageeditor.menu.perspective': 'منظور',
+  'imageeditor.menu.new_adjustment_layer': 'طبقة تعديل جديدة',
 });

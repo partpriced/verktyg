@@ -54,6 +54,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'biz.ln.custom': 'Pozycja własna (bez produktu)',
   'biz.ln.new_product': '+ Nowy produkt…',
   'biz.ln.desc': 'Opis',
+  'biz.ln.removed': 'Usunięto pozycję',
   'biz.ln.qty': 'Ilość',
   'biz.ln.unit_price': 'Cena jedn. ({currency})',
   'biz.ln.tax': 'Podatek %',

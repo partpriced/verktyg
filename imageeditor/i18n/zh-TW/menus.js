@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'imageeditor.menu.undo_load_selection': '載入選取範圍',
   'imageeditor.menu.solid_color_dots': '純色…',
   'imageeditor.menu.outline_dots': '外框…',
+  'imageeditor.menu.skew': '傾斜',
+  'imageeditor.menu.perspective': '透視',
+  'imageeditor.menu.new_adjustment_layer': '新增調整圖層',
 });

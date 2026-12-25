@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'imageeditor.menu.undo_load_selection': 'Läs in markering',
   'imageeditor.menu.solid_color_dots': 'Enfärgad…',
   'imageeditor.menu.outline_dots': 'Kontur…',
+  'imageeditor.menu.skew': 'Skeva',
+  'imageeditor.menu.perspective': 'Perspektiv',
+  'imageeditor.menu.new_adjustment_layer': 'Nytt justeringslager',
 });

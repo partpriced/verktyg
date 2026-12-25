@@ -50,4 +50,6 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'html2pdf.status.builtin': 'built-in',
   'html2pdf.status.not_opened': 'The print dialog did not open.',
   'html2pdf.cmd.open': 'Open an HTML file…',
+  'html2pdf.source.attach_files': 'Attach local images and stylesheets…',
+  'html2pdf.source.clear_files': 'Clear attached files',
 });

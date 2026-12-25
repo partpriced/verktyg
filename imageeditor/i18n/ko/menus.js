@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'imageeditor.menu.undo_load_selection': '선택 영역 불러오기',
   'imageeditor.menu.solid_color_dots': '단색…',
   'imageeditor.menu.outline_dots': '외곽선…',
+  'imageeditor.menu.skew': '기울이기',
+  'imageeditor.menu.perspective': '원근',
+  'imageeditor.menu.new_adjustment_layer': '새 보정 레이어',
 });

@@ -61,4 +61,6 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'workflows.cmd.ai_run_workflow': 'İş akışları: iş akışını çalıştır',
   'workflows.cmd.ai_save_workflow': 'İş akışları: bu tarayıcıya kaydet',
   'workflows.cmd.ai_export_workflow': 'İş akışları: .tlbxflow dosyası olarak dışa aktar',
+  'workflows.run.saving_drive': '{i}/{n} Files’a kaydediliyor…',
+  'workflows.run.drive_failed': '{n} dosyadan {saved} tanesi Files’a kaydedildi, sonra durdu: {why}',
 });

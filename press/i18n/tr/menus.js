@@ -15,6 +15,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'press.menu.composer': 'Düzenleyici',
   'press.menu.arrange': 'Sırala',
   'press.menu.fitting': 'Sığdırma',
+  'press.menu.align': 'Hizala',
+  'press.menu.distribute': 'Dağıt',
   'press.menu.text_wrap': 'Metin kaydırma',
   'press.menu.theme': 'Tema',
   'press.menu.hub_unavailable': 'Hub kullanılamıyor',

@@ -128,4 +128,5 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'pdf.app.preview_step1': 'Перетягніть PDF або зображення',
   'pdf.app.preview_step2': 'Переставте, об’єднайте, підпишіть або штампуйте сторінки',
   'pdf.app.preview_step3': 'Завантажте новий PDF',
+  'pdf.app.wait_edit': 'Зачекайте: зміна сторінки ще триває.',
 });

@@ -66,8 +66,8 @@
     });
   };
   const takeVia = (source, input, data) => TlbxIntake.take(input, { to: 'cutout', source, data }).then((s) => s.added.map((a) => a.value && S().get(a.value)).filter(Boolean));
-  /** Open the system file picker (several images at once): the intake's picker. */
-  F.open = () => TlbxIntake.pick({ to: 'cutout', accept: 'image/*' });
+  /** Open the system file picker (several images or videos at once): the intake's picker, with the spec's accept. */
+  F.open = () => TlbxIntake.pick({ to: 'cutout' });
   /** The built-in sample image (a generated Helper goo on a busy background). */
   F.sample = () => TlbxIntake.sample(() => CO.sample.make().then((f) => [f]), { to: 'cutout' });
   /** A file from Files (File ▸ Open from Files, or one another app sent here). rec: a Hub record. */

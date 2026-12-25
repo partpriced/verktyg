@@ -110,4 +110,10 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'imageeditor.tool.transparent_here': 'Тут прозоро: колір не змінено',
   'imageeditor.tool.step_edit_shape': 'Редагування фігури',
   'imageeditor.tool.rasterized_fill': 'Шар заливки растеризовано',
+  'imageeditor.tool.crop_hint': '{w} × {h} пкс · Enter для обрізання',
+  'imageeditor.tool.tf_mode': 'Режим',
+  'imageeditor.tool.tf_free': 'Вільно',
+  'imageeditor.tool.tf_skew': 'Нахил',
+  'imageeditor.tool.tf_distort': 'Спотворення',
+  'imageeditor.tool.tf_perspective': 'Перспектива',
 });

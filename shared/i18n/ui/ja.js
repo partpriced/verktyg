@@ -52,6 +52,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'ui.dlg.reset_form_plain': 'このフォームをリセットしますか？ 編集内容は失われます。',
   'ui.undo.nothing': '元に戻す操作はありません。',
   'ui.undo.failed': '元に戻せませんでした。',
+  'ui.undo.nothing_redo': 'やり直す操作はありません。',
+  'ui.undo.redo_failed': 'やり直せませんでした。',
   // TlbxFrame and its panel (shared/frame), panel resizing (shared/ui/resize-panel.js), sheets, lists, flow, video
   'ui.frame.panel': 'パネル',
   'ui.frame.list': 'リスト',
@@ -179,6 +181,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'ui.intake.refused': '{label} ({n} 件は受け付けられません)',
   // TlbxOuttake (shared/intake/outtake.js): the Open in… menu
   'ui.outtake.opened_in': '{app} で開きました',
+  'ui.outtake.blocked': 'ブラウザが新しいタブを閉じたままにしました。ファイルは Files にあります。',
+  'ui.outtake.open': '{app} を開く',
   'ui.outtake.open_in': '{app} で開く',
   'ui.outtake.open_in_dots': 'このアプリで開く…',
   'ui.outtake.save_drive': 'Files に保存…',
@@ -205,6 +209,8 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'ui.tabs.new_tip': '新規ドキュメント (Ctrl+T)',
   'ui.tabs.all': '開いているすべてのドキュメント',
   'ui.tabs.close_tip': '閉じる (Ctrl+W)',
+  'ui.tabs.new_tip_key': '新規ドキュメント ({key})',
+  'ui.tabs.close_tip_key': '閉じる ({key})',
   'ui.tabs.orig_name': '元の名前: {name}',
   'ui.tabs.unsaved': '未保存の変更があります',
   'ui.tabs.doc_name': 'ドキュメント名',

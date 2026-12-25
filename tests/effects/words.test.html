@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Motion Graphics · reasons and the render status in the page's language</title>
+  <style>body { margin: 0; background: #111; } iframe { width: 1280px; height: 800px; border: 0; }</style>
+</head>
+<body>
+  <iframe id="app" src="../../effects/index.html"></iframe>
+  <script src="../harness.js"></script>
+  <script>
+  // Covers: effects/js/app/io.js, effects/js/app/ai-ops.js
+  const { describe, it, expect, waitFor } = TlbxTest;
+  const f = document.getElementById('app');
+  const W = () => f.contentWindow;
+
+  describe('Motion Graphics in Swedish', () => {
+    it('a file that is not a project or media is refused with a Swedish reason', async () => {
+      await waitFor(() => W() && W().TlbxEffects && W().TlbxEffects.app && W().TlbxIntake, { timeout: 20000 });
+      W().TlbxI18n.set('sv');
+      await waitFor(() => W().TlbxEffects.defs.t('effects.io.open_reason_plain') === 'kan inte öppnas', { timeout: 8000 });
+      const sum = await W().TlbxIntake.take([new (W().File)(['{"x":1}'], 'anteckning.json', { type: 'application/json' })], { to: 'effects' });
+      expect(sum.skipped.map((x) => x.reason)).toEqual(['anteckning.json kan inte öppnas: det är inte ett Effects-projekt']);
+    }, { timeout: 30000 });
+
+    it('the assistant\'s render shows its progress in Swedish in the status line', async () => {
+      const ns = W().TlbxEffects, R = ns.render, real = { renderPng: R.renderPng, download: R.download, formats: R.formats };
+      let seen = '';
+      R.formats = () => [{ id: 'png' }];
+      R.renderPng = async (doc, r) => { r.onProgress(0.5); seen = W().document.getElementById('fx-status').textContent; return new (W().Blob)(['x']); };
+      R.download = () => {};
+      try {
+        const ops = ns.aiOps.create(ns.app);
+        await ops.render({ format: 'png', save: 'download', name: 'Klipp' });
+        expect(seen).toBe('Renderar Klipp-frames.zip: 50 %');
+      } finally { Object.assign(R, real); W().TlbxI18n.set('en'); }
+    }, { timeout: 30000 });
+  });
+  TlbxTest.run({ name: 'Motion Graphics words' });
+  </script>
+</body>
+</html>

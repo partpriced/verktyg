@@ -85,4 +85,9 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'imageeditor.layer.shape_other': 'Фигура {n}',
   'imageeditor.layer.auto_enhance': 'Автоулучшение {n}',
   'imageeditor.layer.remove_object': 'Удаление объекта {n}',
+  'imageeditor.core.too_large': 'Это изображение слишком большое для этого браузера: {w} × {h} пикс.',
+  'imageeditor.core.too_large_title': 'Изображение слишком большое',
+  'imageeditor.core.too_large_open': '«{name}» имеет размер {w} × {h} пикс., больше, чем этот браузер может удержать в одном изображении. Открыть в размере {sw} × {sh} пикс.?',
+  'imageeditor.core.open_smaller': 'Открыть меньше',
+  'imageeditor.core.size_capped': 'Размер {w} × {h} пикс. — максимум, который может удержать этот браузер',
 });

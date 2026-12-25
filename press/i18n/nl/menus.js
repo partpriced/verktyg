@@ -15,6 +15,8 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'press.menu.composer': 'Composer',
   'press.menu.arrange': 'Rangschikken',
   'press.menu.fitting': 'Passend maken',
+  'press.menu.align': 'Uitlijnen',
+  'press.menu.distribute': 'Verdelen',
   'press.menu.text_wrap': 'Tekstomloop',
   'press.menu.theme': 'Thema',
   'press.menu.hub_unavailable': 'Hub niet beschikbaar',

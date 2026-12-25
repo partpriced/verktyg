@@ -41,4 +41,5 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'todo.ed.del_final': 'Bu işlem geri alınamaz.',
   'todo.ed.edit_task': 'Görevi düzenle',
   'todo.ed.new_task': 'Yeni görev',
+  'todo.ed.del_undo': 'Sonraki mesajdaki geri al, onu geri getirir.',
 });

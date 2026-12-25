@@ -60,4 +60,6 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'workflows.cmd.ai_run_workflow': 'Werkstromen: de werkstroom uitvoeren',
   'workflows.cmd.ai_save_workflow': 'Werkstromen: in deze browser opslaan',
   'workflows.cmd.ai_export_workflow': 'Werkstromen: exporteren als .tlbxflow-bestand',
+  'workflows.run.saving_drive': '{i} van {n} opslaan in Files…',
+  'workflows.run.drive_failed': '{saved} van {n} bestanden opgeslagen in Files, daarna gestopt: {why}',
 });

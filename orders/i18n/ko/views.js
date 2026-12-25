@@ -59,4 +59,5 @@ window.TlbxI18n && window.TlbxI18n.add('ko', {
   'orders.core.status': '상태',
   'orders.core.gone': '이 주문은 더 이상 없습니다',
   'orders.core.only_confirmed': '확정된 주문만 처리할 수 있습니다',
+  'orders.core.short': '{name}의 재고는 {have}이고, 주문에는 {need}이 필요합니다',
 });

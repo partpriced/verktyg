@@ -89,4 +89,6 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'fontcreator.sheet.empty_n': '({n} vakjes waren leeg)',
   'fontcreator.sheet.empty_n#one': '({n} vakje was leeg)',
   'fontcreator.sheet.all_empty': 'Alle vakjes waren leeg: schrijf met een donkerdere pen',
+  'fontcreator.io.unreadable': '{name} kon niet als lettertype worden gelezen: het bestand is misschien beschadigd',
+  'fontcreator.store.not_kept': 'Deze browser heeft het lettertype niet bewaard, dus het kan na het herladen weg zijn. Download het project om het te bewaren.',
 });

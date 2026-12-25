@@ -50,4 +50,6 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'html2pdf.status.builtin': 'inbyggd',
   'html2pdf.status.not_opened': 'Utskriftsdialogen öppnades inte.',
   'html2pdf.cmd.open': 'Öppna en HTML-fil…',
+  'html2pdf.source.attach_files': 'Bifoga lokala bilder och stilmallar…',
+  'html2pdf.source.clear_files': 'Rensa bifogade filer',
 });

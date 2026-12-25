@@ -54,6 +54,8 @@ window.TlbxI18n && window.TlbxI18n.add('xh', {
   'ui.dlg.reset_form_plain': 'Seta kwakhona le fomu? Utshintsho lwakho luza kulahleka.',
   'ui.undo.nothing': 'Akukho nto yokubuyela umva.',
   'ui.undo.failed': 'Akukwazekanga ukubuyisela umva oko.',
+  'ui.undo.nothing_redo': 'Akukho nto yokuphinda.',
+  'ui.undo.redo_failed': 'Akukwazekanga ukuphinda oko.',
   // TlbxFrame and its panel (shared/frame), panel resizing (shared/ui/resize-panel.js), sheets, lists, flow, video
   'ui.frame.panel': 'Iphaneli',
   'ui.frame.list': 'Uluhlu',
@@ -185,6 +187,8 @@ window.TlbxI18n && window.TlbxI18n.add('xh', {
   'ui.intake.refused': '{label} (ezi-{n} ziza kwaliwa)',
   // TlbxOuttake (shared/intake/outtake.js): the Open in… menu
   'ui.outtake.opened_in': 'Ivulwe kwi-{app}',
+  'ui.outtake.blocked': 'Isikhangeli sigcine ithebhu entsha ivaliwe. Ifayile ikwi-Tlbx Drive.',
+  'ui.outtake.open': 'Vula i-{app}',
   'ui.outtake.open_in': 'Vula kwi-{app}',
   'ui.outtake.open_in_dots': 'Vula kwi…',
   'ui.outtake.save_drive': 'Gcina kwi-Tlbx Drive…',
@@ -211,6 +215,8 @@ window.TlbxI18n && window.TlbxI18n.add('xh', {
   'ui.tabs.new_tip': 'Uxwebhu olutsha (Ctrl+T)',
   'ui.tabs.all': 'Onke amaxwebhu avuliweyo',
   'ui.tabs.close_tip': 'Vala (Ctrl+W)',
+  'ui.tabs.new_tip_key': 'Uxwebhu olutsha ({key})',
+  'ui.tabs.close_tip_key': 'Vala ({key})',
   'ui.tabs.orig_name': 'Igama lokuqala: {name}',
   'ui.tabs.unsaved': 'utshintsho olungagcinwanga',
   'ui.tabs.doc_name': 'Igama loxwebhu',

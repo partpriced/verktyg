@@ -60,4 +60,6 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'workflows.cmd.ai_run_workflow': 'Workflows: Workflow ausführen',
   'workflows.cmd.ai_save_workflow': 'Workflows: in diesem Browser speichern',
   'workflows.cmd.ai_export_workflow': 'Workflows: als .tlbxflow-Datei exportieren',
+  'workflows.run.saving_drive': 'Speichere {i} von {n} in Files…',
+  'workflows.run.drive_failed': '{saved} von {n} Dateien in Files gespeichert, dann brach es ab: {why}',
 });

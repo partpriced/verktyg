@@ -16,6 +16,8 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'press.menu.composer': 'Компоновщик',
   'press.menu.arrange': 'Порядок',
   'press.menu.fitting': 'Вписывание',
+  'press.menu.align': 'Выровнять',
+  'press.menu.distribute': 'Распределить',
   'press.menu.text_wrap': 'Обтекание текстом',
   'press.menu.theme': 'Тема',
   'press.menu.hub_unavailable': 'Hub недоступен',

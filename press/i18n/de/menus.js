@@ -16,6 +16,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'press.menu.composer': 'Satz',
   'press.menu.arrange': 'Anordnen',
   'press.menu.fitting': 'Einpassen',
+  'press.menu.align': 'Ausrichten',
+  'press.menu.distribute': 'Verteilen',
   'press.menu.text_wrap': 'Textumbruch',
   'press.menu.theme': 'Design',
   'press.menu.hub_unavailable': 'Hub nicht verfügbar',

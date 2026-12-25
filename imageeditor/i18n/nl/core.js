@@ -83,4 +83,9 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'imageeditor.layer.shape_other': 'Vorm {n}',
   'imageeditor.layer.auto_enhance': 'Automatisch verbeterd {n}',
   'imageeditor.layer.remove_object': 'Object verwijderd {n}',
+  'imageeditor.core.too_large': 'Deze afbeelding is te groot voor deze browser: {w} × {h} px',
+  'imageeditor.core.too_large_title': 'Afbeelding te groot',
+  'imageeditor.core.too_large_open': '“{name}” is {w} × {h} px, groter dan deze browser in één afbeelding kan bevatten. Wil je hem in plaats daarvan openen op {sw} × {sh} px?',
+  'imageeditor.core.open_smaller': 'Kleiner openen',
+  'imageeditor.core.size_capped': 'Gemaakt op {w} × {h} px, het grootste formaat dat deze browser aankan',
 });

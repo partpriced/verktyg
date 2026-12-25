@@ -61,4 +61,5 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'orders.core.status': 'Status',
   'orders.core.gone': 'this order no longer exists',
   'orders.core.only_confirmed': 'only a confirmed order can be fulfilled',
+  'orders.core.short': '{name} has {have} on hand, the order needs {need}',
 });

@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'imageeditor.menu.undo_load_selection': '载入选区',
   'imageeditor.menu.solid_color_dots': '纯色…',
   'imageeditor.menu.outline_dots': '轮廓…',
+  'imageeditor.menu.skew': '斜切',
+  'imageeditor.menu.perspective': '透视',
+  'imageeditor.menu.new_adjustment_layer': '新建调整图层',
 });

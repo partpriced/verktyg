@@ -67,4 +67,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'sorter.drop.step2': 'Przesuń: ↑ polub, ↓ nie polub, wpisz, aby otagować',
   'sorter.drop.step3': 'Pobierz zachowane jako ZIP',
   'sorter.drop.sample': 'Wypróbuj na 8 przykładowych zdjęciach',
+  'sorter.app.saving_drive': 'Zapisywanie {i} z {n} na Files…',
+  'sorter.app.drive_failed': 'Zapisano {saved} z {n} polubionych zdjęć na Files, w {folder}, potem przerwano: {why}',
+  'sorter.app.zip_failed': 'Nie udało się utworzyć ZIP: {why}',
 });

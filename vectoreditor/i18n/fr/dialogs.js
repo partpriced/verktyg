@@ -78,4 +78,5 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'vector.config.replace': 'Remplacer le document ouvert par « {name} » ?',
   'vector.config.kept': 'le document ouvert a été conservé',
   'vector.dlg.replace_unsaved': 'Le document ouvert contient des modifications non enregistrées. Le remplacer quand même ?',
+  'vector.dlg.path_start': 'Où le texte commence, en pourcentage de la longueur du tracé (0 à 100)',
 });

@@ -78,4 +78,5 @@ window.TlbxI18n && window.TlbxI18n.add('zh-TW', {
   'vector.config.replace': '要以「{name}」取代目前開啟的文件嗎？',
   'vector.config.kept': '已保留目前開啟的文件',
   'vector.dlg.replace_unsaved': '目前開啟的文件有未儲存的變更。仍要取代嗎？',
+  'vector.dlg.path_start': '文字起始的位置，佔路徑長度的百分比（0 到 100）',
 });

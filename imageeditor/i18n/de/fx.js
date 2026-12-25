@@ -57,4 +57,9 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'imageeditor.layer.step_invert_mask': 'Maske umkehren',
   'imageeditor.layer.step_create_clip': 'Schnittmaske erstellen',
   'imageeditor.layer.step_release_clip': 'Schnittmaske lösen',
+  'imageeditor.adj.step_new': 'Neue Ebene {name}',
+  'imageeditor.adj.step_edit': '{name} bearbeiten',
+  'imageeditor.adj.no_pixels': 'Eine Korrekturebene hat keine Pixel: Male auf ihre Maske, um festzulegen, wo sie wirkt',
+  'imageeditor.adj.no_merge_into': 'Eine Korrekturebene hat keine Pixel, in die sie zusammengeführt werden kann',
+  'imageeditor.adj.no_settings': '{name} hat keine Einstellungen zum Ändern',
 });

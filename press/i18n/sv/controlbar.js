@@ -56,6 +56,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'press.ctl.fit.center_tip': 'Centrera innehåll',
   'press.ctl.fit.stretch': 'Sträck',
   'press.ctl.fit.stretch_tip': 'Passa in innehåll i ram',
+  'press.ctl.group': 'Gruppera',
   'press.ctl.wrap': 'Ombrytning',
   'press.ctl.wrap.none_tip': 'Ingen textombrytning',
   'press.ctl.wrap.box_tip': 'Bryt runt begränsningsram',

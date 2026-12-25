@@ -57,7 +57,7 @@
     });
 
     it('"Remove metadata…" opens Metadata Remover on the file with ?drive=<id>', async () => {
-      opened = []; W.open = (u) => { opened.push(String(u)); return {}; };
+      opened = []; W.open = (u) => { if (u) opened.push(String(u)); return { close() {}, location: { set href(v) { opened.push(String(v)); } } }; };   // a blank tab, then Metadata Remover
       await DR.openInClean(await H.get(orig));
       expect(opened[0]).toContain('/clean/?drive=' + orig);
     });

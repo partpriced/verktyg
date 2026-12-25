@@ -132,4 +132,5 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'pdf.app.preview_step1': 'أفلت ملفات PDF أو الصور',
   'pdf.app.preview_step2': 'أعد ترتيب الصفحات أو ادمجها أو وقّعها أو اختمها',
   'pdf.app.preview_step3': 'نزّل ملف PDF الجديد',
+  'pdf.app.wait_edit': 'انتظر لحظة: ما زال تغيير الصفحة قيد التنفيذ.',
 });

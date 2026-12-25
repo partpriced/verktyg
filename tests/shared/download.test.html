@@ -23,6 +23,16 @@
       expect(clicked[0].name).toBe('a.txt');
       expect(clicked[0].href.startsWith('blob:')).toBe(true);
     });
+    it('TlbxUI.download keeps the object URL for a minute (iOS reads it after its Download? question)', () => {
+      const waits = [], revoked = [], st = window.setTimeout, rv = URL.revokeObjectURL, orig = HTMLAnchorElement.prototype.click;
+      window.setTimeout = (fn, ms) => { waits.push(ms); return st(() => {}, 0); };
+      URL.revokeObjectURL = (u) => revoked.push(u);
+      HTMLAnchorElement.prototype.click = function () {};
+      try { TlbxUI.download(new Blob(['x']), 'b.txt'); } finally { window.setTimeout = st; URL.revokeObjectURL = rv; HTMLAnchorElement.prototype.click = orig; }
+      expect(revoked.length).toBe(0);
+      expect(Math.max(...waits) >= 60000).toBe(true);
+      expect(TlbxUI.REVOKE_MS).toBe(60000);
+    });
     it('Imageeditor, Image to 3D and Motion Graphics hand their files to TlbxUI.download', () => {
       const got = [], orig = TlbxUI.download;
       TlbxUI.download = (blob, name) => got.push(name);

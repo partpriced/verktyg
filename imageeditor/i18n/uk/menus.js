@@ -178,4 +178,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'imageeditor.menu.undo_load_selection': 'Завантажити виділення',
   'imageeditor.menu.solid_color_dots': 'Суцільний колір…',
   'imageeditor.menu.outline_dots': 'Обведення…',
+  'imageeditor.menu.skew': 'Нахил',
+  'imageeditor.menu.perspective': 'Перспектива',
+  'imageeditor.menu.new_adjustment_layer': 'Новий коригувальний шар',
 });

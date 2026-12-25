@@ -177,4 +177,7 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'imageeditor.menu.undo_load_selection': 'Selectie laden',
   'imageeditor.menu.solid_color_dots': 'Effen kleur…',
   'imageeditor.menu.outline_dots': 'Omlijning…',
+  'imageeditor.menu.skew': 'Scheef',
+  'imageeditor.menu.perspective': 'Perspectief',
+  'imageeditor.menu.new_adjustment_layer': 'Nieuwe aanpassingslaag',
 });

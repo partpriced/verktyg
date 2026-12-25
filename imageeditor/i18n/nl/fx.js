@@ -57,4 +57,9 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'imageeditor.layer.step_invert_mask': 'Masker omkeren',
   'imageeditor.layer.step_create_clip': 'Uitknipmasker maken',
   'imageeditor.layer.step_release_clip': 'Uitknipmasker opheffen',
+  'imageeditor.adj.step_new': 'Nieuwe laag {name}',
+  'imageeditor.adj.step_edit': '{name} bewerken',
+  'imageeditor.adj.no_pixels': 'Een aanpassingslaag heeft geen pixels: schilder op het masker om te kiezen waar hij werkt',
+  'imageeditor.adj.no_merge_into': 'Een aanpassingslaag heeft geen pixels om mee samen te voegen',
+  'imageeditor.adj.no_settings': '{name} heeft geen instellingen om te wijzigen',
 });

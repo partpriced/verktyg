@@ -109,4 +109,10 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'imageeditor.tool.transparent_here': 'Здесь прозрачно: цвет не изменён',
   'imageeditor.tool.step_edit_shape': 'Изменение фигуры',
   'imageeditor.tool.rasterized_fill': 'Слой заливки растрирован',
+  'imageeditor.tool.crop_hint': '{w} × {h} пикс. · Enter для кадрирования',
+  'imageeditor.tool.tf_mode': 'Режим',
+  'imageeditor.tool.tf_free': 'Свободно',
+  'imageeditor.tool.tf_skew': 'Наклон',
+  'imageeditor.tool.tf_distort': 'Искажение',
+  'imageeditor.tool.tf_perspective': 'Перспектива',
 });
