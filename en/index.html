@@ -59,7 +59,7 @@
       <img alt="" class="mark" aria-hidden="true" src="brand/mark.svg" width="22" height="21" data-brand-logo="">
       <span class="brand-name" data-brand-name>ITpris Verktyg</span>
     </a>
-    <nav class="tabs" aria-label="Sections">
+    <nav class="tabs" aria-label="Sections" data-i18n-attr="aria-label:home.sections_nav">
       <a class="tab" href="#apps" data-jump data-i18n="nav.apps">Apps</a>
       <a class="tab" href="#status" data-jump data-i18n="nav.status" data-web-only>Status</a>
       <a class="tab" href="settings/" data-i18n="nav.profile">Profile</a>
@@ -97,7 +97,7 @@
         <div id="app-finder" class="finder-host"></div>
       </section>
 
-      <nav class="jump-links" id="jump-links" aria-label="Jump to a section"></nav>
+      <nav class="jump-links" id="jump-links" aria-label="Jump to a section" data-i18n-attr="aria-label:home.jump_nav"></nav>
 
       <section class="workspaces" aria-labelledby="ws-title">
         <h2 id="ws-title" class="ws-title sec-num" data-num="01" data-i18n="home.ws_title">Choose a workspace</h2>
@@ -120,8 +120,8 @@
         </ul>
       </section>
 
-      <section id="apps" class="apps-wrap" aria-label="Apps">
-        <label class="names-switch"><input type="checkbox" id="tlbx-names"> Show the brand names (Video Editor, Image Editor…)</label>
+      <section id="apps" class="apps-wrap" aria-label="Apps" data-i18n-attr="aria-label:nav.apps">
+        <label class="names-switch"><input type="checkbox" id="tlbx-names"> <span data-i18n="home.names_switch">Show the brand names (Video Editor, Image Editor…)</span></label>
         <div id="app-sections"></div>
       </section>
       <div class="promo-slot" data-promo-slot="home" hidden></div><!-- the brand profile's promo line, if any (shared/promo/promo.js) -->
@@ -136,7 +136,7 @@
       <!--profile:savings--><section id="savings" class="shelf savings" aria-labelledby="savings-title"><header class="shelf-head"><h2 id="savings-title" class="sec-num" data-num="04" data-i18n="savings.list.title">Where the number comes from</h2><p data-i18n="savings.list.lede">An estimate for one user at US list prices, excluding taxes and discounts: the paid subscriptions you would otherwise buy for the same work. A subscription that covers several apps here is counted once, apps with a free equivalent are left out, and the homepage rounds the sum down.</p></header><details class="savings-how" id="savings-how"><summary data-i18n="savings.list.open">Every subscription, its price and its source</summary><div class="savings-list" id="savings-list"></div></details></section><!--/profile:savings-->
     </section>
 
-    <section id="view-detector" class="view" aria-label="AI Text Detector" hidden></section><!-- filled by detector/detector.js (home/view.js loads it) -->
+    <section id="view-detector" class="view" aria-label="AI Text Detector" data-i18n-attr="aria-label:home.detector_view" hidden></section><!-- filled by detector/detector.js (home/view.js loads it) -->
   </main>
 
   <footer class="footer">

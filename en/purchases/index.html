@@ -203,7 +203,7 @@
   <script>TlbxPWA.mount();</script>
 <link rel="stylesheet" href="../shared/menubar/menubar.css">
 <script src="../shared/menubar/menubar.js"></script>
-<script>TlbxMenuBar.mount({ app: 'Purchases', menus: { File: () => ['#pNew', '-', 'cmd:biz.sample'], Help: () => ['#purAbout', '#purCmd'] } }); (function (n) { if (n) { n.dataset.i18n = 'purchases.app.name'; if (window.TlbxI18n) TlbxI18n.apply(n.parentNode); } })(document.querySelector('.smb-app'));</script>
+<script>TlbxMenuBar.mount({ app: 'Purchases', menus: { File: () => ['#pNew', '-', 'cmd:purchases.save', 'cmd:purchases.pdf', '-', 'cmd:biz.sample'], Help: () => ['#purAbout', '#purCmd'] } }); (function (n) { if (n) { n.dataset.i18n = 'purchases.app.name'; if (window.TlbxI18n) TlbxI18n.apply(n.parentNode); } })(document.querySelector('.smb-app'));</script>
   <script src="../shell/shell.js"></script>
   <script src="../shared/tour/mount.js" data-app="purchases"></script>
   <script src="../shared/spotlight/spotlight.js"></script>
