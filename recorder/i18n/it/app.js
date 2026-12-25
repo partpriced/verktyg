@@ -29,6 +29,7 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'recorder.app.discard_body': 'È solo in questa scheda. Scaricala o salvala in Files prima per conservarla.',
   'recorder.app.open': 'Apri registrazione…',
   'recorder.app.making': 'Creazione del file…',
+  'recorder.app.making_pct': 'Creazione del file… {pct} %',
   'recorder.app.save_failed': 'Impossibile salvare: {why}',
   'recorder.app.saved_drive': '{name} salvato in Files.',
   'recorder.app.recorded': 'Registrazione di {len}. Taglia se vuoi, poi salvala.',

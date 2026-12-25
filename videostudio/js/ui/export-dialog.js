@@ -113,7 +113,7 @@
     const i = out.info || {};
     TlbxUI.dialog({
       title: U.t('videoedit.exp.export_finished'), cls: 'exp-dlg', onClose: () => setTimeout(() => URL.revokeObjectURL(url), 60000),
-      body: h('div', null, media, h('p', { class: 'sui-p' }, name + ' · ' + U.fmtBytes(out.blob.size) + (i.w ? ' · ' + i.w + '×' + i.h : '') + (i.codec ? ' · ' + i.codec : '') + (i.seconds ? ' · rendered in ' + i.seconds.toFixed(1) + ' s' : ''))),
+      body: h('div', null, media, h('p', { class: 'sui-p' }, name + ' · ' + U.fmtBytes(out.blob.size) + (i.w ? ' · ' + i.w + '×' + i.h : '') + (i.codec ? ' · ' + i.codec : '') + (i.seconds ? ' · ' + U.t('videoedit.exp.rendered_in', { s: i.seconds.toFixed(1) }) : ''))),
       buttons: [window.TlbxHub && !SE.offline ? { label: U.t('videoedit.exp.save_to_tlbx_drive'), act: async () => { await TlbxHub.saveToDrive(out.blob, name); return false; } } : null,
         { label: U.t('videoedit.exp.download'), primary: true, act: () => TlbxUI.download(out.blob, name) }].filter(Boolean)
     });

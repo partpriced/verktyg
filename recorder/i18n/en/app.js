@@ -30,6 +30,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'recorder.app.discard_body': 'It is only in this tab. Download it or save it to Files first to keep it.',
   'recorder.app.open': 'Open recording…',
   'recorder.app.making': 'Making the file…',
+  'recorder.app.making_pct': 'Making the file… {pct} %',
   'recorder.app.save_failed': 'Could not save: {why}',
   'recorder.app.saved_drive': 'Saved {name} to Files.',
   'recorder.app.recorded': 'Recorded {len}. Trim it if you like, then save it.',

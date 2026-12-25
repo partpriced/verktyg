@@ -11,6 +11,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'gallery.menu.disliked': 'Nielubiane',
   'gallery.menu.clear_like': 'Wyczyść ocenę',
   'gallery.menu.add_tag': 'Dodaj znacznik…',
+  'gallery.menu.remove_tag': 'Usuń tag',
   'gallery.menu.add_to_album': 'Dodaj do albumu',
   'gallery.menu.new_album': 'Nowy album…',
   'gallery.menu.remove_from_album': 'Usuń z tego albumu',

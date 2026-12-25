@@ -30,6 +30,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'recorder.app.discard_body': 'Yalnızca bu sekmede. Saklamak için önce indir ya da Files’a kaydet.',
   'recorder.app.open': 'Kaydı aç…',
   'recorder.app.making': 'Dosya oluşturuluyor…',
+  'recorder.app.making_pct': 'Dosya oluşturuluyor… {pct} %',
   'recorder.app.save_failed': 'Kaydedilemedi: {why}',
   'recorder.app.saved_drive': '{name}, Files’a kaydedildi.',
   'recorder.app.recorded': '{len} kaydedildi. İsterseniz kırpın, sonra kaydedin.',

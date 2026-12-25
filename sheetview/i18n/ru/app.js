@@ -14,6 +14,7 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'sheetview.app.commands_label': 'Команды (поиск по всем командам)',
   'sheetview.app.menu': 'Меню',
   'sheetview.app.open_files': 'Открытые файлы',
+  'sheetview.tabs.blank': 'Новый лист',
   'sheetview.app.sheets': 'Листы',
   'sheetview.app.sheet': 'Лист',
   'sheetview.app.empty_title': 'Откройте таблицу, чтобы просмотреть её.',

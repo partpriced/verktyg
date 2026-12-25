@@ -14,6 +14,7 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'sheetview.app.commands_label': 'Opdrachten (zoek in alle opdrachten)',
   'sheetview.app.menu': 'Menu',
   'sheetview.app.open_files': 'Bestanden openen',
+  'sheetview.tabs.blank': 'Nieuw blad',
   'sheetview.app.sheets': 'Bladen',
   'sheetview.app.sheet': 'Blad',
   'sheetview.app.empty_title': 'Open een spreadsheet om hem te bekijken.',

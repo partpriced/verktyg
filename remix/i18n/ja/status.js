@@ -57,4 +57,7 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'remix.config.add_files': 'ファイルを追加…',
   'remix.intake.noun': '写真または動画',
   'remix.intake.music_noun': '音声または動画ファイル',
+  'remix.export.rendering_cut': 'Video Editor でレンダリング中: {pct}%',
+  'remix.export.exported': '{name} を書き出しました。',
+  'remix.export.exported_drive': '{name} を Files に書き出しました。',
 });

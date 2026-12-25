@@ -60,4 +60,7 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'remix.config.add_files': 'Adicionar arquivos…',
   'remix.intake.noun': 'uma imagem ou vídeo',
   'remix.intake.music_noun': 'um arquivo de áudio ou vídeo',
+  'remix.export.rendering_cut': 'Renderizando no Video Editor: {pct}%',
+  'remix.export.exported': '{name} exportado.',
+  'remix.export.exported_drive': '{name} exportado para o Files.',
 });

@@ -61,4 +61,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'remix.config.add_files': 'Dosya ekle…',
   'remix.intake.noun': 'bir resim ya da video',
   'remix.intake.music_noun': 'bir ses ya da video dosyası',
+  'remix.export.rendering_cut': 'Video Editor’ta işleniyor: {pct}%',
+  'remix.export.exported': '{name} dışa aktarıldı.',
+  'remix.export.exported_drive': '{name} Files’a dışa aktarıldı.',
 });

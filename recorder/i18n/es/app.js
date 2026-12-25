@@ -29,6 +29,7 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'recorder.app.discard_body': 'Solo está en esta pestaña. Descárgala o guárdala antes en Files para conservarla.',
   'recorder.app.open': 'Abrir grabación…',
   'recorder.app.making': 'Creando el archivo…',
+  'recorder.app.making_pct': 'Creando el archivo… {pct} %',
   'recorder.app.save_failed': 'No se pudo guardar: {why}',
   'recorder.app.saved_drive': 'Se guardó {name} en Files.',
   'recorder.app.recorded': 'Grabado {len}. Recórtala si quieres y luego guárdala.',

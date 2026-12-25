@@ -10,6 +10,7 @@ import { createView } from './view.js';
 import { exportItems, exportFile } from './export.js';
 import { STYLES, PALETTES, loadAppearance, saveAppearance } from './appearance.js';
 import { mountPanel } from './panel.js';
+import { mountTabs } from './tabs.js';
 
 const $ = (id) => document.getElementById(id);
 const toast = (msg) => { if (window.TlbxUI) window.TlbxUI.toast(msg); };
@@ -173,14 +174,16 @@ async function boot() {
   TlbxHub.register('sheetview');
   registerIntake();
   view = createView(store, {
-    empty: $('sv-empty'), view: $('sv-view'), grid: $('sv-grid'), docs: $('sv-docs'), sheets: $('sv-sheets'),
+    empty: $('sv-empty'), view: $('sv-view'), grid: $('sv-grid'), sheets: $('sv-sheets'),
     name: $('sv-name'), status: $('sv-status'), clear: $('sv-clear'),
   }, appearance);
   wireHeader();
   side = mountPanel({ has: () => !!store.doc() });   // the panel on the right, Export at its foot (panel.js)
   wireDrop();
   registerCommands();
-  window.TlbxSheetView = { open: (files) => window.TlbxIntake.take(Array.from(files), { to: 'sheetview' }), store };
+  const tabs = mountTabs(store, $('sv-docs'));   // the open files as document tabs, back after a reload (tabs.js)
+  window.TlbxSheetView = { open: (files) => window.TlbxIntake.take(Array.from(files), { to: 'sheetview' }), store, tabs };
+  if (tabs) { try { await tabs.restore(); } catch (e) { console.warn('Spreadsheet Viewer: tabs not restored', e); } }
   view.render();
   if (window.TlbxI18n && window.TlbxI18n.on) window.TlbxI18n.on(() => view.render());   // tabs and status line
   try { await window.TlbxIntake.launch({ to: 'sheetview' }); } catch (e) { toast(t('sheetview.toast.open_failed', { msg: e.message })); }

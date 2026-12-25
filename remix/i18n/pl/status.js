@@ -66,4 +66,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'remix.config.add_files': 'Dodaj pliki…',
   'remix.intake.noun': 'zdjęcie lub wideo',
   'remix.intake.music_noun': 'plik audio lub wideo',
+  'remix.export.rendering_cut': 'Renderowanie w Video Editor: {pct}%',
+  'remix.export.exported': 'Wyeksportowano {name}.',
+  'remix.export.exported_drive': 'Wyeksportowano {name} do Files.',
 });

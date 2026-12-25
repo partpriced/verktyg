@@ -73,4 +73,7 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'remix.config.add_files': 'إضافة ملفات…',
   'remix.intake.noun': 'صورة أو فيديو',
   'remix.intake.music_noun': 'ملف صوت أو فيديو',
+  'remix.export.rendering_cut': 'جارٍ التصيير في Video Editor: {pct}%',
+  'remix.export.exported': 'تم تصدير {name}.',
+  'remix.export.exported_drive': 'تم تصدير {name} إلى Files.',
 });

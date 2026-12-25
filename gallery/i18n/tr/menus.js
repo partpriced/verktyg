@@ -11,6 +11,7 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'gallery.menu.disliked': 'Beğenilmedi',
   'gallery.menu.clear_like': 'Beğeniyi ya da beğenmemeyi temizle',
   'gallery.menu.add_tag': 'Etiket ekle…',
+  'gallery.menu.remove_tag': 'Etiketi kaldır',
   'gallery.menu.add_to_album': 'Albüme ekle',
   'gallery.menu.new_album': 'Yeni albüm…',
   'gallery.menu.remove_from_album': 'Bu albümden çıkar',

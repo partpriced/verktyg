@@ -60,4 +60,7 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'remix.config.add_files': 'Lägg till filer…',
   'remix.intake.noun': 'en bild eller video',
   'remix.intake.music_noun': 'en ljud- eller videofil',
+  'remix.export.rendering_cut': 'Renderar i Video Editor: {pct}%',
+  'remix.export.exported': 'Exporterade {name}.',
+  'remix.export.exported_drive': 'Exporterade {name} till Filer.',
 });

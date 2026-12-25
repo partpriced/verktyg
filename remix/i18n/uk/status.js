@@ -68,4 +68,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'remix.config.add_files': 'Додати файли…',
   'remix.intake.noun': 'зображення або відео',
   'remix.intake.music_noun': 'аудіо- або відеофайл',
+  'remix.export.rendering_cut': 'Рендер у Video Editor: {pct}%',
+  'remix.export.exported': 'Експортовано {name}.',
+  'remix.export.exported_drive': 'Експортовано {name} у Files.',
 });

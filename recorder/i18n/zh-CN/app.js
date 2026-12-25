@@ -29,6 +29,7 @@ window.TlbxI18n && window.TlbxI18n.add('zh-CN', {
   'recorder.app.discard_body': '它只在这个标签页中。要保留，请先下载或保存到 Files。',
   'recorder.app.open': '打开录制内容…',
   'recorder.app.making': '正在生成文件…',
+  'recorder.app.making_pct': '正在生成文件… {pct}%',
   'recorder.app.save_failed': '无法保存：{why}',
   'recorder.app.saved_drive': '已将 {name} 保存到 Files。',
   'recorder.app.recorded': '已录制 {len}。如需要可先修剪，然后保存。',

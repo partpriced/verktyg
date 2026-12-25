@@ -13,6 +13,7 @@ window.TlbxI18n && window.TlbxI18n.add('fr', {
   'sheetview.app.commands_label': 'Commandes (rechercher parmi toutes les commandes)',
   'sheetview.app.menu': 'Menu',
   'sheetview.app.open_files': 'Ouvrir des fichiers',
+  'sheetview.tabs.blank': 'Nouvelle feuille',
   'sheetview.app.sheets': 'Feuilles',
   'sheetview.app.sheet': 'Feuille',
   'sheetview.app.empty_title': 'Ouvrez un tableur pour le parcourir.',

@@ -30,6 +30,7 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'recorder.app.discard_body': 'Він лише в цій вкладці. Щоб зберегти, спершу завантажте його або збережіть у Files.',
   'recorder.app.open': 'Відкрити запис…',
   'recorder.app.making': 'Створюємо файл…',
+  'recorder.app.making_pct': 'Створюємо файл… {pct} %',
   'recorder.app.save_failed': 'Не вдалося зберегти: {why}',
   'recorder.app.saved_drive': '{name} збережено в Files.',
   'recorder.app.recorded': 'Записано: {len}. За бажання обріжте, а потім збережіть.',

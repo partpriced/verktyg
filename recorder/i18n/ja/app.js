@@ -29,6 +29,7 @@ window.TlbxI18n && window.TlbxI18n.add('ja', {
   'recorder.app.discard_body': 'このタブにしかありません。残すには先にダウンロードするか、Files に保存してください。',
   'recorder.app.open': '録画を開く…',
   'recorder.app.making': 'ファイルを作成中…',
+  'recorder.app.making_pct': 'ファイルを作成中… {pct}%',
   'recorder.app.save_failed': '保存できませんでした：{why}',
   'recorder.app.saved_drive': '{name} を Files に保存しました。',
   'recorder.app.recorded': '{len} を録画しました。必要に応じてトリミングしてから保存してください。',

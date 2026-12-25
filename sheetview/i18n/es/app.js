@@ -13,6 +13,7 @@ window.TlbxI18n && window.TlbxI18n.add('es', {
   'sheetview.app.commands_label': 'Comandos (buscar en todos los comandos)',
   'sheetview.app.menu': 'Menú',
   'sheetview.app.open_files': 'Abrir archivos',
+  'sheetview.tabs.blank': 'Nueva hoja',
   'sheetview.app.sheets': 'Hojas',
   'sheetview.app.sheet': 'Hoja',
   'sheetview.app.empty_title': 'Abre una hoja de cálculo para verla.',

@@ -30,6 +30,7 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'recorder.app.discard_body': 'Jest tylko w tej karcie. Aby go zachować, najpierw pobierz go lub zapisz na Files.',
   'recorder.app.open': 'Otwórz nagranie…',
   'recorder.app.making': 'Tworzenie pliku…',
+  'recorder.app.making_pct': 'Tworzenie pliku… {pct} %',
   'recorder.app.save_failed': 'Nie udało się zapisać: {why}',
   'recorder.app.saved_drive': 'Zapisano {name} na Files.',
   'recorder.app.recorded': 'Nagrano {len}. Jeśli chcesz, przytnij je, a potem zapisz.',

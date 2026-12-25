@@ -15,6 +15,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'sheetview.app.commands_label': 'Commands (search every command)',
   'sheetview.app.menu': 'Menu',
   'sheetview.app.open_files': 'Open files',
+  'sheetview.tabs.blank': 'New tab',
   'sheetview.app.sheets': 'Sheets',
   'sheetview.app.sheet': 'Sheet',
   'sheetview.app.empty_title': 'Open a spreadsheet to browse it.',
