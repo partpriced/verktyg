@@ -82,7 +82,7 @@
   function boot() {
     bar = g.TlbxAppBar.mount($('sp-bar'), { home: '../', title: 'Text to Speech', subtitle: t('speak.app.subtitle'), actions: [], menu: [] });   // i18n-ignore: the app's own name
     frame = g.TlbxFrame.mount($('sp-main'), { list: null, view: $('sp-view'), panel: $('sp-panel'), panelLabel: 'speak.app.settings',
-      storageKey: 'speak', phone: '(max-width: 860px)', phoneButton: false, width: 320, min: 280, max: 480 });
+      storageKey: 'speak', command: false, phone: '(max-width: 860px)', phoneButton: false, width: 320, min: 280, max: 480 });
     side = g.TlbxFrame.panel($('sp-panel'), { title: t('speak.app.panel') });
     const groups = [...document.querySelectorAll('#sp-settings > .sp-group')];
     const sections = () => side.render(groups.map((gr) => ({ key: gr.dataset.key, title: t(gr.dataset.key), settings: gr })));

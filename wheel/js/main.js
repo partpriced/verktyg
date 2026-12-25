@@ -69,7 +69,7 @@
       actions: [{ id: 'open', label: t('wheel.app.open'), icon: 'open', onClick: () => g.TlbxIntake.pick({ to: 'wheel' }) }], menu: [],
     });
     frame = g.TlbxFrame.mount($('wh-main'), { list: null, view: $('wh-view'), panel: $('wh-panel'), panelLabel: 'ui.settings',
-      storageKey: 'wheel', phone: '(max-width: 860px)', phoneButton: false, width: 340, min: 280, max: 520 });
+      storageKey: 'wheel', command: false, phone: '(max-width: 860px)', phoneButton: false, width: 340, min: 280, max: 520 });
     g.WH.io.register();
     // a link's tab, then its list (the address wins over this browser's copy)
     const U = g.TlbxUrlState, linkTool = U ? U.get('tool', '') : '';

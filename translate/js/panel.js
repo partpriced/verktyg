@@ -7,7 +7,7 @@
   const T = g.TlbxTranslate, U = T.util, S = T.state, $ = U.$, t = U.t;
   const frame = g.TlbxFrame.mount($('tl-main'), {
     list: null, view: $('tl-work'), panel: $('tl-panel'), phone: '(max-width: 900px)', panelLabel: 'ui.settings',
-    storageKey: 'translate', phoneButton: false, width: 320, min: 270, max: 520,
+    storageKey: 'translate', command: false, phoneButton: false, width: 320, min: 270, max: 520,
   });
   const side = g.TlbxFrame.panel($('tl-panel'), { title: t('translate.panel.title') });
   function sections() {
