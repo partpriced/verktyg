@@ -10,7 +10,7 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'unzip.err.password': '{name} needs a password.',
   'unzip.err.badpass': 'That password does not open {name}.',
   'unzip.err.encrypted': '{name} is encrypted in a way Archive Extractor cannot open yet (an encrypted 7z or RAR).',
-  'unzip.err.unknown': '{name} is not an archive Archive Extractor knows. It opens ZIP, RAR, 7z, TAR, GZ, BZ2, XZ, CAB, ISO and more.',
+  'unzip.err.unknown': '{name} is not an archive format this tool knows. It opens ZIP, RAR, 7z, TAR, GZ, BZ2, XZ, CAB, ISO and more.',
   'unzip.err.zstd': '{name} is compressed with Zstandard (.zst), which Archive Extractor cannot open yet.',
   'unzip.err.dmg': '{name} is a Mac disk image (.dmg). Open it on a Mac: Archive Extractor does not read disk images.',
   'unzip.err.crc': '{name} came out different from what the archive says (its checksum does not match), so the archive is damaged.',
