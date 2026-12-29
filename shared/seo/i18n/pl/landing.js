@@ -162,4 +162,6 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'seo.landing.compare.description': 'Wszystkie aplikacje ITpris Verktyg w jednej tabeli z linkami do porównań z Photopea, Acrobatem czy QuickBooks, ich funkcjami i typami plików.',
   'seo.landing.translate.title': 'Prywatny tłumacz w przeglądarce: tekst i napisy | Translator',
   'seo.landing.translate.description': 'Tłumacz tekst oraz napisy SRT lub VTT na swoim urządzeniu, za pomocą tłumacza przeglądarki albo modelu AI. Czasy i terminy zachowane, nic nie jest wysyłane.',
+  'seo.landing.calendar-maker.title': 'Darmowy kreator kalendarzy do druku ze świętami | ITpris',
+  'seo.landing.calendar-maker.description': 'Twórz kalendarze miesięczne, roczne, tygodniowe i planery ścienne ze swoimi zdjęciami i świętami, a potem pobierz PDF do druku. Bez znaku wodnego.',
 });

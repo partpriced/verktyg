@@ -162,4 +162,6 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.landing.compare.description': 'Elke Worksuite-app in één tabel, met een link naar de vergelijking naast elkaar met tools als Photopea, Acrobat en QuickBooks, en de bestandstypen.',
   'seo.landing.translate.title': 'Privévertaler in je browser: tekst en ondertitels | Translator',
   'seo.landing.translate.description': 'Vertaal tekst en SRT- of VTT-ondertitels op je apparaat met de vertaler van de browser of een AI-model. Tijden en termen behouden, niets geüpload.',
+  'seo.landing.calendar-maker.title': 'Gratis kalendermaker met feestdagen om te printen | ITpris',
+  'seo.landing.calendar-maker.description': 'Ontwerp maand-, jaar-, week- en wandkalenders met je eigen foto’s en feestdagen en download een drukklare PDF. Zonder watermerk.',
 });

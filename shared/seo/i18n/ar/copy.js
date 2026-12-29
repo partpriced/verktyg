@@ -194,4 +194,6 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.page.how-it-works.description': 'كيف تعمل تطبيقات ITpris Verktyg: تبقى الملفات على جهازك، وواجهات المتصفح التي تستخدمها، وكل طلب شبكة، وكيف تتحقق من ذلك بنفسك.',
   'seo.app.translate.title': 'Translator: مترجم خاص للنصوص والترجمات | ITpris',
   'seo.app.translate.description': 'ترجم النصوص وملفات Markdown وترجمات SRT أو VTT داخل متصفحك، مع الاحتفاظ بتوقيت كل سطر ومسرد لمصطلحاتك. لا يُرفع أي شيء على الإطلاق.',
+  'seo.app.calendar-maker.title': 'Printable calendar maker: تقاويم للطباعة مع العطل، مجانًا | ITpris',
+  'seo.app.calendar-maker.description': 'أنشئ تقويمًا للطباعة بصور أو زهور مرسومة، مع عطل 250 دولة وإقليمًا وتقاويم دينية. مجاني، ولا يُرفع أي شيء.',
 });

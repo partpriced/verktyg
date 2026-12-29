@@ -162,4 +162,6 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'seo.landing.compare.description': 'Усі застосунки ITpris Verktyg в одній таблиці з посиланнями на порівняння з Photopea, Acrobat, QuickBooks, їхніми функціями й типами файлів.',
   'seo.landing.translate.title': 'Приватний перекладач у браузері: текст і субтитри | Translator',
   'seo.landing.translate.description': 'Перекладайте текст і субтитри SRT чи VTT на своєму пристрої: перекладачем браузера або моделлю ШІ. Тайминги й терміни зберігаються, нічого не завантажується.',
+  'seo.landing.calendar-maker.title': 'Безкоштовний конструктор календарів для друку зі святами | ITpris',
+  'seo.landing.calendar-maker.description': 'Створюйте місячні, річні, тижневі та настінні календарі зі своїми фото й святами та завантажуйте PDF для друку. Без водяних знаків.',
 });

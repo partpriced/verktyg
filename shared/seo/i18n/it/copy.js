@@ -194,4 +194,6 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.page.how-it-works.description': 'Come funzionano le app ITpris Verktyg: i file restano sul tuo dispositivo, quali API del browser usano, ogni richiesta di rete e come verificarlo da solo.',
   'seo.app.translate.title': 'Translator: traduttore privato di testi e sottotitoli | ITpris',
   'seo.app.translate.description': 'Traduci testo, Markdown e sottotitoli SRT o VTT nel browser, con i tempi mantenuti e un glossario per i tuoi termini. Non si carica nulla.',
+  'seo.app.calendar-maker.title': 'Printable calendar maker: calendari da stampare con le festività, gratis | ITpris',
+  'seo.app.calendar-maker.description': 'Crea un calendario da stampare con foto o fiori disegnati, le festività di 250 Paesi e territori e i calendari religiosi. Gratis, nulla viene caricato.',
 });

@@ -194,4 +194,6 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'seo.page.how-it-works.title': 'Så fungerar ITpris Verktyg: lokala filer, lagring och nätverk | ITpris',
   'seo.page.how-it-works.crumb': 'Så fungerar det',
   'seo.page.how-it-works.description': 'Så fungerar Worksuite-apparna: filerna stannar på din enhet, vilka webbläsar-API:er de använder, varje nätverksanrop och hur du själv kontrollerar det.',
+  'seo.app.calendar-maker.title': 'Printable calendar maker: skriv ut kalender med helgdagar, gratis | ITpris',
+  'seo.app.calendar-maker.description': 'Gör en kalender att skriva ut med foton eller tecknade blommor, helgdagar för 250 länder och områden och religiösa kalendrar. Gratis, inget laddas upp.',
 });

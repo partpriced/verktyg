@@ -162,4 +162,6 @@ window.TlbxI18n && window.TlbxI18n.add('sv', {
   'seo.landing.creativepro.description': 'Gratis alternativ i webbläsaren till fotoredigering à la Photoshop, vektorritning à la Illustrator och videoredigering. Inte Adobe-produkter; inget konto.',
   'seo.landing.compare.title': 'Alla Worksuite-appar och hur de står sig mot andra | ITpris',
   'seo.landing.compare.description': 'Alla Worksuite-appar i en tabell, med länk till jämförelsen sida vid sida med verktyg som Photopea, Acrobat och QuickBooks, deras funktioner och filtyper.',
+  'seo.landing.calendar-maker.title': 'Gör egen kalender att skriva ut, gratis med helgdagar | ITpris',
+  'seo.landing.calendar-maker.description': 'Utforma månads-, års-, vecko- och väggkalendrar med egna foton och helgdagar och ladda ner en tryckfärdig PDF. Utan vattenstämpel.',
 });

@@ -11,8 +11,8 @@ finds in its code (`node tools/i18n/i18n.mjs extract <app>` lists them). The rat
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Shared chrome (header, switcher, footer, Settings) | 266 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 | Shared components (shared/i18n/ui) | 234 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
-| Shared components, more (shared/i18n/ui/<code>/) | 3263 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| Shared ai (shared/ai/i18n/) | 1358 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Shared components, more (shared/i18n/ui/<code>/) | 3264 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Shared ai (shared/ai/i18n/) | 1368 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | Shared biz (shared/biz/i18n/) | 352 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | Shared cutout (shared/cutout/i18n/) | 5 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | Shared native (shared/native/i18n/) | 49 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
@@ -20,9 +20,9 @@ finds in its code (`node tools/i18n/i18n.mjs extract <app>` lists them). The rat
 | Shared parent (shared/parent/i18n/) | 2 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | Shared promo (shared/promo/i18n/) | 3 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | Shared savings (shared/savings/i18n/) | 18 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| Shared seo (shared/seo/i18n/) | 11963 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Shared seo (shared/seo/i18n/) | 11974 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 
-Shared code (shell/, shared/) still has 3217 hard-coded strings; most belong to one app family (office, biz, watermark, ...).
+Shared code (shell/, shared/) still has 3559 hard-coded strings; most belong to one app family (office, biz, watermark, ...).
 
 ## Apps, by strings to translate
 
@@ -38,17 +38,17 @@ Shared code (shell/, shared/) still has 3217 hard-coded strings; most belong to 
 | 8 | Spreadsheets | tables | 761 | 356 | 405 | 0 of 29 |
 | 9 | Files | drive | 628 | 573 | 55 | 0 of 29 |
 | 10 | Motion Graphics | effects | 535 | 322 | 213 | 0 of 29 |
-| 11 | 3D Modeller | 3d | 470 | 298 | 172 | 0 of 29 |
+| 11 | 3D Modeller | 3d | 471 | 298 | 173 | 0 of 29 |
 | 12 | Documents | docs | 470 | 254 | 216 | 0 of 29 |
 | 13 | Presentations | slides | 444 | 435 | 9 | 0 of 29 |
 | 14 | Assistant | ai | 402 | 326 | 76 | 0 of 29 |
 | 15 | Contacts | contacts | 392 | 392 | 0 | 17 of 29 |
 | 16 | Font Creator | fontcreator | 379 | 355 | 24 | 0 of 29 |
 | 17 | Gallery | gallery | 369 | 327 | 42 | 0 of 29 |
-| 18 | Metadata Remover | clean | 365 | 182 | 183 | 0 of 29 |
+| 18 | Metadata Remover | clean | 364 | 182 | 182 | 0 of 29 |
 | 19 | Background Remover | cutout | 364 | 302 | 62 | 0 of 29 |
 | 20 | CRM | crm | 344 | 343 | 1 | 0 of 29 |
-| 21 | Video Remix | remix | 337 | 224 | 113 | 0 of 29 |
+| 21 | Video Remix | remix | 336 | 224 | 112 | 0 of 29 |
 | 22 | Code Editor | code | 335 | 277 | 58 | 0 of 29 |
 | 23 | Archive Extractor | unzip | 315 | 213 | 102 | 0 of 29 |
 | 24 | Inventory | inventory | 302 | 300 | 2 | 0 of 29 |
@@ -58,57 +58,58 @@ Shared code (shell/, shared/) still has 3217 hard-coded strings; most belong to 
 | 28 | Invoices | invoices | 259 | 259 | 0 | 17 of 29 |
 | 29 | Paint Classic | paint-classic | 257 | 228 | 29 | 0 of 29 |
 | 30 | Projects | projects | 254 | 253 | 1 | 0 of 29 |
-| 31 | AI Tools | aitools | 247 | 162 | 85 | 0 of 29 |
-| 32 | Screen Recorder | recorder | 245 | 146 | 99 | 0 of 29 |
-| 33 | QR Code Generator | qr | 244 | 203 | 41 | 0 of 29 |
-| 34 | Email Viewer | eml | 239 | 167 | 72 | 0 of 29 |
-| 35 | Workflows | workflows | 239 | 152 | 87 | 0 of 29 |
-| 36 | Music Player | music | 225 | 122 | 103 | 0 of 29 |
-| 37 | Collage Maker | collage | 221 | 181 | 40 | 0 of 29 |
-| 38 | Video Compressor | shrink | 221 | 167 | 54 | 0 of 29 |
-| 39 | Image Compressor | compress | 213 | 176 | 37 | 0 of 29 |
-| 40 | Compare | diff | 209 | 139 | 70 | 0 of 29 |
-| 41 | Colours | colors | 208 | 146 | 62 | 0 of 29 |
-| 42 | Audio Editor | audio | 201 | 166 | 35 | 0 of 29 |
-| 43 | Notes | notes | 200 | 162 | 38 | 0 of 29 |
-| 44 | Text to Speech | speak | 200 | 117 | 83 | 0 of 29 |
-| 45 | Random Picker | wheel | 199 | 167 | 32 | 0 of 29 |
-| 46 | Word Counter | text | 188 | 188 | 0 | 17 of 29 |
-| 47 | Calendar | calendar | 175 | 175 | 0 | 17 of 29 |
-| 48 | Hex Editor | hex | 174 | 144 | 30 | 0 of 29 |
-| 49 | Upscaler | upscale | 174 | 121 | 53 | 0 of 29 |
-| 50 | Vocal Remover | stems | 173 | 154 | 19 | 0 of 29 |
-| 51 | Expenses | expenses | 160 | 160 | 0 | 17 of 29 |
-| 52 | Node Calculator | nodes | 155 | 108 | 47 | 0 of 29 |
-| 53 | Transcription | transcribe | 153 | 99 | 54 | 0 of 29 |
-| 54 | World Clock | time | 152 | 152 | 0 | 17 of 29 |
-| 55 | Settings page | settings | 149 | 143 | 6 | 0 of 29 |
-| 56 | Document Scanner | scan | 148 | 120 | 28 | 0 of 29 |
-| 57 | Image to SVG | trace | 147 | 137 | 10 | 0 of 29 |
-| 58 | Watermark | watermark | 142 | 108 | 34 | 0 of 29 |
-| 59 | Email Signature | signature | 137 | 136 | 1 | 0 of 29 |
-| 60 | Translator | translate | 132 | 130 | 2 | 0 of 29 |
-| 61 | To-do | todo | 131 | 131 | 0 | 17 of 29 |
-| 62 | Spreadsheet Viewer | sheetview | 123 | 79 | 44 | 0 of 29 |
-| 63 | Reports | reports | 120 | 116 | 4 | 0 of 29 |
-| 64 | Orders | orders | 119 | 119 | 0 | 17 of 29 |
-| 65 | Image to 3D | img3d | 116 | 80 | 36 | 0 of 29 |
-| 66 | Purchase Orders | purchases | 115 | 115 | 0 | 17 of 29 |
-| 67 | Timesheets | timesheets | 113 | 113 | 0 | 17 of 29 |
-| 68 | Admin | admin | 112 | 112 | 0 | 17 of 29 |
-| 69 | OCR | ocr | 112 | 84 | 28 | 0 of 29 |
-| 70 | Paste | paste | 107 | 84 | 23 | 0 of 29 |
-| 71 | Quotes | quotes | 104 | 104 | 0 | 17 of 29 |
-| 72 | Calculator | calculator | 94 | 79 | 15 | 0 of 29 |
-| 73 | HTML to PDF | html2pdf | 88 | 51 | 37 | 0 of 29 |
-| 74 | Photo Sorter | sorter | 79 | 51 | 28 | 0 of 29 |
-| 75 | Serial Counter | serials | 75 | 52 | 23 | 0 of 29 |
-| 76 | Reminders | reminders | 54 | 54 | 0 | 17 of 29 |
-| 77 | Checksum | checksum | 45 | 28 | 17 | 0 of 29 |
-| 78 | Typeface page | typeface | 34 | 27 | 7 | 0 of 29 |
-| 79 | Privacy page | privacy | 31 | 25 | 6 | 0 of 29 |
+| 31 | Printable calendar maker | calendar-maker | 252 | 180 | 72 | 0 of 29 |
+| 32 | AI Tools | aitools | 247 | 162 | 85 | 0 of 29 |
+| 33 | Screen Recorder | recorder | 245 | 146 | 99 | 0 of 29 |
+| 34 | QR Code Generator | qr | 244 | 203 | 41 | 0 of 29 |
+| 35 | Email Viewer | eml | 239 | 167 | 72 | 0 of 29 |
+| 36 | Workflows | workflows | 239 | 152 | 87 | 0 of 29 |
+| 37 | Music Player | music | 225 | 122 | 103 | 0 of 29 |
+| 38 | Collage Maker | collage | 221 | 181 | 40 | 0 of 29 |
+| 39 | Video Compressor | shrink | 221 | 167 | 54 | 0 of 29 |
+| 40 | Image Compressor | compress | 213 | 176 | 37 | 0 of 29 |
+| 41 | Compare | diff | 209 | 139 | 70 | 0 of 29 |
+| 42 | Colours | colors | 208 | 146 | 62 | 0 of 29 |
+| 43 | Audio Editor | audio | 201 | 166 | 35 | 0 of 29 |
+| 44 | Notes | notes | 200 | 162 | 38 | 0 of 29 |
+| 45 | Text to Speech | speak | 200 | 117 | 83 | 0 of 29 |
+| 46 | Random Picker | wheel | 199 | 167 | 32 | 0 of 29 |
+| 47 | Word Counter | text | 188 | 188 | 0 | 17 of 29 |
+| 48 | Calendar | calendar | 175 | 175 | 0 | 17 of 29 |
+| 49 | Hex Editor | hex | 174 | 144 | 30 | 0 of 29 |
+| 50 | Upscaler | upscale | 174 | 121 | 53 | 0 of 29 |
+| 51 | Vocal Remover | stems | 173 | 154 | 19 | 0 of 29 |
+| 52 | Expenses | expenses | 160 | 160 | 0 | 17 of 29 |
+| 53 | Node Calculator | nodes | 155 | 108 | 47 | 0 of 29 |
+| 54 | Transcription | transcribe | 153 | 99 | 54 | 0 of 29 |
+| 55 | World Clock | time | 152 | 152 | 0 | 17 of 29 |
+| 56 | Settings page | settings | 149 | 143 | 6 | 0 of 29 |
+| 57 | Document Scanner | scan | 148 | 120 | 28 | 0 of 29 |
+| 58 | Image to SVG | trace | 147 | 137 | 10 | 0 of 29 |
+| 59 | Watermark | watermark | 142 | 108 | 34 | 0 of 29 |
+| 60 | Email Signature | signature | 137 | 136 | 1 | 0 of 29 |
+| 61 | Translator | translate | 132 | 130 | 2 | 0 of 29 |
+| 62 | To-do | todo | 131 | 131 | 0 | 17 of 29 |
+| 63 | Spreadsheet Viewer | sheetview | 123 | 79 | 44 | 0 of 29 |
+| 64 | Reports | reports | 120 | 116 | 4 | 0 of 29 |
+| 65 | Orders | orders | 119 | 119 | 0 | 17 of 29 |
+| 66 | Image to 3D | img3d | 116 | 80 | 36 | 0 of 29 |
+| 67 | OCR | ocr | 115 | 84 | 31 | 0 of 29 |
+| 68 | Purchase Orders | purchases | 115 | 115 | 0 | 17 of 29 |
+| 69 | Timesheets | timesheets | 113 | 113 | 0 | 17 of 29 |
+| 70 | Admin | admin | 112 | 112 | 0 | 17 of 29 |
+| 71 | Paste | paste | 107 | 84 | 23 | 0 of 29 |
+| 72 | Quotes | quotes | 104 | 104 | 0 | 17 of 29 |
+| 73 | Calculator | calculator | 94 | 79 | 15 | 0 of 29 |
+| 74 | HTML to PDF | html2pdf | 88 | 51 | 37 | 0 of 29 |
+| 75 | Photo Sorter | sorter | 79 | 51 | 28 | 0 of 29 |
+| 76 | Serial Counter | serials | 75 | 52 | 23 | 0 of 29 |
+| 77 | Reminders | reminders | 54 | 54 | 0 | 17 of 29 |
+| 78 | Checksum | checksum | 45 | 28 | 17 | 0 of 29 |
+| 79 | Typeface page | typeface | 34 | 27 | 7 | 0 of 29 |
+| 80 | Privacy page | privacy | 31 | 25 | 6 | 0 of 29 |
 
-Total: 25904 strings in 79 apps.
+Total: 26158 strings in 80 apps.
 
 ## Apps with tables, per language
 
@@ -131,7 +132,7 @@ Total: 25904 strings in 79 apps.
 | contacts | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | fontcreator | 93% | 93% | 93% | 93% | 93% | 93% | 93% | 93% | 93% | 93% | 93% | 93% | 0% | 93% | 93% | 93% | 93% | 93% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | gallery | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 0% | 88% | 88% | 88% | 88% | 88% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| clean | 49% | 49% | 49% | 49% | 49% | 49% | 49% | 49% | 49% | 49% | 49% | 49% | 0% | 49% | 49% | 49% | 49% | 49% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| clean | 50% | 50% | 50% | 50% | 50% | 50% | 50% | 50% | 50% | 50% | 50% | 50% | 0% | 50% | 50% | 50% | 50% | 50% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | cutout | 82% | 82% | 82% | 82% | 82% | 82% | 82% | 82% | 82% | 82% | 82% | 82% | 0% | 82% | 82% | 82% | 82% | 82% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | crm | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 0% | 99% | 99% | 99% | 99% | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | remix | 66% | 66% | 66% | 66% | 66% | 66% | 66% | 66% | 66% | 66% | 66% | 66% | 0% | 66% | 66% | 66% | 66% | 66% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
@@ -144,6 +145,7 @@ Total: 25904 strings in 79 apps.
 | invoices | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | paint-classic | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 88% | 0% | 88% | 88% | 88% | 88% | 88% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | projects | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 99% | 0% | 99% | 99% | 99% | 99% | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| calendar-maker | 71% | 0% | 0% | 0% | 0% | 0% | 0% | 71% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | aitools | 65% | 65% | 65% | 65% | 65% | 65% | 65% | 65% | 65% | 65% | 65% | 65% | 0% | 65% | 65% | 65% | 65% | 65% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | recorder | 59% | 59% | 59% | 59% | 59% | 59% | 59% | 59% | 59% | 59% | 59% | 59% | 0% | 59% | 59% | 59% | 59% | 59% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | qr | 83% | 83% | 83% | 83% | 83% | 83% | 83% | 83% | 83% | 83% | 83% | 83% | 0% | 83% | 83% | 83% | 83% | 83% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
@@ -179,10 +181,10 @@ Total: 25904 strings in 79 apps.
 | reports | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 0% | 96% | 96% | 96% | 96% | 96% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | orders | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | img3d | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 0% | 68% | 68% | 68% | 68% | 68% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| ocr | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 0% | 73% | 73% | 73% | 73% | 73% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | purchases | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | timesheets | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | admin | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| ocr | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 0% | 75% | 75% | 75% | 75% | 75% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | paste | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 0% | 78% | 78% | 78% | 78% | 78% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | quotes | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | calculator | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 0% | 84% | 84% | 84% | 84% | 84% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
