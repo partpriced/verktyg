@@ -43,6 +43,8 @@ window.TlbxI18n && window.TlbxI18n.add('zu', {
   'ui.replace': 'Faka esikhundleni',
   'ui.new_document': 'Idokhumenti entsha',
   'ui.close_name': 'Vala {name}',
+  'ui.sheet.split': 'Isikrini esihlukanisiwe: gcina ikhasi libonakala',
+  'ui.sheet.full': 'Vumela iphaneli imboze ikhasi',
   'ui.nothing_here': 'Akukho lutho lapha',
   'ui.none_dot': 'Lutho.',
   'ui.no_drive': 'I-Tlbx Drive ayitholakali lapha',

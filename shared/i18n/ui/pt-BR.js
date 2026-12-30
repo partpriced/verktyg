@@ -43,6 +43,8 @@ window.TlbxI18n && window.TlbxI18n.add('pt-BR', {
   'ui.replace': 'Substituir',
   'ui.new_document': 'Novo documento',
   'ui.close_name': 'Fechar {name}',
+  'ui.sheet.split': 'Tela dividida: manter a página à vista',
+  'ui.sheet.full': 'Deixar o painel cobrir a página',
   'ui.nothing_here': 'Nada aqui',
   'ui.none_dot': 'Nenhum.',
   'ui.no_drive': 'O Files não está disponível aqui',

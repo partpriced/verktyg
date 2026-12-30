@@ -43,6 +43,8 @@ window.TlbxI18n && window.TlbxI18n.add('de', {
   'ui.replace': 'Ersetzen',
   'ui.new_document': 'Neues Dokument',
   'ui.close_name': '{name} schließen',
+  'ui.sheet.split': 'Geteilter Bildschirm: Seite sichtbar lassen',
+  'ui.sheet.full': 'Leiste über die Seite legen',
   'ui.nothing_here': 'Hier ist nichts',
   'ui.none_dot': 'Keine.',
   'ui.no_drive': 'Files ist hier nicht verfügbar',

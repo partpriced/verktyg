@@ -41,6 +41,8 @@ window.TlbxI18n && window.TlbxI18n.add('hi', {
   'ui.replace': 'बदलें',
   'ui.new_document': 'नया दस्तावेज़',
   'ui.close_name': '{name} बंद करें',
+  'ui.sheet.split': 'स्प्लिट स्क्रीन: पेज दिखता रहे',
+  'ui.sheet.full': 'पैनल पेज को ढके',
   'ui.nothing_here': 'यहां कुछ नहीं है',
   'ui.none_dot': 'कोई नहीं।',
   'ui.no_drive': 'Files यहां उपलब्ध नहीं है',

@@ -43,6 +43,8 @@ window.TlbxI18n && window.TlbxI18n.add('pl', {
   'ui.replace': 'Zamień',
   'ui.new_document': 'Nowy dokument',
   'ui.close_name': 'Zamknij {name}',
+  'ui.sheet.split': 'Podzielony ekran: strona pozostaje widoczna',
+  'ui.sheet.full': 'Panel zasłania stronę',
   'ui.nothing_here': 'Nic tu nie ma',
   'ui.none_dot': 'Brak.',
   'ui.no_drive': 'Files nie jest tu dostępny',

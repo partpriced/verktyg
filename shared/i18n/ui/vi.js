@@ -41,6 +41,8 @@ window.TlbxI18n && window.TlbxI18n.add('vi', {
   'ui.replace': 'Thay thế',
   'ui.new_document': 'Tài liệu mới',
   'ui.close_name': 'Đóng {name}',
+  'ui.sheet.split': 'Chia đôi màn hình: vẫn thấy trang',
+  'ui.sheet.full': 'Để bảng điều khiển che trang',
   'ui.nothing_here': 'Không có gì ở đây',
   'ui.none_dot': 'Không có.',
   'ui.no_drive': 'Files không dùng được ở đây',

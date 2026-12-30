@@ -42,6 +42,8 @@ window.TlbxI18n && window.TlbxI18n.add('yo', {
   'ui.replace': 'Rọ́pò',
   'ui.new_document': 'Ìwé tuntun',
   'ui.close_name': 'Pa {name} dé',
+  'ui.sheet.split': 'Pín ojú-ìwòye: jẹ́ kí ojú-ìwé hàn',
+  'ui.sheet.full': 'Jẹ́ kí pánẹ́lì bo ojú-ìwé',
   'ui.nothing_here': 'Kò sí nǹkan níbí',
   'ui.none_dot': 'Kò sí.',
   'ui.no_drive': 'Files kò sí níbí',

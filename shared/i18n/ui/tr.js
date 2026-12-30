@@ -43,6 +43,8 @@ window.TlbxI18n && window.TlbxI18n.add('tr', {
   'ui.replace': 'Değiştir',
   'ui.new_document': 'Yeni belge',
   'ui.close_name': 'Kapat: {name}',
+  'ui.sheet.split': 'Bölünmüş ekran: sayfa görünür kalsın',
+  'ui.sheet.full': 'Panel sayfayı kaplasın',
   'ui.nothing_here': 'Burada bir şey yok',
   'ui.none_dot': 'Yok.',
   'ui.no_drive': 'Files burada kullanılamıyor',
