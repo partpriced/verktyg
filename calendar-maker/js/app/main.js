@@ -87,6 +87,7 @@
     bar = g.TlbxAppBar.mount($('cm-bar'), { home: '../', title: 'Printable calendar maker', subtitle: t('calendar-maker.app.subtitle'), actions: actions(), menu: menu() });
     if (!(await app.restore())) await homeCountry();
     fromUrl();
+    g.CalUrl.start(app);
     app.preview.mount();
     g.TlbxFrame.mount($('cm-main'), { view: $('cm-view'), panel: $('cm-panel'), phone: '(max-width: 900px)', panelLabel: 'calendar-maker.app.settings',
       storageKey: 'calendar-maker', command: false, phoneButton: false, width: 340, min: 300, max: 480 });
