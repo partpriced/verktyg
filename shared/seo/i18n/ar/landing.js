@@ -163,5 +163,5 @@ window.TlbxI18n && window.TlbxI18n.add('ar', {
   'seo.landing.translate.title': 'مترجم خاص داخل متصفحك: نصوص وترجمات | Translator',
   'seo.landing.translate.description': 'ترجم النصوص وترجمات SRT أو VTT على جهازك بمترجم المتصفح أو بنموذج ذكاء اصطناعي. مع الاحتفاظ بالتوقيت والمصطلحات، دون رفع أي شيء.',
   'seo.landing.calendar-maker.title': 'صانع تقاويم مجاني للطباعة مع العطل الرسمية | ITpris',
-  'seo.landing.calendar-maker.description': 'صمّم تقاويم شهرية وسنوية وأسبوعية ومخططات حائط بصورك وعطلك، ثم نزّل ملف PDF جاهزًا للطباعة. بلا علامة مائية.',
+  'seo.landing.calendar-maker.description': 'صمّم تقاويم شهرية وسنوية وأسبوعية وتقويم العائلة ومخططات حائط بصورك وعطلك الرسمية، ثم نزّل ملف PDF جاهزًا للطباعة على أي مقاس. بلا علامة مائية.',
 });

@@ -194,6 +194,6 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.page.how-it-works.description': 'Hoe de Worksuite-apps werken: bestanden blijven op je apparaat, welke browser-API’s ze gebruiken, elk netwerkverzoek en hoe je het zelf controleert.',
   'seo.app.translate.title': 'Translator: privévertaler voor tekst en ondertitels | ITpris',
   'seo.app.translate.description': 'Vertaal tekst, Markdown en SRT- of VTT-ondertitels in je browser, met behouden tijden en een glossarium voor je termen. Er wordt niets geüpload.',
-  'seo.app.calendar-maker.title': 'Printable calendar maker: printbare kalenders met feestdagen, gratis | ITpris',
+  'seo.app.calendar-maker.title': 'Printable calendar maker: printbare kalenders, gratis | ITpris',
   'seo.app.calendar-maker.description': 'Maak een printbare kalender met foto’s of getekende bloemen, feestdagen van 250 landen en gebieden en religieuze kalenders. Gratis, niets wordt geüpload.',
 });

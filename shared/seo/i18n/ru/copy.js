@@ -194,6 +194,6 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'seo.page.how-it-works.description': 'Как работают приложения ITpris Verktyg: файлы остаются на вашем устройстве, какие API браузера они используют, все сетевые запросы и как проверить это самому.',
   'seo.app.translate.title': 'Translator: приватный переводчик текста и субтитров | ITpris',
   'seo.app.translate.description': 'Переводите текст, Markdown и субтитры SRT или VTT в браузере с сохранением таймингов и глоссарием для ваших терминов. Ничего не загружается.',
-  'seo.app.calendar-maker.title': 'Printable calendar maker: календари для печати с праздниками, бесплатно | ITpris',
+  'seo.app.calendar-maker.title': 'Printable calendar maker: календари для печати | ITpris',
   'seo.app.calendar-maker.description': 'Сделайте календарь для печати с фото или рисованными цветами, праздниками 250 стран и территорий и религиозными календарями. Бесплатно, ничего не загружается.',
 });
