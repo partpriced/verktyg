@@ -164,6 +164,8 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'calendar-maker.pic.remove': 'Remove the picture for {name}',
   'calendar-maker.pic.note': 'One picture for each month, in order. They stay on this device.',
   'calendar-maker.pic.empty': 'No picture yet',
+  'calendar-maker.pic.clear': 'Remove all pictures',
+  'calendar-maker.pic.clear_text': 'All your pictures are removed from this calendar. The files on your device are not touched.',
   'calendar-maker.date.add': 'Add a date…',
   'calendar-maker.date.import': 'Import .ics…',
   'calendar-maker.date.from_app': 'From Calendar',
