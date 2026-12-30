@@ -52,7 +52,7 @@ Shared code (shell/, shared/) still has 3569 hard-coded strings; most belong to 
 | 22 | Code Editor | code | 335 | 277 | 58 | 0 of 29 |
 | 23 | Archive Extractor | unzip | 315 | 213 | 102 | 0 of 29 |
 | 24 | Inventory | inventory | 302 | 300 | 2 | 0 of 29 |
-| 25 | Printable calendar maker | calendar-maker | 298 | 213 | 85 | 0 of 29 |
+| 25 | Printable calendar maker | calendar-maker | 301 | 216 | 85 | 0 of 29 |
 | 26 | Diagram Editor | diagram | 288 | 245 | 43 | 0 of 29 |
 | 27 | Ledger | ledger | 281 | 278 | 3 | 0 of 29 |
 | 28 | Resizer | resize | 275 | 202 | 73 | 0 of 29 |
@@ -109,7 +109,7 @@ Shared code (shell/, shared/) still has 3569 hard-coded strings; most belong to 
 | 79 | Typeface page | typeface | 34 | 27 | 7 | 0 of 29 |
 | 80 | Privacy page | privacy | 31 | 25 | 6 | 0 of 29 |
 
-Total: 26204 strings in 80 apps.
+Total: 26207 strings in 80 apps.
 
 ## Apps with tables, per language
 
