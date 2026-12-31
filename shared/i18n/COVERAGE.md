@@ -22,7 +22,7 @@ finds in its code (`node tools/i18n/i18n.mjs extract <app>` lists them). The rat
 | Shared savings (shared/savings/i18n/) | 18 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | Shared seo (shared/seo/i18n/) | 11974 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 
-Shared code (shell/, shared/) still has 3558 hard-coded strings; most belong to one app family (office, biz, watermark, ...).
+Shared code (shell/, shared/) still has 3569 hard-coded strings; most belong to one app family (office, biz, watermark, ...).
 
 ## Apps, by strings to translate
 
@@ -38,7 +38,7 @@ Shared code (shell/, shared/) still has 3558 hard-coded strings; most belong to 
 | 8 | Spreadsheets | tables | 761 | 356 | 405 | 0 of 29 |
 | 9 | Files | drive | 628 | 573 | 55 | 0 of 29 |
 | 10 | Motion Graphics | effects | 535 | 322 | 213 | 0 of 29 |
-| 11 | 3D Modeller | 3d | 470 | 298 | 172 | 0 of 29 |
+| 11 | 3D Modeller | 3d | 471 | 298 | 173 | 0 of 29 |
 | 12 | Documents | docs | 470 | 254 | 216 | 0 of 29 |
 | 13 | Presentations | slides | 444 | 435 | 9 | 0 of 29 |
 | 14 | Assistant | ai | 402 | 326 | 76 | 0 of 29 |
@@ -48,9 +48,9 @@ Shared code (shell/, shared/) still has 3558 hard-coded strings; most belong to 
 | 18 | Metadata Remover | clean | 364 | 182 | 182 | 0 of 29 |
 | 19 | Background Remover | cutout | 364 | 302 | 62 | 0 of 29 |
 | 20 | CRM | crm | 344 | 343 | 1 | 0 of 29 |
-| 21 | Video Remix | remix | 337 | 224 | 113 | 0 of 29 |
+| 21 | Video Remix | remix | 336 | 224 | 112 | 0 of 29 |
 | 22 | Code Editor | code | 335 | 277 | 58 | 0 of 29 |
-| 23 | Printable calendar maker | calendar-maker | 327 | 235 | 92 | 0 of 29 |
+| 23 | Printable calendar maker | calendar-maker | 329 | 236 | 93 | 0 of 29 |
 | 24 | Archive Extractor | unzip | 315 | 213 | 102 | 0 of 29 |
 | 25 | Inventory | inventory | 302 | 300 | 2 | 0 of 29 |
 | 26 | Diagram Editor | diagram | 288 | 245 | 43 | 0 of 29 |
@@ -94,10 +94,10 @@ Shared code (shell/, shared/) still has 3558 hard-coded strings; most belong to 
 | 64 | Reports | reports | 120 | 116 | 4 | 0 of 29 |
 | 65 | Orders | orders | 119 | 119 | 0 | 17 of 29 |
 | 66 | Image to 3D | img3d | 116 | 80 | 36 | 0 of 29 |
-| 67 | Purchase Orders | purchases | 115 | 115 | 0 | 17 of 29 |
-| 68 | Timesheets | timesheets | 113 | 113 | 0 | 17 of 29 |
-| 69 | Admin | admin | 112 | 112 | 0 | 17 of 29 |
-| 70 | OCR | ocr | 112 | 84 | 28 | 0 of 29 |
+| 67 | OCR | ocr | 115 | 84 | 31 | 0 of 29 |
+| 68 | Purchase Orders | purchases | 115 | 115 | 0 | 17 of 29 |
+| 69 | Timesheets | timesheets | 113 | 113 | 0 | 17 of 29 |
+| 70 | Admin | admin | 112 | 112 | 0 | 17 of 29 |
 | 71 | Paste | paste | 107 | 84 | 23 | 0 of 29 |
 | 72 | Quotes | quotes | 104 | 104 | 0 | 17 of 29 |
 | 73 | Calculator | calculator | 94 | 79 | 15 | 0 of 29 |
@@ -109,7 +109,7 @@ Shared code (shell/, shared/) still has 3558 hard-coded strings; most belong to 
 | 79 | Typeface page | typeface | 34 | 27 | 7 | 0 of 29 |
 | 80 | Privacy page | privacy | 31 | 25 | 6 | 0 of 29 |
 
-Total: 26230 strings in 80 apps.
+Total: 26235 strings in 80 apps.
 
 ## Apps with tables, per language
 
@@ -181,10 +181,10 @@ Total: 26230 strings in 80 apps.
 | reports | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 96% | 0% | 96% | 96% | 96% | 96% | 96% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | orders | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | img3d | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 68% | 0% | 68% | 68% | 68% | 68% | 68% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| ocr | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 73% | 0% | 73% | 73% | 73% | 73% | 73% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | purchases | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | timesheets | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | admin | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
-| ocr | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 75% | 0% | 75% | 75% | 75% | 75% | 75% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | paste | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 0% | 78% | 78% | 78% | 78% | 78% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | quotes | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | calculator | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 84% | 0% | 84% | 84% | 84% | 84% | 84% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
