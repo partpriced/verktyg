@@ -26,7 +26,7 @@
     const items = await H.collect({ from: range.from, to: range.to, countries: design.countries, observances: design.observances,
       sets: design.sets, extras: design.extras, zone });
     state.missing = missing;
-const shown = g.TlbxDates.months(design.year, design.start, design.count), end = shown[shown.length - 1];
+    const shown = D.months(design), end = shown[shown.length - 1];
     const needed = new Set([...design.countries.map((c) => c.cc), ...design.sets.flatMap((id) => (g.TlbxFaiths.SETS.find((x) => x.id === id) || {}).packs || [])]);
     // the tables of some countries end years before the others: the page must say so, not just print none
     state.outside = meta ? [...needed].filter((cc) => !missing.includes(cc) && !H.covers(cc, g.TlbxDates.key(design.year, design.start, 1), g.TlbxDates.key(end.y, end.m, g.TlbxDates.daysIn(end.y, end.m)))).map((cc) => ({ cc, years: H.years(cc) })) : [];
